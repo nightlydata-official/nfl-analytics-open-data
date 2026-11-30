@@ -3,7 +3,7 @@
 
 Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated every week from the live data on [pigskinnightly.com](https://pigskinnightly.com/lab?utm_source=github).
 
-Last update: **2026-11-23** · 49 tables · License: **CC BY 4.0**
+Last update: **2026-11-30** · 50 tables · License: **CC BY 4.0**
 
 ## Tables
 
@@ -12,9 +12,8 @@ Deserved standings: real record vs the record the play-by-play says each team ea
 
 - `data/standings-rows.csv` (32 rows, 29 columns)
 - `data/standings-conferences.csv` (2 rows, 2 columns)
-- `data/standings-borrowed.csv` (3 rows, 29 columns)
-- `data/standings-lockedOut.csv` (3 rows, 29 columns)
-- `data/standings-biggestFall-luckyGames.csv` (2 rows, 4 columns)
+- `data/standings-borrowed.csv` (2 rows, 29 columns)
+- `data/standings-lockedOut.csv` (2 rows, 29 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=standings
 
@@ -22,7 +21,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=standings
 Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.
 
 - `data/clock-teams.csv` (32 rows, 30 columns)
-- `data/clock-moments.csv` (118 rows, 10 columns)
+- `data/clock-moments.csv` (129 rows, 10 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=clock
 
@@ -30,7 +29,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=clock
 Referee crews this season: flags, yards and win-probability swing per game, home share.
 
 - `data/refs-crews.csv` (19 rows, 30 columns)
-- `data/refs-types.csv` (48 rows, 2 columns)
+- `data/refs-types.csv` (49 rows, 2 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=refs
 
@@ -45,15 +44,15 @@ Live JSON: https://pigskinnightly.com/api/lab?part=refhistory
 ### sliding
 Sliding doors: the plays that flipped each game and the alternative outcomes.
 
-- `data/sliding-games.csv` (161 rows, 25 columns)
-- `data/sliding-top.csv` (157 rows, 18 columns)
+- `data/sliding-games.csv` (177 rows, 25 columns)
+- `data/sliding-top.csv` (174 rows, 18 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=sliding
 
 ### market
 Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.
 
-- `data/market-games.csv` (161 rows, 28 columns)
+- `data/market-games.csv` (177 rows, 28 columns)
 - `data/market-teams.csv` (32 rows, 19 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=market
@@ -70,10 +69,10 @@ Live JSON: https://pigskinnightly.com/api/lab?part=scheme
 Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.
 
 - `data/paid-teams.csv` (32 rows, 99 columns)
-- `data/paid-bargains.csv` (21 rows, 30 columns)
+- `data/paid-bargains.csv` (19 rows, 30 columns)
 - `data/paid-waiting.csv` (18 rows, 30 columns)
 - `data/paid-injured.csv` (18 rows, 30 columns)
-- `data/paid-quarterbacks.csv` (35 rows, 30 columns)
+- `data/paid-quarterbacks.csv` (38 rows, 30 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=paid
 
@@ -119,7 +118,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=weather
 ### forecast
 Forecast for this week's outdoor games: temperature, wind, precipitation.
 
-- `data/forecast.csv` (9 rows, 22 columns)
+- `data/forecast.csv` (10 rows, 22 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=forecast
 
@@ -130,9 +129,17 @@ Model validation: calibration of win probability, luck regression, market gaps.
 - `data/validation-luck.csv` (5 rows, 6 columns)
 - `data/validation-market-quartiles.csv` (4 rows, 4 columns)
 - `data/validation-clock-pts.csv` (32 rows, 4 columns)
-- `data/validation-clock-trend.csv` (8 rows, 3 columns)
+- `data/validation-clock-trend.csv` (9 rows, 3 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=validation
+
+### coaches
+Coaches Lab: all 32 head coaches graded 0-100 (fourth downs, clock, challenges, one-score games), play-calling style, tenure, hot seat, and every career season since 1999.
+
+- `data/coaches-coaches.csv` (32 rows, 74 columns)
+- `data/coaches-careerSeasons.csv` (214 rows, 14 columns)
+
+Live JSON: https://pigskinnightly.com/api/lab?part=coaches
 
 ## How to cite
 
