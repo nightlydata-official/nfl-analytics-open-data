@@ -1,0 +1,4481 @@
+{
+ "name": "nfl-analytics-open-data",
+ "title": "NFL Analytics Open Data (Pigskin Nightly)",
+ "description": "Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from https://pigskinnightly.com.",
+ "version": "2026.12.03",
+ "created": "2026-12-03T14:18:59.528Z",
+ "homepage": "https://pigskinnightly.com/lab",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Pigskin Nightly",
+   "path": "https://pigskinnightly.com"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Pigskin Nightly",
+   "path": "https://pigskinnightly.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "football",
+  "sports",
+  "tabular",
+  "sports analytics",
+  "open data"
+ ],
+ "resources": [
+  {
+   "name": "standings-rows",
+   "path": "data/standings-rows.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
+   "schema": {
+    "fields": [
+     {
+      "name": "t.id",
+      "type": "integer"
+     },
+     {
+      "name": "t.slug",
+      "type": "string"
+     },
+     {
+      "name": "t.abbr",
+      "type": "string"
+     },
+     {
+      "name": "t.nfl",
+      "type": "string"
+     },
+     {
+      "name": "t.name",
+      "type": "string"
+     },
+     {
+      "name": "t.city",
+      "type": "string"
+     },
+     {
+      "name": "t.full",
+      "type": "string"
+     },
+     {
+      "name": "t.conference",
+      "type": "string"
+     },
+     {
+      "name": "t.division",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "type": "integer"
+     },
+     {
+      "name": "ties",
+      "type": "integer"
+     },
+     {
+      "name": "realPct",
+      "type": "number"
+     },
+     {
+      "name": "realSeed",
+      "type": "integer"
+     },
+     {
+      "name": "realDiv",
+      "type": "integer"
+     },
+     {
+      "name": "realConf",
+      "type": "integer"
+     },
+     {
+      "name": "dW",
+      "type": "number"
+     },
+     {
+      "name": "dSd",
+      "type": "number"
+     },
+     {
+      "name": "dL",
+      "type": "number"
+     },
+     {
+      "name": "dPct",
+      "type": "number"
+     },
+     {
+      "name": "dSeed",
+      "type": "integer"
+     },
+     {
+      "name": "dDiv",
+      "type": "integer"
+     },
+     {
+      "name": "dConf",
+      "type": "integer"
+     },
+     {
+      "name": "luckW",
+      "type": "number"
+     },
+     {
+      "name": "netEpp",
+      "type": "number"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "robbedGames",
+      "type": "string"
+     },
+     {
+      "name": "luckyGames",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "standings-conferences",
+   "path": "data/standings-conferences.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
+   "schema": {
+    "fields": [
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "divisions",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "standings-borrowed",
+   "path": "data/standings-borrowed.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
+   "schema": {
+    "fields": [
+     {
+      "name": "t.id",
+      "type": "integer"
+     },
+     {
+      "name": "t.slug",
+      "type": "string"
+     },
+     {
+      "name": "t.abbr",
+      "type": "string"
+     },
+     {
+      "name": "t.nfl",
+      "type": "string"
+     },
+     {
+      "name": "t.name",
+      "type": "string"
+     },
+     {
+      "name": "t.city",
+      "type": "string"
+     },
+     {
+      "name": "t.full",
+      "type": "string"
+     },
+     {
+      "name": "t.conference",
+      "type": "string"
+     },
+     {
+      "name": "t.division",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "type": "integer"
+     },
+     {
+      "name": "ties",
+      "type": "integer"
+     },
+     {
+      "name": "realPct",
+      "type": "number"
+     },
+     {
+      "name": "realSeed",
+      "type": "integer"
+     },
+     {
+      "name": "realDiv",
+      "type": "integer"
+     },
+     {
+      "name": "realConf",
+      "type": "integer"
+     },
+     {
+      "name": "dW",
+      "type": "number"
+     },
+     {
+      "name": "dSd",
+      "type": "number"
+     },
+     {
+      "name": "dL",
+      "type": "number"
+     },
+     {
+      "name": "dPct",
+      "type": "number"
+     },
+     {
+      "name": "dSeed",
+      "type": "string"
+     },
+     {
+      "name": "dDiv",
+      "type": "integer"
+     },
+     {
+      "name": "dConf",
+      "type": "integer"
+     },
+     {
+      "name": "luckW",
+      "type": "number"
+     },
+     {
+      "name": "netEpp",
+      "type": "number"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "robbedGames",
+      "type": "string"
+     },
+     {
+      "name": "luckyGames",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "standings-lockedOut",
+   "path": "data/standings-lockedOut.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
+   "schema": {
+    "fields": [
+     {
+      "name": "t.id",
+      "type": "integer"
+     },
+     {
+      "name": "t.slug",
+      "type": "string"
+     },
+     {
+      "name": "t.abbr",
+      "type": "string"
+     },
+     {
+      "name": "t.nfl",
+      "type": "string"
+     },
+     {
+      "name": "t.name",
+      "type": "string"
+     },
+     {
+      "name": "t.city",
+      "type": "string"
+     },
+     {
+      "name": "t.full",
+      "type": "string"
+     },
+     {
+      "name": "t.conference",
+      "type": "string"
+     },
+     {
+      "name": "t.division",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "type": "integer"
+     },
+     {
+      "name": "ties",
+      "type": "integer"
+     },
+     {
+      "name": "realPct",
+      "type": "number"
+     },
+     {
+      "name": "realSeed",
+      "type": "integer"
+     },
+     {
+      "name": "realDiv",
+      "type": "integer"
+     },
+     {
+      "name": "realConf",
+      "type": "integer"
+     },
+     {
+      "name": "dW",
+      "type": "number"
+     },
+     {
+      "name": "dSd",
+      "type": "number"
+     },
+     {
+      "name": "dL",
+      "type": "number"
+     },
+     {
+      "name": "dPct",
+      "type": "number"
+     },
+     {
+      "name": "dSeed",
+      "type": "integer"
+     },
+     {
+      "name": "dDiv",
+      "type": "integer"
+     },
+     {
+      "name": "dConf",
+      "type": "integer"
+     },
+     {
+      "name": "luckW",
+      "type": "number"
+     },
+     {
+      "name": "netEpp",
+      "type": "number"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "robbedGames",
+      "type": "string"
+     },
+     {
+      "name": "luckyGames",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "clock-teams",
+   "path": "data/clock-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.",
+   "schema": {
+    "fields": [
+     {
+      "name": "t.id",
+      "type": "integer"
+     },
+     {
+      "name": "t.slug",
+      "type": "string"
+     },
+     {
+      "name": "t.abbr",
+      "type": "string"
+     },
+     {
+      "name": "t.nfl",
+      "type": "string"
+     },
+     {
+      "name": "t.name",
+      "type": "string"
+     },
+     {
+      "name": "t.city",
+      "type": "string"
+     },
+     {
+      "name": "t.full",
+      "type": "string"
+     },
+     {
+      "name": "t.conference",
+      "type": "string"
+     },
+     {
+      "name": "t.division",
+      "type": "string"
+     },
+     {
+      "name": "coach",
+      "type": "string"
+     },
+     {
+      "name": "iq",
+      "type": "integer"
+     },
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "drill.drives",
+      "type": "integer"
+     },
+     {
+      "name": "drill.pts",
+      "type": "integer"
+     },
+     {
+      "name": "drill.exp",
+      "type": "number"
+     },
+     {
+      "name": "drill.poe",
+      "type": "number"
+     },
+     {
+      "name": "drill.tds",
+      "type": "integer"
+     },
+     {
+      "name": "kneels",
+      "type": "integer"
+     },
+     {
+      "name": "died",
+      "type": "integer"
+     },
+     {
+      "name": "diedTos",
+      "type": "integer"
+     },
+     {
+      "name": "burned",
+      "type": "integer"
+     },
+     {
+      "name": "burnedPg",
+      "type": "number"
+     },
+     {
+      "name": "hurry.snaps",
+      "type": "integer"
+     },
+     {
+      "name": "hurry.sec",
+      "type": "number"
+     },
+     {
+      "name": "closing.snaps",
+      "type": "integer"
+     },
+     {
+      "name": "closing.stops",
+      "type": "integer"
+     },
+     {
+      "name": "closing.rate",
+      "type": "number"
+     },
+     {
+      "name": "closing.sec",
+      "type": "number"
+     },
+     {
+      "name": "parts",
+      "type": "string"
+     },
+     {
+      "name": "moments",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "clock-moments",
+   "path": "data/clock-moments.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.",
+   "schema": {
+    "fields": [
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "good",
+      "type": "boolean"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "type": "integer"
+     },
+     {
+      "name": "opp",
+      "type": "string"
+     },
+     {
+      "name": "qtr",
+      "type": "integer"
+     },
+     {
+      "name": "clock",
+      "type": "string"
+     },
+     {
+      "name": "desc",
+      "type": "string"
+     },
+     {
+      "name": "text",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "refs-crews",
+   "path": "data/refs-crews.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Referee crews this season: flags, yards and win-probability swing per game, home share.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "referee",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "flags",
+      "type": "integer"
+     },
+     {
+      "name": "flagsPg",
+      "type": "number"
+     },
+     {
+      "name": "ydsPg",
+      "type": "number"
+     },
+     {
+      "name": "swingPg",
+      "type": "number"
+     },
+     {
+      "name": "homeShare",
+      "type": "number"
+     },
+     {
+      "name": "lateFlagsPg",
+      "type": "number"
+     },
+     {
+      "name": "tdsErased",
+      "type": "integer"
+     },
+     {
+      "name": "rankFlags",
+      "type": "integer"
+     },
+     {
+      "name": "signature",
+      "type": "string"
+     },
+     {
+      "name": "quiet",
+      "type": "string"
+     },
+     {
+      "name": "crew",
+      "type": "string"
+     },
+     {
+      "name": "log",
+      "type": "string"
+     },
+     {
+      "name": "teams",
+      "type": "string"
+     },
+     {
+      "name": "biggest.game",
+      "type": "string"
+     },
+     {
+      "name": "biggest.slug",
+      "type": "string"
+     },
+     {
+      "name": "biggest.week",
+      "type": "integer"
+     },
+     {
+      "name": "biggest.qtr",
+      "type": "integer"
+     },
+     {
+      "name": "biggest.clock",
+      "type": "string"
+     },
+     {
+      "name": "biggest.on",
+      "type": "string"
+     },
+     {
+      "name": "biggest.for",
+      "type": "string"
+     },
+     {
+      "name": "biggest.type",
+      "type": "string"
+     },
+     {
+      "name": "biggest.yards",
+      "type": "integer"
+     },
+     {
+      "name": "biggest.swing",
+      "type": "number"
+     },
+     {
+      "name": "biggest.erased",
+      "type": "string"
+     },
+     {
+      "name": "biggest.erasedPts",
+      "type": "number"
+     },
+     {
+      "name": "biggest.late",
+      "type": "boolean"
+     },
+     {
+      "name": "biggest.desc",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "refs-types",
+   "path": "data/refs-types.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Referee crews this season: flags, yards and win-probability swing per game, home share.",
+   "schema": {
+    "fields": [
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "perGame",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "refhistory-refs",
+   "path": "data/refhistory-refs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Referee careers since 1999 and league-wide flag eras.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "first",
+      "type": "integer"
+     },
+     {
+      "name": "last",
+      "type": "integer"
+     },
+     {
+      "name": "active",
+      "type": "boolean"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "playoffs",
+      "type": "integer"
+     },
+     {
+      "name": "superBowls",
+      "type": "integer"
+     },
+     {
+      "name": "flagsPg",
+      "type": "number"
+     },
+     {
+      "name": "flagsEx",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "homeCover",
+      "type": "number"
+     },
+     {
+      "name": "over",
+      "type": "number"
+     },
+     {
+      "name": "homeShare",
+      "type": "number"
+     },
+     {
+      "name": "dpiEx",
+      "type": "number"
+     },
+     {
+      "name": "holdEx",
+      "type": "number"
+     },
+     {
+      "name": "roughEx",
+      "type": "number"
+     },
+     {
+      "name": "presnapEx",
+      "type": "number"
+     },
+     {
+      "name": "homeWinZ",
+      "type": "number"
+     },
+     {
+      "name": "overZ",
+      "type": "number"
+     },
+     {
+      "name": "seasons",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "refhistory-eras",
+   "path": "data/refhistory-eras.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Referee careers since 1999 and league-wide flag eras.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "flagsPg",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "homeShare",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sliding-games",
+   "path": "data/sliding-games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Sliding doors: the plays that flipped each game and the alternative outcomes.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "type": "integer"
+     },
+     {
+      "name": "home.id",
+      "type": "integer"
+     },
+     {
+      "name": "home.slug",
+      "type": "string"
+     },
+     {
+      "name": "home.abbr",
+      "type": "string"
+     },
+     {
+      "name": "home.nfl",
+      "type": "string"
+     },
+     {
+      "name": "home.name",
+      "type": "string"
+     },
+     {
+      "name": "home.city",
+      "type": "string"
+     },
+     {
+      "name": "home.full",
+      "type": "string"
+     },
+     {
+      "name": "home.conference",
+      "type": "string"
+     },
+     {
+      "name": "home.division",
+      "type": "string"
+     },
+     {
+      "name": "away.id",
+      "type": "integer"
+     },
+     {
+      "name": "away.slug",
+      "type": "string"
+     },
+     {
+      "name": "away.abbr",
+      "type": "string"
+     },
+     {
+      "name": "away.nfl",
+      "type": "string"
+     },
+     {
+      "name": "away.name",
+      "type": "string"
+     },
+     {
+      "name": "away.city",
+      "type": "string"
+     },
+     {
+      "name": "away.full",
+      "type": "string"
+     },
+     {
+      "name": "away.conference",
+      "type": "string"
+     },
+     {
+      "name": "away.division",
+      "type": "string"
+     },
+     {
+      "name": "hs",
+      "type": "integer"
+     },
+     {
+      "name": "as",
+      "type": "integer"
+     },
+     {
+      "name": "winner",
+      "type": "string"
+     },
+     {
+      "name": "curve",
+      "type": "string"
+     },
+     {
+      "name": "flips",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sliding-top",
+   "path": "data/sliding-top.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Sliding doors: the plays that flipped each game and the alternative outcomes.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game",
+      "type": "string"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "type": "integer"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "qtr",
+      "type": "integer"
+     },
+     {
+      "name": "clock",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "teamName",
+      "type": "string"
+     },
+     {
+      "name": "loser",
+      "type": "string"
+     },
+     {
+      "name": "loserName",
+      "type": "string"
+     },
+     {
+      "name": "actual",
+      "type": "number"
+     },
+     {
+      "name": "alt",
+      "type": "number"
+     },
+     {
+      "name": "gain",
+      "type": "number"
+     },
+     {
+      "name": "flipsGame",
+      "type": "boolean"
+     },
+     {
+      "name": "t",
+      "type": "integer"
+     },
+     {
+      "name": "headline",
+      "type": "string"
+     },
+     {
+      "name": "what",
+      "type": "string"
+     },
+     {
+      "name": "desc",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "market-games",
+   "path": "data/market-games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "type": "integer"
+     },
+     {
+      "name": "home.id",
+      "type": "integer"
+     },
+     {
+      "name": "home.slug",
+      "type": "string"
+     },
+     {
+      "name": "home.abbr",
+      "type": "string"
+     },
+     {
+      "name": "home.nfl",
+      "type": "string"
+     },
+     {
+      "name": "home.name",
+      "type": "string"
+     },
+     {
+      "name": "home.city",
+      "type": "string"
+     },
+     {
+      "name": "home.full",
+      "type": "string"
+     },
+     {
+      "name": "home.conference",
+      "type": "string"
+     },
+     {
+      "name": "home.division",
+      "type": "string"
+     },
+     {
+      "name": "away.id",
+      "type": "integer"
+     },
+     {
+      "name": "away.slug",
+      "type": "string"
+     },
+     {
+      "name": "away.abbr",
+      "type": "string"
+     },
+     {
+      "name": "away.nfl",
+      "type": "string"
+     },
+     {
+      "name": "away.name",
+      "type": "string"
+     },
+     {
+      "name": "away.city",
+      "type": "string"
+     },
+     {
+      "name": "away.full",
+      "type": "string"
+     },
+     {
+      "name": "away.conference",
+      "type": "string"
+     },
+     {
+      "name": "away.division",
+      "type": "string"
+     },
+     {
+      "name": "hs",
+      "type": "integer"
+     },
+     {
+      "name": "as",
+      "type": "integer"
+     },
+     {
+      "name": "line",
+      "type": "number"
+     },
+     {
+      "name": "real",
+      "type": "integer"
+     },
+     {
+      "name": "deserved",
+      "type": "number"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "realCover",
+      "type": "string"
+     },
+     {
+      "name": "snapCover",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "market-teams",
+   "path": "data/market-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.",
+   "schema": {
+    "fields": [
+     {
+      "name": "t.id",
+      "type": "integer"
+     },
+     {
+      "name": "t.slug",
+      "type": "string"
+     },
+     {
+      "name": "t.abbr",
+      "type": "string"
+     },
+     {
+      "name": "t.nfl",
+      "type": "string"
+     },
+     {
+      "name": "t.name",
+      "type": "string"
+     },
+     {
+      "name": "t.city",
+      "type": "string"
+     },
+     {
+      "name": "t.full",
+      "type": "string"
+     },
+     {
+      "name": "t.conference",
+      "type": "string"
+     },
+     {
+      "name": "t.division",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "market",
+      "type": "number"
+     },
+     {
+      "name": "snaps",
+      "type": "number"
+     },
+     {
+      "name": "results",
+      "type": "number"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "resGap",
+      "type": "number"
+     },
+     {
+      "name": "ats",
+      "type": "string"
+     },
+     {
+      "name": "snapAts",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "trend",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scheme-teams",
+   "path": "data/scheme-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scheme DNA: offensive and defensive tendencies per team.",
+   "schema": {
+    "fields": [
+     {
+      "name": "t.id",
+      "type": "integer"
+     },
+     {
+      "name": "t.slug",
+      "type": "string"
+     },
+     {
+      "name": "t.abbr",
+      "type": "string"
+     },
+     {
+      "name": "t.nfl",
+      "type": "string"
+     },
+     {
+      "name": "t.name",
+      "type": "string"
+     },
+     {
+      "name": "t.city",
+      "type": "string"
+     },
+     {
+      "name": "t.full",
+      "type": "string"
+     },
+     {
+      "name": "t.conference",
+      "type": "string"
+     },
+     {
+      "name": "t.division",
+      "type": "string"
+     },
+     {
+      "name": "off",
+      "type": "string"
+     },
+     {
+      "name": "def",
+      "type": "string"
+     },
+     {
+      "name": "twins",
+      "type": "string"
+     },
+     {
+      "name": "defTwins",
+      "type": "string"
+     },
+     {
+      "name": "map",
+      "type": "string"
+     },
+     {
+      "name": "tell.gun",
+      "type": "number"
+     },
+     {
+      "name": "tell.under",
+      "type": "number"
+     },
+     {
+      "name": "tell.gap",
+      "type": "number"
+     },
+     {
+      "name": "tell.rank",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.left-end.n",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.left-end.epa",
+      "type": "number"
+     },
+     {
+      "name": "gaps.right-tackle.n",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.right-tackle.epa",
+      "type": "number"
+     },
+     {
+      "name": "gaps.right-end.n",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.right-end.epa",
+      "type": "number"
+     },
+     {
+      "name": "gaps.middle.n",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.middle.epa",
+      "type": "number"
+     },
+     {
+      "name": "gaps.left-guard.n",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.left-guard.epa",
+      "type": "number"
+     },
+     {
+      "name": "gaps.left-tackle.n",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.left-tackle.epa",
+      "type": "number"
+     },
+     {
+      "name": "gaps.right-guard.n",
+      "type": "integer"
+     },
+     {
+      "name": "gaps.right-guard.epa",
+      "type": "number"
+     },
+     {
+      "name": "passMap.deep-middle.n",
+      "type": "integer"
+     },
+     {
+      "name": "passMap.deep-middle.epa",
+      "type": "number"
+     },
+     {
+      "name": "passMap.short-right.n",
+      "type": "integer"
+     },
+     {
+      "name": "passMap.short-right.epa",
+      "type": "number"
+     },
+     {
+      "name": "passMap.short-left.n",
+      "type": "integer"
+     },
+     {
+      "name": "passMap.short-left.epa",
+      "type": "number"
+     },
+     {
+      "name": "passMap.deep-left.n",
+      "type": "integer"
+     },
+     {
+      "name": "passMap.deep-left.epa",
+      "type": "number"
+     },
+     {
+      "name": "passMap.short-middle.n",
+      "type": "integer"
+     },
+     {
+      "name": "passMap.short-middle.epa",
+      "type": "number"
+     },
+     {
+      "name": "passMap.deep-right.n",
+      "type": "integer"
+     },
+     {
+      "name": "passMap.deep-right.epa",
+      "type": "number"
+     },
+     {
+      "name": "snaps",
+      "type": "integer"
+     },
+     {
+      "name": "ftnSnaps",
+      "type": "integer"
+     },
+     {
+      "name": "headline",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "scheme-traits",
+   "path": "data/scheme-traits.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scheme DNA: offensive and defensive tendencies per team.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "side",
+      "type": "string"
+     },
+     {
+      "name": "hint",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "paid-teams",
+   "path": "data/paid-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "t.id",
+      "type": "integer"
+     },
+     {
+      "name": "t.slug",
+      "type": "string"
+     },
+     {
+      "name": "t.abbr",
+      "type": "string"
+     },
+     {
+      "name": "t.name",
+      "type": "string"
+     },
+     {
+      "name": "t.full",
+      "type": "string"
+     },
+     {
+      "name": "cap",
+      "type": "number"
+     },
+     {
+      "name": "onField",
+      "type": "number"
+     },
+     {
+      "name": "onFieldPct",
+      "type": "number"
+     },
+     {
+      "name": "ir",
+      "type": "number"
+     },
+     {
+      "name": "idle",
+      "type": "number"
+     },
+     {
+      "name": "groups.QB.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.QB.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.QB.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.RB.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.RB.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.RB.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.WR.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.WR.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.WR.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.TE.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.TE.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.TE.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.OL.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.OL.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.OL.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.DL.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.DL.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.DL.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.LB.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.LB.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.LB.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.DB.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.DB.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.DB.n",
+      "type": "integer"
+     },
+     {
+      "name": "groups.ST.cap",
+      "type": "number"
+     },
+     {
+      "name": "groups.ST.on",
+      "type": "number"
+     },
+     {
+      "name": "groups.ST.n",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.id",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.slug",
+      "type": "string"
+     },
+     {
+      "name": "bargain.name",
+      "type": "string"
+     },
+     {
+      "name": "bargain.pos",
+      "type": "string"
+     },
+     {
+      "name": "bargain.group",
+      "type": "string"
+     },
+     {
+      "name": "bargain.status",
+      "type": "string"
+     },
+     {
+      "name": "bargain.injured",
+      "type": "boolean"
+     },
+     {
+      "name": "bargain.team.id",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.team.slug",
+      "type": "string"
+     },
+     {
+      "name": "bargain.team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "bargain.team.name",
+      "type": "string"
+     },
+     {
+      "name": "bargain.cap",
+      "type": "number"
+     },
+     {
+      "name": "bargain.capPct",
+      "type": "number"
+     },
+     {
+      "name": "bargain.cash",
+      "type": "number"
+     },
+     {
+      "name": "bargain.apy",
+      "type": "number"
+     },
+     {
+      "name": "bargain.guaranteed",
+      "type": "number"
+     },
+     {
+      "name": "bargain.years",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.signed",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.value",
+      "type": "number"
+     },
+     {
+      "name": "bargain.snaps",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.share",
+      "type": "number"
+     },
+     {
+      "name": "bargain.games",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.epa",
+      "type": "number"
+     },
+     {
+      "name": "bargain.plays",
+      "type": "integer"
+     },
+     {
+      "name": "bargain.epaPer",
+      "type": "number"
+     },
+     {
+      "name": "bargain.paidPct",
+      "type": "number"
+     },
+     {
+      "name": "bargain.playedPct",
+      "type": "number"
+     },
+     {
+      "name": "bargain.gap",
+      "type": "number"
+     },
+     {
+      "name": "bargain.metric",
+      "type": "string"
+     },
+     {
+      "name": "bargain.perEpa",
+      "type": "number"
+     },
+     {
+      "name": "pit.id",
+      "type": "integer"
+     },
+     {
+      "name": "pit.slug",
+      "type": "string"
+     },
+     {
+      "name": "pit.name",
+      "type": "string"
+     },
+     {
+      "name": "pit.pos",
+      "type": "string"
+     },
+     {
+      "name": "pit.group",
+      "type": "string"
+     },
+     {
+      "name": "pit.status",
+      "type": "string"
+     },
+     {
+      "name": "pit.injured",
+      "type": "boolean"
+     },
+     {
+      "name": "pit.team.id",
+      "type": "integer"
+     },
+     {
+      "name": "pit.team.slug",
+      "type": "string"
+     },
+     {
+      "name": "pit.team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "pit.team.name",
+      "type": "string"
+     },
+     {
+      "name": "pit.cap",
+      "type": "number"
+     },
+     {
+      "name": "pit.capPct",
+      "type": "number"
+     },
+     {
+      "name": "pit.cash",
+      "type": "number"
+     },
+     {
+      "name": "pit.apy",
+      "type": "number"
+     },
+     {
+      "name": "pit.guaranteed",
+      "type": "number"
+     },
+     {
+      "name": "pit.years",
+      "type": "integer"
+     },
+     {
+      "name": "pit.signed",
+      "type": "integer"
+     },
+     {
+      "name": "pit.value",
+      "type": "number"
+     },
+     {
+      "name": "pit.snaps",
+      "type": "integer"
+     },
+     {
+      "name": "pit.share",
+      "type": "number"
+     },
+     {
+      "name": "pit.games",
+      "type": "integer"
+     },
+     {
+      "name": "pit.epa",
+      "type": "number"
+     },
+     {
+      "name": "pit.plays",
+      "type": "integer"
+     },
+     {
+      "name": "pit.epaPer",
+      "type": "number"
+     },
+     {
+      "name": "pit.paidPct",
+      "type": "number"
+     },
+     {
+      "name": "pit.playedPct",
+      "type": "number"
+     },
+     {
+      "name": "pit.gap",
+      "type": "number"
+     },
+     {
+      "name": "pit.metric",
+      "type": "string"
+     },
+     {
+      "name": "pit.perEpa",
+      "type": "number"
+     },
+     {
+      "name": "valueScore",
+      "type": "number"
+     },
+     {
+      "name": "rank",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "paid-bargains",
+   "path": "data/paid-bargains.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "integer"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "pos",
+      "type": "string"
+     },
+     {
+      "name": "group",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "injured",
+      "type": "boolean"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "cap",
+      "type": "number"
+     },
+     {
+      "name": "capPct",
+      "type": "number"
+     },
+     {
+      "name": "cash",
+      "type": "number"
+     },
+     {
+      "name": "apy",
+      "type": "number"
+     },
+     {
+      "name": "guaranteed",
+      "type": "number"
+     },
+     {
+      "name": "years",
+      "type": "integer"
+     },
+     {
+      "name": "signed",
+      "type": "integer"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "snaps",
+      "type": "integer"
+     },
+     {
+      "name": "share",
+      "type": "number"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "epa",
+      "type": "number"
+     },
+     {
+      "name": "plays",
+      "type": "integer"
+     },
+     {
+      "name": "epaPer",
+      "type": "number"
+     },
+     {
+      "name": "paidPct",
+      "type": "number"
+     },
+     {
+      "name": "playedPct",
+      "type": "number"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "metric",
+      "type": "string"
+     },
+     {
+      "name": "perEpa",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "paid-waiting",
+   "path": "data/paid-waiting.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "integer"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "pos",
+      "type": "string"
+     },
+     {
+      "name": "group",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "injured",
+      "type": "boolean"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "cap",
+      "type": "number"
+     },
+     {
+      "name": "capPct",
+      "type": "number"
+     },
+     {
+      "name": "cash",
+      "type": "number"
+     },
+     {
+      "name": "apy",
+      "type": "number"
+     },
+     {
+      "name": "guaranteed",
+      "type": "number"
+     },
+     {
+      "name": "years",
+      "type": "integer"
+     },
+     {
+      "name": "signed",
+      "type": "integer"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "snaps",
+      "type": "integer"
+     },
+     {
+      "name": "share",
+      "type": "number"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "epa",
+      "type": "number"
+     },
+     {
+      "name": "plays",
+      "type": "integer"
+     },
+     {
+      "name": "epaPer",
+      "type": "number"
+     },
+     {
+      "name": "paidPct",
+      "type": "number"
+     },
+     {
+      "name": "playedPct",
+      "type": "number"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "metric",
+      "type": "string"
+     },
+     {
+      "name": "perEpa",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "paid-injured",
+   "path": "data/paid-injured.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "integer"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "pos",
+      "type": "string"
+     },
+     {
+      "name": "group",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "injured",
+      "type": "boolean"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "cap",
+      "type": "number"
+     },
+     {
+      "name": "capPct",
+      "type": "number"
+     },
+     {
+      "name": "cash",
+      "type": "number"
+     },
+     {
+      "name": "apy",
+      "type": "number"
+     },
+     {
+      "name": "guaranteed",
+      "type": "number"
+     },
+     {
+      "name": "years",
+      "type": "integer"
+     },
+     {
+      "name": "signed",
+      "type": "integer"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "snaps",
+      "type": "integer"
+     },
+     {
+      "name": "share",
+      "type": "number"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "epa",
+      "type": "number"
+     },
+     {
+      "name": "plays",
+      "type": "integer"
+     },
+     {
+      "name": "epaPer",
+      "type": "number"
+     },
+     {
+      "name": "paidPct",
+      "type": "number"
+     },
+     {
+      "name": "playedPct",
+      "type": "number"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "metric",
+      "type": "string"
+     },
+     {
+      "name": "perEpa",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "paid-quarterbacks",
+   "path": "data/paid-quarterbacks.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "integer"
+     },
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "pos",
+      "type": "string"
+     },
+     {
+      "name": "group",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "injured",
+      "type": "boolean"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "cap",
+      "type": "number"
+     },
+     {
+      "name": "capPct",
+      "type": "number"
+     },
+     {
+      "name": "cash",
+      "type": "number"
+     },
+     {
+      "name": "apy",
+      "type": "number"
+     },
+     {
+      "name": "guaranteed",
+      "type": "number"
+     },
+     {
+      "name": "years",
+      "type": "integer"
+     },
+     {
+      "name": "signed",
+      "type": "integer"
+     },
+     {
+      "name": "value",
+      "type": "number"
+     },
+     {
+      "name": "snaps",
+      "type": "integer"
+     },
+     {
+      "name": "share",
+      "type": "number"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "epa",
+      "type": "number"
+     },
+     {
+      "name": "plays",
+      "type": "integer"
+     },
+     {
+      "name": "epaPer",
+      "type": "number"
+     },
+     {
+      "name": "paidPct",
+      "type": "number"
+     },
+     {
+      "name": "playedPct",
+      "type": "number"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "metric",
+      "type": "string"
+     },
+     {
+      "name": "perEpa",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "loud-venues",
+   "path": "data/loud-venues.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "sid",
+      "type": "string"
+     },
+     {
+      "name": "stadium",
+      "type": "string"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.nfl",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "team.full",
+      "type": "string"
+     },
+     {
+      "name": "first",
+      "type": "integer"
+     },
+     {
+      "name": "last",
+      "type": "integer"
+     },
+     {
+      "name": "current",
+      "type": "boolean"
+     },
+     {
+      "name": "roof",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "noise",
+      "type": "number"
+     },
+     {
+      "name": "fsEff",
+      "type": "number"
+     },
+     {
+      "name": "toEff",
+      "type": "number"
+     },
+     {
+      "name": "t3Eff",
+      "type": "number"
+     },
+     {
+      "name": "pre",
+      "type": "number"
+     },
+     {
+      "name": "fs",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "cover",
+      "type": "number"
+     },
+     {
+      "name": "att",
+      "type": "integer"
+     },
+     {
+      "name": "late",
+      "type": "number"
+     },
+     {
+      "name": "seasons",
+      "type": "string"
+     },
+     {
+      "name": "victims",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "z",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "loud-ghosts",
+   "path": "data/loud-ghosts.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "sid",
+      "type": "string"
+     },
+     {
+      "name": "stadium",
+      "type": "string"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.nfl",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "team.full",
+      "type": "string"
+     },
+     {
+      "name": "first",
+      "type": "integer"
+     },
+     {
+      "name": "last",
+      "type": "integer"
+     },
+     {
+      "name": "current",
+      "type": "boolean"
+     },
+     {
+      "name": "roof",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "noise",
+      "type": "number"
+     },
+     {
+      "name": "fsEff",
+      "type": "number"
+     },
+     {
+      "name": "toEff",
+      "type": "number"
+     },
+     {
+      "name": "t3Eff",
+      "type": "number"
+     },
+     {
+      "name": "pre",
+      "type": "number"
+     },
+     {
+      "name": "fs",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "cover",
+      "type": "number"
+     },
+     {
+      "name": "att",
+      "type": "integer"
+     },
+     {
+      "name": "late",
+      "type": "number"
+     },
+     {
+      "name": "seasons",
+      "type": "string"
+     },
+     {
+      "name": "victims",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "z",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "loud-seasons",
+   "path": "data/loud-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "pre",
+      "type": "number"
+     },
+     {
+      "name": "fs",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "homeMargin",
+      "type": "number"
+     },
+     {
+      "name": "att",
+      "type": "integer"
+     },
+     {
+      "name": "noise",
+      "type": "number"
+     },
+     {
+      "name": "homePre",
+      "type": "number"
+     },
+     {
+      "name": "homeFs",
+      "type": "number"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "fsGap",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "loud-buckets",
+   "path": "data/loud-buckets.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "noise",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "loud-roofs",
+   "path": "data/loud-roofs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "roof",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "noise",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "turf-regions",
+   "path": "data/turf-regions.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
+   "schema": {
+    "fields": [
+     {
+      "name": "region",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "grass",
+      "type": "number"
+     },
+     {
+      "name": "turf",
+      "type": "number"
+     },
+     {
+      "name": "rr",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "type": "number"
+     },
+     {
+      "name": "hi",
+      "type": "number"
+     },
+     {
+      "name": "nG",
+      "type": "integer"
+     },
+     {
+      "name": "nT",
+      "type": "integer"
+     },
+     {
+      "name": "sig",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "turf-surfaces",
+   "path": "data/turf-surfaces.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
+   "schema": {
+    "fields": [
+     {
+      "name": "surface",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "cls",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "lower",
+      "type": "number"
+     },
+     {
+      "name": "all",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "turf-seasons",
+   "path": "data/turf-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "grass",
+      "type": "number"
+     },
+     {
+      "name": "turf",
+      "type": "number"
+     },
+     {
+      "name": "rr",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "type": "number"
+     },
+     {
+      "name": "hi",
+      "type": "number"
+     },
+     {
+      "name": "nG",
+      "type": "integer"
+     },
+     {
+      "name": "nT",
+      "type": "integer"
+     },
+     {
+      "name": "sig",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "turf-positions",
+   "path": "data/turf-positions.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
+   "schema": {
+    "fields": [
+     {
+      "name": "group",
+      "type": "string"
+     },
+     {
+      "name": "grass",
+      "type": "number"
+     },
+     {
+      "name": "turf",
+      "type": "number"
+     },
+     {
+      "name": "rr",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "type": "number"
+     },
+     {
+      "name": "hi",
+      "type": "number"
+     },
+     {
+      "name": "nG",
+      "type": "integer"
+     },
+     {
+      "name": "nT",
+      "type": "integer"
+     },
+     {
+      "name": "sig",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "turf-stadiums",
+   "path": "data/turf-stadiums.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "sid",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.nfl",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "team.full",
+      "type": "string"
+     },
+     {
+      "name": "cls",
+      "type": "string"
+     },
+     {
+      "name": "surface",
+      "type": "string"
+     },
+     {
+      "name": "first",
+      "type": "integer"
+     },
+     {
+      "name": "last",
+      "type": "integer"
+     },
+     {
+      "name": "current",
+      "type": "boolean"
+     },
+     {
+      "name": "fresh",
+      "type": "boolean"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "lower",
+      "type": "number"
+     },
+     {
+      "name": "all",
+      "type": "number"
+     },
+     {
+      "name": "severe",
+      "type": "number"
+     },
+     {
+      "name": "knee",
+      "type": "number"
+     },
+     {
+      "name": "rank",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-temp",
+   "path": "data/weather-temp.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "type": "number"
+     },
+     {
+      "name": "line",
+      "type": "number"
+     },
+     {
+      "name": "under",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "passRate",
+      "type": "number"
+     },
+     {
+      "name": "epa",
+      "type": "number"
+     },
+     {
+      "name": "to",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-wind",
+   "path": "data/weather-wind.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "type": "number"
+     },
+     {
+      "name": "line",
+      "type": "number"
+     },
+     {
+      "name": "under",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "passRate",
+      "type": "number"
+     },
+     {
+      "name": "epa",
+      "type": "number"
+     },
+     {
+      "name": "to",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-sky",
+   "path": "data/weather-sky.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "type": "number"
+     },
+     {
+      "name": "line",
+      "type": "number"
+     },
+     {
+      "name": "under",
+      "type": "number"
+     },
+     {
+      "name": "homeWin",
+      "type": "number"
+     },
+     {
+      "name": "passRate",
+      "type": "number"
+     },
+     {
+      "name": "epa",
+      "type": "number"
+     },
+     {
+      "name": "to",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-combo",
+   "path": "data/weather-combo.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "label",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "under",
+      "type": "number"
+     },
+     {
+      "name": "pts",
+      "type": "number"
+     },
+     {
+      "name": "line",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-domeCold-teams",
+   "path": "data/weather-domeCold-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.nfl",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "team.full",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-hostsCold",
+   "path": "data/weather-hostsCold.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.nfl",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "team.full",
+      "type": "string"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "type": "integer"
+     },
+     {
+      "name": "pct",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-qbs-best",
+   "path": "data/weather-qbs-best.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.nfl",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "team.full",
+      "type": "string"
+     },
+     {
+      "name": "cold",
+      "type": "integer"
+     },
+     {
+      "name": "coldW",
+      "type": "integer"
+     },
+     {
+      "name": "coldL",
+      "type": "integer"
+     },
+     {
+      "name": "coldEpa",
+      "type": "number"
+     },
+     {
+      "name": "warmEpa",
+      "type": "number"
+     },
+     {
+      "name": "diff",
+      "type": "number"
+     },
+     {
+      "name": "coldPts",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-qbs-worst",
+   "path": "data/weather-qbs-worst.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "team.id",
+      "type": "integer"
+     },
+     {
+      "name": "team.slug",
+      "type": "string"
+     },
+     {
+      "name": "team.abbr",
+      "type": "string"
+     },
+     {
+      "name": "team.nfl",
+      "type": "string"
+     },
+     {
+      "name": "team.name",
+      "type": "string"
+     },
+     {
+      "name": "team.full",
+      "type": "string"
+     },
+     {
+      "name": "cold",
+      "type": "integer"
+     },
+     {
+      "name": "coldW",
+      "type": "integer"
+     },
+     {
+      "name": "coldL",
+      "type": "integer"
+     },
+     {
+      "name": "coldEpa",
+      "type": "number"
+     },
+     {
+      "name": "warmEpa",
+      "type": "number"
+     },
+     {
+      "name": "diff",
+      "type": "number"
+     },
+     {
+      "name": "coldPts",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-coldest",
+   "path": "data/weather-coldest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "g",
+      "type": "string"
+     },
+     {
+      "name": "day",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "home.id",
+      "type": "integer"
+     },
+     {
+      "name": "home.slug",
+      "type": "string"
+     },
+     {
+      "name": "home.abbr",
+      "type": "string"
+     },
+     {
+      "name": "home.nfl",
+      "type": "string"
+     },
+     {
+      "name": "home.name",
+      "type": "string"
+     },
+     {
+      "name": "home.full",
+      "type": "string"
+     },
+     {
+      "name": "away.id",
+      "type": "integer"
+     },
+     {
+      "name": "away.slug",
+      "type": "string"
+     },
+     {
+      "name": "away.abbr",
+      "type": "string"
+     },
+     {
+      "name": "away.nfl",
+      "type": "string"
+     },
+     {
+      "name": "away.name",
+      "type": "string"
+     },
+     {
+      "name": "away.full",
+      "type": "string"
+     },
+     {
+      "name": "hs",
+      "type": "integer"
+     },
+     {
+      "name": "as",
+      "type": "integer"
+     },
+     {
+      "name": "temp",
+      "type": "number"
+     },
+     {
+      "name": "feels",
+      "type": "number"
+     },
+     {
+      "name": "wind",
+      "type": "number"
+     },
+     {
+      "name": "snow",
+      "type": "boolean"
+     },
+     {
+      "name": "rain",
+      "type": "boolean"
+     },
+     {
+      "name": "playoff",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-windiest",
+   "path": "data/weather-windiest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "g",
+      "type": "string"
+     },
+     {
+      "name": "day",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "home.id",
+      "type": "integer"
+     },
+     {
+      "name": "home.slug",
+      "type": "string"
+     },
+     {
+      "name": "home.abbr",
+      "type": "string"
+     },
+     {
+      "name": "home.nfl",
+      "type": "string"
+     },
+     {
+      "name": "home.name",
+      "type": "string"
+     },
+     {
+      "name": "home.full",
+      "type": "string"
+     },
+     {
+      "name": "away.id",
+      "type": "integer"
+     },
+     {
+      "name": "away.slug",
+      "type": "string"
+     },
+     {
+      "name": "away.abbr",
+      "type": "string"
+     },
+     {
+      "name": "away.nfl",
+      "type": "string"
+     },
+     {
+      "name": "away.name",
+      "type": "string"
+     },
+     {
+      "name": "away.full",
+      "type": "string"
+     },
+     {
+      "name": "hs",
+      "type": "integer"
+     },
+     {
+      "name": "as",
+      "type": "integer"
+     },
+     {
+      "name": "temp",
+      "type": "number"
+     },
+     {
+      "name": "feels",
+      "type": "number"
+     },
+     {
+      "name": "wind",
+      "type": "number"
+     },
+     {
+      "name": "snow",
+      "type": "boolean"
+     },
+     {
+      "name": "rain",
+      "type": "boolean"
+     },
+     {
+      "name": "playoff",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "weather-snowiest",
+   "path": "data/weather-snowiest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
+   "schema": {
+    "fields": [
+     {
+      "name": "g",
+      "type": "string"
+     },
+     {
+      "name": "day",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "home.id",
+      "type": "integer"
+     },
+     {
+      "name": "home.slug",
+      "type": "string"
+     },
+     {
+      "name": "home.abbr",
+      "type": "string"
+     },
+     {
+      "name": "home.nfl",
+      "type": "string"
+     },
+     {
+      "name": "home.name",
+      "type": "string"
+     },
+     {
+      "name": "home.full",
+      "type": "string"
+     },
+     {
+      "name": "away.id",
+      "type": "integer"
+     },
+     {
+      "name": "away.slug",
+      "type": "string"
+     },
+     {
+      "name": "away.abbr",
+      "type": "string"
+     },
+     {
+      "name": "away.nfl",
+      "type": "string"
+     },
+     {
+      "name": "away.name",
+      "type": "string"
+     },
+     {
+      "name": "away.full",
+      "type": "string"
+     },
+     {
+      "name": "hs",
+      "type": "integer"
+     },
+     {
+      "name": "as",
+      "type": "integer"
+     },
+     {
+      "name": "temp",
+      "type": "number"
+     },
+     {
+      "name": "feels",
+      "type": "number"
+     },
+     {
+      "name": "wind",
+      "type": "number"
+     },
+     {
+      "name": "snow",
+      "type": "boolean"
+     },
+     {
+      "name": "rain",
+      "type": "boolean"
+     },
+     {
+      "name": "playoff",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "forecast",
+   "path": "data/forecast.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Forecast for this week's outdoor games: temperature, wind, precipitation.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "kickoff",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "type": "string"
+     },
+     {
+      "name": "home.slug",
+      "type": "string"
+     },
+     {
+      "name": "home.abbr",
+      "type": "string"
+     },
+     {
+      "name": "home.name",
+      "type": "string"
+     },
+     {
+      "name": "away.slug",
+      "type": "string"
+     },
+     {
+      "name": "away.abbr",
+      "type": "string"
+     },
+     {
+      "name": "away.name",
+      "type": "string"
+     },
+     {
+      "name": "total",
+      "type": "number"
+     },
+     {
+      "name": "temp",
+      "type": "number"
+     },
+     {
+      "name": "feels",
+      "type": "number"
+     },
+     {
+      "name": "wind",
+      "type": "number"
+     },
+     {
+      "name": "gust",
+      "type": "number"
+     },
+     {
+      "name": "pop",
+      "type": "integer"
+     },
+     {
+      "name": "precip",
+      "type": "number"
+     },
+     {
+      "name": "snow",
+      "type": "number"
+     },
+     {
+      "name": "code",
+      "type": "integer"
+     },
+     {
+      "name": "similar.n",
+      "type": "integer"
+     },
+     {
+      "name": "similar.pts",
+      "type": "number"
+     },
+     {
+      "name": "similar.under",
+      "type": "number"
+     },
+     {
+      "name": "similar.line",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "validation-calib",
+   "path": "data/validation-calib.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model validation: calibration of win probability, luck regression, market gaps.",
+   "schema": {
+    "fields": [
+     {
+      "name": "bin",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "p",
+      "type": "number"
+     },
+     {
+      "name": "won",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "validation-luck",
+   "path": "data/validation-luck.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model validation: calibration of win probability, luck regression, market gaps.",
+   "schema": {
+    "fields": [
+     {
+      "name": "q",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "luck",
+      "type": "number"
+     },
+     {
+      "name": "r1",
+      "type": "number"
+     },
+     {
+      "name": "r2",
+      "type": "number"
+     },
+     {
+      "name": "d1",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "validation-market-quartiles",
+   "path": "data/validation-market-quartiles.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model validation: calibration of win probability, luck regression, market gaps.",
+   "schema": {
+    "fields": [
+     {
+      "name": "q",
+      "type": "integer"
+     },
+     {
+      "name": "n",
+      "type": "integer"
+     },
+     {
+      "name": "gap",
+      "type": "number"
+     },
+     {
+      "name": "ats",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "validation-clock-pts",
+   "path": "data/validation-clock-pts.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model validation: calibration of win probability, luck regression, market gaps.",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug",
+      "type": "string"
+     },
+     {
+      "name": "abbr",
+      "type": "string"
+     },
+     {
+      "name": "odd",
+      "type": "integer"
+     },
+     {
+      "name": "even",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "validation-clock-trend",
+   "path": "data/validation-clock-trend.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Model validation: calibration of win probability, luck regression, market gaps.",
+   "schema": {
+    "fields": [
+     {
+      "name": "week",
+      "type": "integer"
+     },
+     {
+      "name": "r",
+      "type": "number"
+     },
+     {
+      "name": "full",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "coaches-coaches",
+   "path": "data/coaches-coaches.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Coaches Lab: all 32 head coaches graded 0-100 (fourth downs, clock, challenges, one-score games), play-calling style, tenure, hot seat, and every career season since 1999.",
+   "schema": {
+    "fields": [
+     {
+      "name": "rank",
+      "type": "integer"
+     },
+     {
+      "name": "coach",
+      "type": "string"
+     },
+     {
+      "name": "coachSlug",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "teamSlug",
+      "type": "string"
+     },
+     {
+      "name": "teamName",
+      "type": "string"
+     },
+     {
+      "name": "division",
+      "type": "string"
+     },
+     {
+      "name": "gameDay.grade",
+      "type": "integer"
+     },
+     {
+      "name": "gameDay.letter",
+      "type": "string"
+     },
+     {
+      "name": "gameDay.z",
+      "type": "number"
+     },
+     {
+      "name": "grades.fourthDowns",
+      "type": "integer"
+     },
+     {
+      "name": "grades.clock",
+      "type": "integer"
+     },
+     {
+      "name": "grades.challenges",
+      "type": "integer"
+     },
+     {
+      "name": "grades.oneScore",
+      "type": "integer"
+     },
+     {
+      "name": "record.w",
+      "type": "integer"
+     },
+     {
+      "name": "record.l",
+      "type": "integer"
+     },
+     {
+      "name": "record.t",
+      "type": "integer"
+     },
+     {
+      "name": "record.pf",
+      "type": "integer"
+     },
+     {
+      "name": "record.pa",
+      "type": "integer"
+     },
+     {
+      "name": "record.deservedWins",
+      "type": "number"
+     },
+     {
+      "name": "record.winsVsDeserved",
+      "type": "number"
+     },
+     {
+      "name": "record.oneScoreW",
+      "type": "integer"
+     },
+     {
+      "name": "record.oneScoreL",
+      "type": "integer"
+     },
+     {
+      "name": "fourthDowns.graded",
+      "type": "integer"
+     },
+     {
+      "name": "fourthDowns.pointsLostPerGame",
+      "type": "number"
+     },
+     {
+      "name": "fourthDowns.pointsLost",
+      "type": "number"
+     },
+     {
+      "name": "fourthDowns.goCalls",
+      "type": "integer"
+     },
+     {
+      "name": "fourthDowns.wentOnGoCalls",
+      "type": "integer"
+     },
+     {
+      "name": "fourthDowns.goRate",
+      "type": "number"
+     },
+     {
+      "name": "fourthDowns.clearMisses",
+      "type": "integer"
+     },
+     {
+      "name": "clock.clockIQ",
+      "type": "integer"
+     },
+     {
+      "name": "clock.rank",
+      "type": "integer"
+     },
+     {
+      "name": "clock.twoMinutePointsVsExpected",
+      "type": "number"
+     },
+     {
+      "name": "clock.timeoutsBurnedPerGame",
+      "type": "number"
+     },
+     {
+      "name": "clock.closeLossesWithTimeouts",
+      "type": "integer"
+     },
+     {
+      "name": "clock.halvesLeftOnTable",
+      "type": "integer"
+     },
+     {
+      "name": "challenges.thrown",
+      "type": "integer"
+     },
+     {
+      "name": "challenges.won",
+      "type": "integer"
+     },
+     {
+      "name": "challenges.shrunkWinRate",
+      "type": "number"
+     },
+     {
+      "name": "twoPoint.attempts",
+      "type": "integer"
+     },
+     {
+      "name": "twoPoint.made",
+      "type": "integer"
+     },
+     {
+      "name": "style.passRateOverExpectedPctPoints",
+      "type": "number"
+     },
+     {
+      "name": "style.earlyDownPassRate",
+      "type": "number"
+     },
+     {
+      "name": "style.noHuddleRate",
+      "type": "number"
+     },
+     {
+      "name": "style.plays",
+      "type": "integer"
+     },
+     {
+      "name": "tenure.since",
+      "type": "integer"
+     },
+     {
+      "name": "tenure.seasonWithClub",
+      "type": "integer"
+     },
+     {
+      "name": "tenure.w",
+      "type": "integer"
+     },
+     {
+      "name": "tenure.l",
+      "type": "integer"
+     },
+     {
+      "name": "tenure.t",
+      "type": "integer"
+     },
+     {
+      "name": "tenure.winPct",
+      "type": "number"
+     },
+     {
+      "name": "tenure.seasonBefore",
+      "type": "integer"
+     },
+     {
+      "name": "tenure.winPctBefore",
+      "type": "number"
+     },
+     {
+      "name": "tenure.change",
+      "type": "number"
+     },
+     {
+      "name": "career.seasons",
+      "type": "integer"
+     },
+     {
+      "name": "career.w",
+      "type": "integer"
+     },
+     {
+      "name": "career.l",
+      "type": "integer"
+     },
+     {
+      "name": "career.t",
+      "type": "integer"
+     },
+     {
+      "name": "career.winPct",
+      "type": "number"
+     },
+     {
+      "name": "career.playoffW",
+      "type": "integer"
+     },
+     {
+      "name": "career.playoffL",
+      "type": "integer"
+     },
+     {
+      "name": "career.playoffSeasons",
+      "type": "integer"
+     },
+     {
+      "name": "career.superBowlTitles",
+      "type": "integer"
+     },
+     {
+      "name": "career.superBowlTrips",
+      "type": "integer"
+     },
+     {
+      "name": "career.teams",
+      "type": "string"
+     },
+     {
+      "name": "career.firstSeason",
+      "type": "integer"
+     },
+     {
+      "name": "hotSeat.score",
+      "type": "integer"
+     },
+     {
+      "name": "hotSeat.record",
+      "type": "number"
+     },
+     {
+      "name": "hotSeat.quality",
+      "type": "number"
+     },
+     {
+      "name": "hotSeat.trend",
+      "type": "number"
+     },
+     {
+      "name": "hotSeat.prior",
+      "type": "number"
+     },
+     {
+      "name": "hotSeat.tenureFactor",
+      "type": "number"
+     },
+     {
+      "name": "page",
+      "type": "string"
+     },
+     {
+      "name": "teamPage",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "coaches-careerSeasons",
+   "path": "data/coaches-careerSeasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Coaches Lab: all 32 head coaches graded 0-100 (fourth downs, clock, challenges, one-score games), play-calling style, tenure, hot seat, and every career season since 1999.",
+   "schema": {
+    "fields": [
+     {
+      "name": "coach",
+      "type": "string"
+     },
+     {
+      "name": "coachSlug",
+      "type": "string"
+     },
+     {
+      "name": "currentTeam",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "w",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "type": "integer"
+     },
+     {
+      "name": "t",
+      "type": "integer"
+     },
+     {
+      "name": "pf",
+      "type": "integer"
+     },
+     {
+      "name": "pa",
+      "type": "integer"
+     },
+     {
+      "name": "winPct",
+      "type": "number"
+     },
+     {
+      "name": "playoffW",
+      "type": "integer"
+     },
+     {
+      "name": "playoffL",
+      "type": "integer"
+     },
+     {
+      "name": "playoffResult",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}

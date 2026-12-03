@@ -13,18 +13,18 @@ Nick Sirianni,nick-sirianni,PHI,2023,PHI,11,6,0,433,428,0.647,0,1,Lost Wild Card
 Nick Sirianni,nick-sirianni,PHI,2024,PHI,14,3,0,463,303,0.824,4,0,Won Super Bowl
 Nick Sirianni,nick-sirianni,PHI,2025,PHI,11,6,0,379,325,0.647,0,1,Lost Wild Card
 Nick Sirianni,nick-sirianni,PHI,2026,PHI,4,7,0,206,275,0.364,0,0,
-Klint Kubiak,klint-kubiak,LV,2026,LV,4,7,0,275,327,0.364,0,0,
 Joe Brady,joe-brady,BUF,2026,BUF,10,1,0,326,218,0.909,0,0,
 Kevin O'Connell,kevin-oconnell,MIN,2022,MIN,13,4,0,424,427,0.765,0,1,Lost Wild Card
 Kevin O'Connell,kevin-oconnell,MIN,2023,MIN,7,10,0,344,362,0.412,0,0,
 Kevin O'Connell,kevin-oconnell,MIN,2024,MIN,14,3,0,432,332,0.824,0,1,Lost Wild Card
 Kevin O'Connell,kevin-oconnell,MIN,2025,MIN,9,8,0,344,333,0.529,0,0,
-Kevin O'Connell,kevin-oconnell,MIN,2026,MIN,7,3,0,186,161,0.7,0,0,
+Kevin O'Connell,kevin-oconnell,MIN,2026,MIN,8,3,0,214,175,0.727,0,0,
 Brian Schottenheimer,brian-schottenheimer,DAL,2025,DAL,7,9,1,471,511,0.441,0,0,
 Brian Schottenheimer,brian-schottenheimer,DAL,2026,DAL,5,7,0,375,351,0.417,0,0,
+Klint Kubiak,klint-kubiak,LV,2026,LV,5,7,0,291,340,0.417,0,0,
 Dave Canales,dave-canales,CAR,2024,CAR,5,12,0,341,534,0.294,0,0,
 Dave Canales,dave-canales,CAR,2025,CAR,8,9,0,311,380,0.471,0,1,Lost Wild Card
-Dave Canales,dave-canales,CAR,2026,CAR,5,5,0,254,269,0.5,0,0,
+Dave Canales,dave-canales,CAR,2026,CAR,6,5,0,292,289,0.545,0,0,
 Kyle Shanahan,kyle-shanahan,SF,2017,SF,6,10,0,331,383,0.375,0,0,
 Kyle Shanahan,kyle-shanahan,SF,2018,SF,4,12,0,342,435,0.25,0,0,
 Kyle Shanahan,kyle-shanahan,SF,2019,SF,13,3,0,479,310,0.813,2,1,Lost Super Bowl
@@ -34,7 +34,7 @@ Kyle Shanahan,kyle-shanahan,SF,2022,SF,13,4,0,450,277,0.765,2,1,Lost Conference
 Kyle Shanahan,kyle-shanahan,SF,2023,SF,12,5,0,491,298,0.706,2,1,Lost Super Bowl
 Kyle Shanahan,kyle-shanahan,SF,2024,SF,6,11,0,389,436,0.353,0,0,
 Kyle Shanahan,kyle-shanahan,SF,2025,SF,12,5,0,437,371,0.706,1,1,Lost Divisional
-Kyle Shanahan,kyle-shanahan,SF,2026,SF,9,1,0,316,206,0.9,0,0,
+Kyle Shanahan,kyle-shanahan,SF,2026,SF,10,1,0,336,223,0.909,0,0,
 Mike McCarthy,mike-mccarthy,PIT,2006,GB,8,8,0,301,366,0.5,0,0,
 Mike McCarthy,mike-mccarthy,PIT,2007,GB,13,3,0,435,291,0.813,1,1,Lost Conference
 Mike McCarthy,mike-mccarthy,PIT,2008,GB,6,10,0,419,380,0.375,0,0,
@@ -91,11 +91,12 @@ Matt LaFleur,matt-lafleur,GB,2024,GB,11,6,0,460,338,0.647,0,1,Lost Wild Card
 Matt LaFleur,matt-lafleur,GB,2025,GB,9,7,1,391,360,0.559,0,1,Lost Wild Card
 Matt LaFleur,matt-lafleur,GB,2026,GB,6,5,0,239,247,0.545,0,0,
 Kellen Moore,kellen-moore,NO,2025,NO,6,11,0,306,383,0.353,0,0,
-Kellen Moore,kellen-moore,NO,2026,NO,3,7,0,215,257,0.3,0,0,
+Kellen Moore,kellen-moore,NO,2026,NO,3,8,0,224,276,0.273,0,0,
 DeMeco Ryans,demeco-ryans,HOU,2023,HOU,10,7,0,377,353,0.588,1,1,Lost Divisional
 DeMeco Ryans,demeco-ryans,HOU,2024,HOU,10,7,0,372,372,0.588,1,1,Lost Divisional
 DeMeco Ryans,demeco-ryans,HOU,2025,HOU,12,5,0,404,295,0.706,1,1,Lost Divisional
-DeMeco Ryans,demeco-ryans,HOU,2026,HOU,4,6,0,259,222,0.4,0,0,
+DeMeco Ryans,demeco-ryans,HOU,2026,HOU,5,6,0,285,245,0.455,0,0,
+Mike LaFleur,mike-lafleur,ARI,2026,ARI,3,9,0,208,350,0.25,0,0,
 Zac Taylor,zac-taylor,CIN,2019,CIN,2,14,0,279,420,0.125,0,0,
 Zac Taylor,zac-taylor,CIN,2020,CIN,4,11,1,311,424,0.281,0,0,
 Zac Taylor,zac-taylor,CIN,2021,CIN,10,7,0,460,376,0.588,3,1,Lost Super Bowl
@@ -103,10 +104,22 @@ Zac Taylor,zac-taylor,CIN,2022,CIN,12,4,0,418,322,0.75,2,1,Lost Conference
 Zac Taylor,zac-taylor,CIN,2023,CIN,9,8,0,366,384,0.529,0,0,
 Zac Taylor,zac-taylor,CIN,2024,CIN,9,8,0,472,434,0.529,0,0,
 Zac Taylor,zac-taylor,CIN,2025,CIN,6,11,0,414,492,0.353,0,0,
-Zac Taylor,zac-taylor,CIN,2026,CIN,7,3,0,298,215,0.7,0,0,
-Mike LaFleur,mike-lafleur,ARI,2026,ARI,3,8,0,191,323,0.273,0,0,
-Jeff Hafley,jeff-hafley,MIA,2026,MIA,1,9,0,157,250,0.1,0,0,
-Jesse Minter,jesse-minter,BAL,2026,BAL,4,7,0,242,294,0.364,0,0,
+Zac Taylor,zac-taylor,CIN,2026,CIN,8,3,0,317,224,0.727,0,0,
+Jeff Hafley,jeff-hafley,MIA,2026,MIA,1,10,0,169,273,0.091,0,0,
+Jesse Minter,jesse-minter,BAL,2026,BAL,4,8,0,265,320,0.333,0,0,
+Todd Bowles,todd-bowles,TB,2011,MIA,2,1,0,73,67,0.667,0,0,
+Todd Bowles,todd-bowles,TB,2015,NYJ,10,6,0,387,314,0.625,0,0,
+Todd Bowles,todd-bowles,TB,2016,NYJ,5,11,0,275,409,0.313,0,0,
+Todd Bowles,todd-bowles,TB,2017,NYJ,5,11,0,298,382,0.313,0,0,
+Todd Bowles,todd-bowles,TB,2018,NYJ,4,12,0,333,441,0.25,0,0,
+Todd Bowles,todd-bowles,TB,2022,TB,8,9,0,313,358,0.471,0,1,Lost Wild Card
+Todd Bowles,todd-bowles,TB,2023,TB,9,8,0,348,325,0.529,1,1,Lost Divisional
+Todd Bowles,todd-bowles,TB,2024,TB,10,7,0,502,385,0.588,0,1,Lost Wild Card
+Todd Bowles,todd-bowles,TB,2025,TB,8,9,0,380,411,0.471,0,0,
+Todd Bowles,todd-bowles,TB,2026,TB,3,8,0,243,247,0.273,0,0,
+Mike Macdonald,mike-macdonald,SEA,2024,SEA,10,7,0,375,368,0.588,0,0,
+Mike Macdonald,mike-macdonald,SEA,2025,SEA,14,3,0,483,292,0.824,3,0,Won Super Bowl
+Mike Macdonald,mike-macdonald,SEA,2026,SEA,6,5,0,240,195,0.545,0,0,
 Mike Vrabel,mike-vrabel,NE,2018,TEN,9,7,0,310,303,0.563,0,0,
 Mike Vrabel,mike-vrabel,NE,2019,TEN,9,7,0,402,331,0.563,2,1,Lost Conference
 Mike Vrabel,mike-vrabel,NE,2020,TEN,11,5,0,491,439,0.688,0,1,Lost Wild Card
@@ -114,21 +127,9 @@ Mike Vrabel,mike-vrabel,NE,2021,TEN,12,5,0,419,354,0.706,0,1,Lost Divisional
 Mike Vrabel,mike-vrabel,NE,2022,TEN,7,10,0,298,359,0.412,0,0,
 Mike Vrabel,mike-vrabel,NE,2023,TEN,6,11,0,305,367,0.353,0,0,
 Mike Vrabel,mike-vrabel,NE,2025,NE,14,3,0,490,320,0.824,3,1,Lost Super Bowl
-Mike Vrabel,mike-vrabel,NE,2026,NE,5,5,0,221,242,0.5,0,0,
-Mike Macdonald,mike-macdonald,SEA,2024,SEA,10,7,0,375,368,0.588,0,0,
-Mike Macdonald,mike-macdonald,SEA,2025,SEA,14,3,0,483,292,0.824,3,0,Won Super Bowl
-Mike Macdonald,mike-macdonald,SEA,2026,SEA,6,4,0,223,175,0.6,0,0,
-Jim Harbaugh,jim-harbaugh,LAC,2011,SF,13,3,0,380,229,0.813,1,1,Lost Conference
-Jim Harbaugh,jim-harbaugh,LAC,2012,SF,11,4,1,397,273,0.719,2,1,Lost Super Bowl
-Jim Harbaugh,jim-harbaugh,LAC,2013,SF,12,4,0,406,272,0.75,2,1,Lost Conference
-Jim Harbaugh,jim-harbaugh,LAC,2014,SF,8,8,0,306,340,0.5,0,0,
-Jim Harbaugh,jim-harbaugh,LAC,2024,LAC,11,6,0,402,301,0.647,0,1,Lost Wild Card
-Jim Harbaugh,jim-harbaugh,LAC,2025,LAC,11,6,0,368,340,0.647,0,1,Lost Wild Card
-Jim Harbaugh,jim-harbaugh,LAC,2026,LAC,1,9,0,168,266,0.1,0,0,
+Mike Vrabel,mike-vrabel,NE,2026,NE,6,5,0,256,252,0.545,0,0,
 Liam Coen,liam-coen,JAX,2025,JAX,13,4,0,474,336,0.765,0,1,Lost Wild Card
-Liam Coen,liam-coen,JAX,2026,JAX,7,3,0,287,167,0.7,0,0,
-Aaron Glenn,aaron-glenn,NYJ,2025,NYJ,3,14,0,300,503,0.176,0,0,
-Aaron Glenn,aaron-glenn,NYJ,2026,NYJ,3,8,0,221,278,0.273,0,0,
+Liam Coen,liam-coen,JAX,2026,JAX,8,3,0,324,187,0.727,0,0,
 John Harbaugh,john-harbaugh,NYG,2008,BAL,11,5,0,385,244,0.688,2,1,Lost Conference
 John Harbaugh,john-harbaugh,NYG,2009,BAL,9,7,0,391,261,0.563,1,1,Lost Divisional
 John Harbaugh,john-harbaugh,NYG,2010,BAL,12,4,0,357,270,0.75,1,1,Lost Divisional
@@ -147,7 +148,14 @@ John Harbaugh,john-harbaugh,NYG,2022,BAL,10,7,0,350,315,0.588,0,1,Lost Wild Card
 John Harbaugh,john-harbaugh,NYG,2023,BAL,13,4,0,483,280,0.765,1,1,Lost Conference
 John Harbaugh,john-harbaugh,NYG,2024,BAL,12,5,0,518,361,0.706,1,1,Lost Divisional
 John Harbaugh,john-harbaugh,NYG,2025,BAL,8,9,0,424,398,0.471,0,0,
-John Harbaugh,john-harbaugh,NYG,2026,NYG,6,3,1,226,214,0.65,0,0,
+John Harbaugh,john-harbaugh,NYG,2026,NYG,7,3,1,260,244,0.682,0,0,
+Jim Harbaugh,jim-harbaugh,LAC,2011,SF,13,3,0,380,229,0.813,1,1,Lost Conference
+Jim Harbaugh,jim-harbaugh,LAC,2012,SF,11,4,1,397,273,0.719,2,1,Lost Super Bowl
+Jim Harbaugh,jim-harbaugh,LAC,2013,SF,12,4,0,406,272,0.75,2,1,Lost Conference
+Jim Harbaugh,jim-harbaugh,LAC,2014,SF,8,8,0,306,340,0.5,0,0,
+Jim Harbaugh,jim-harbaugh,LAC,2024,LAC,11,6,0,402,301,0.647,0,1,Lost Wild Card
+Jim Harbaugh,jim-harbaugh,LAC,2025,LAC,11,6,0,368,340,0.647,0,1,Lost Wild Card
+Jim Harbaugh,jim-harbaugh,LAC,2026,LAC,1,10,0,178,301,0.091,0,0,
 Dan Quinn,dan-quinn,WAS,2015,ATL,8,8,0,339,345,0.5,0,0,
 Dan Quinn,dan-quinn,WAS,2016,ATL,11,5,0,540,406,0.688,2,1,Lost Super Bowl
 Dan Quinn,dan-quinn,WAS,2017,ATL,10,6,0,353,315,0.625,1,1,Lost Divisional
@@ -156,11 +164,9 @@ Dan Quinn,dan-quinn,WAS,2019,ATL,7,9,0,381,399,0.438,0,0,
 Dan Quinn,dan-quinn,WAS,2020,ATL,0,5,0,122,161,0,0,0,
 Dan Quinn,dan-quinn,WAS,2024,WAS,12,5,0,485,391,0.706,2,1,Lost Conference
 Dan Quinn,dan-quinn,WAS,2025,WAS,5,12,0,356,451,0.294,0,0,
-Dan Quinn,dan-quinn,WAS,2026,WAS,4,5,1,218,243,0.45,0,0,
-Shane Steichen,shane-steichen,IND,2023,IND,9,8,0,396,415,0.529,0,0,
-Shane Steichen,shane-steichen,IND,2024,IND,8,9,0,377,427,0.471,0,0,
-Shane Steichen,shane-steichen,IND,2025,IND,8,9,0,466,412,0.471,0,0,
-Shane Steichen,shane-steichen,IND,2026,IND,3,8,0,211,297,0.273,0,0,
+Dan Quinn,dan-quinn,WAS,2026,WAS,5,5,1,245,260,0.5,0,0,
+Aaron Glenn,aaron-glenn,NYJ,2025,NYJ,3,14,0,300,503,0.176,0,0,
+Aaron Glenn,aaron-glenn,NYJ,2026,NYJ,4,8,0,244,290,0.333,0,0,
 Sean McVay,sean-mcvay,LA,2017,LA,11,5,0,478,329,0.688,0,1,Lost Wild Card
 Sean McVay,sean-mcvay,LA,2018,LA,13,3,0,527,384,0.813,2,1,Lost Super Bowl
 Sean McVay,sean-mcvay,LA,2019,LA,9,7,0,394,364,0.563,0,0,
@@ -171,21 +177,22 @@ Sean McVay,sean-mcvay,LA,2023,LA,10,7,0,404,377,0.588,0,1,Lost Wild Card
 Sean McVay,sean-mcvay,LA,2024,LA,10,7,0,367,386,0.588,1,1,Lost Divisional
 Sean McVay,sean-mcvay,LA,2025,LA,12,5,0,518,346,0.706,2,1,Lost Conference
 Sean McVay,sean-mcvay,LA,2026,LA,7,4,0,274,200,0.636,0,0,
+Shane Steichen,shane-steichen,IND,2023,IND,9,8,0,396,415,0.529,0,0,
+Shane Steichen,shane-steichen,IND,2024,IND,8,9,0,377,427,0.471,0,0,
+Shane Steichen,shane-steichen,IND,2025,IND,8,9,0,466,412,0.471,0,0,
+Shane Steichen,shane-steichen,IND,2026,IND,3,9,0,241,331,0.25,0,0,
 Robert Saleh,robert-saleh,TEN,2021,NYJ,4,13,0,310,504,0.235,0,0,
 Robert Saleh,robert-saleh,TEN,2022,NYJ,7,10,0,296,316,0.412,0,0,
 Robert Saleh,robert-saleh,TEN,2023,NYJ,7,10,0,268,355,0.412,0,0,
 Robert Saleh,robert-saleh,TEN,2024,NYJ,5,12,0,338,404,0.294,0,0,
-Robert Saleh,robert-saleh,TEN,2026,TEN,1,9,0,197,290,0.1,0,0,
-Todd Bowles,todd-bowles,TB,2011,MIA,2,1,0,73,67,0.667,0,0,
-Todd Bowles,todd-bowles,TB,2015,NYJ,10,6,0,387,314,0.625,0,0,
-Todd Bowles,todd-bowles,TB,2016,NYJ,5,11,0,275,409,0.313,0,0,
-Todd Bowles,todd-bowles,TB,2017,NYJ,5,11,0,298,382,0.313,0,0,
-Todd Bowles,todd-bowles,TB,2018,NYJ,4,12,0,333,441,0.25,0,0,
-Todd Bowles,todd-bowles,TB,2022,TB,8,9,0,313,358,0.471,0,1,Lost Wild Card
-Todd Bowles,todd-bowles,TB,2023,TB,9,8,0,348,325,0.529,1,1,Lost Divisional
-Todd Bowles,todd-bowles,TB,2024,TB,10,7,0,502,385,0.588,0,1,Lost Wild Card
-Todd Bowles,todd-bowles,TB,2025,TB,8,9,0,380,411,0.471,0,0,
-Todd Bowles,todd-bowles,TB,2026,TB,3,7,0,223,209,0.3,0,0,
+Robert Saleh,robert-saleh,TEN,2026,TEN,1,10,0,217,327,0.091,0,0,
+Kevin Stefanski,kevin-stefanski,ATL,2020,CLE,11,5,0,408,419,0.688,1,1,Lost Divisional
+Kevin Stefanski,kevin-stefanski,ATL,2021,CLE,8,9,0,349,371,0.471,0,0,
+Kevin Stefanski,kevin-stefanski,ATL,2022,CLE,7,10,0,361,381,0.412,0,0,
+Kevin Stefanski,kevin-stefanski,ATL,2023,CLE,11,6,0,396,362,0.647,0,1,Lost Wild Card
+Kevin Stefanski,kevin-stefanski,ATL,2024,CLE,3,14,0,258,435,0.176,0,0,
+Kevin Stefanski,kevin-stefanski,ATL,2025,CLE,5,12,0,279,379,0.294,0,0,
+Kevin Stefanski,kevin-stefanski,ATL,2026,ATL,3,8,0,215,286,0.273,0,0,
 Sean Payton,sean-payton,DEN,2006,NO,10,6,0,413,322,0.625,1,1,Lost Conference
 Sean Payton,sean-payton,DEN,2007,NO,7,9,0,379,388,0.438,0,0,
 Sean Payton,sean-payton,DEN,2008,NO,8,8,0,463,393,0.5,0,0,
@@ -205,11 +212,4 @@ Sean Payton,sean-payton,DEN,2023,DEN,8,9,0,357,413,0.471,0,0,
 Sean Payton,sean-payton,DEN,2024,DEN,10,7,0,425,311,0.588,0,1,Lost Wild Card
 Sean Payton,sean-payton,DEN,2025,DEN,14,3,0,401,311,0.824,1,1,Lost Conference
 Sean Payton,sean-payton,DEN,2026,DEN,8,3,0,241,237,0.727,0,0,
-Todd Monken,todd-monken,CLE,2026,CLE,6,4,0,188,220,0.6,0,0,
-Kevin Stefanski,kevin-stefanski,ATL,2020,CLE,11,5,0,408,419,0.688,1,1,Lost Divisional
-Kevin Stefanski,kevin-stefanski,ATL,2021,CLE,8,9,0,349,371,0.471,0,0,
-Kevin Stefanski,kevin-stefanski,ATL,2022,CLE,7,10,0,361,381,0.412,0,0,
-Kevin Stefanski,kevin-stefanski,ATL,2023,CLE,11,6,0,396,362,0.647,0,1,Lost Wild Card
-Kevin Stefanski,kevin-stefanski,ATL,2024,CLE,3,14,0,258,435,0.176,0,0,
-Kevin Stefanski,kevin-stefanski,ATL,2025,CLE,5,12,0,279,379,0.294,0,0,
-Kevin Stefanski,kevin-stefanski,ATL,2026,ATL,3,7,0,201,258,0.3,0,0,
+Todd Monken,todd-monken,CLE,2026,CLE,6,5,0,201,236,0.545,0,0,

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "NFL Analytics Open Data (Pigskin Nightly)"
+abstract: "Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from https://pigskinnightly.com."
+authors:
+  - name: "Pigskin Nightly"
+    website: "https://pigskinnightly.com"
+version: "2026.12.03"
+date-released: "2026-12-03"
+doi: "10.5281/zenodo.24786119"
+license: CC-BY-4.0
+url: "https://pigskinnightly.com/lab"
+repository: "https://github.com/nightlydata-official/nfl-analytics-open-data"
+keywords:
+  - "football"
+  - "sports"
+  - "tabular"
+  - "nfl"
+  - "sports analytics"
+  - "open data"

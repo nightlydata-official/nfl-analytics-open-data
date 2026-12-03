@@ -1,3 +1,4 @@
 t.id,t.slug,t.abbr,t.nfl,t.name,t.city,t.full,t.conference,t.division,gp,w,l,ties,realPct,realSeed,realDiv,realConf,dW,dSd,dL,dPct,dSeed,dDiv,dConf,luckW,netEpp,status,robbedGames,luckyGames
-7,broncos,DEN,DEN,Broncos,Denver,Denver Broncos,AFC,AFC West,11,8,3,0,0.727,4,2,5,5.1,1.1,5.9,0.464,,2,11,2.9,-0.026,borrowed,[],"[{""slug"":""2026-11-08-den-at-car"",""week"":9,""opp"":""Panthers"",""score"":""26-21""}]"
+7,broncos,DEN,DEN,Broncos,Denver,Denver Broncos,AFC,AFC West,11,8,3,0,0.727,4,2,5,5,1.1,6,0.455,,2,11,3,-0.026,borrowed,[],"[{""slug"":""2026-11-08-den-at-car"",""week"":9,""opp"":""Panthers"",""score"":""26-21""}]"
 16,vikings,MIN,MIN,Vikings,Minnesota,Minnesota Vikings,NFC,NFC North,11,8,3,0,0.727,6,3,4,6.3,1.2,4.7,0.573,,3,7,1.7,-0.008,borrowed,[],[]
+17,patriots,NE,NE,Patriots,New England,New England Patriots,AFC,AFC East,11,6,5,0,0.545,7,2,7,5.9,0.9,5.1,0.536,,2,8,0.1,-0.011,borrowed,[],[]

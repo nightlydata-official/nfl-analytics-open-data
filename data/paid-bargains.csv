@@ -1,20 +1,18 @@
 id,slug,name,pos,group,status,injured,team.id,team.slug,team.abbr,team.name,cap,capPct,cash,apy,guaranteed,years,signed,value,snaps,share,games,epa,plays,epaPer,paidPct,playedPct,gap,metric,perEpa
-3919512,jessie-bates-iii,Jessie Bates III,S,DB,Active,false,30,jaguars,JAX,Jaguars,0.65,0.002,0.65,16.005,36,4,2023,64.02,655,1,10,,0,,0.19,0.98,0.79,snaps,
-14880,kirk-cousins,Kirk Cousins,QB,QB,Active,false,16,vikings,MIN,Vikings,0.65,0.002,0.65,11.3,11.3,1,2026,11.3,711,1,11,28.8661,462,0.0625,0.16,0.89,0.73,epa,0.02
-4429939,jawhar-jordan,Jawhar Jordan,RB,RB,Active,false,34,texans,HOU,Texans,0.2896,0.001,0.2896,0.2475,0,1,2026,0.2475,14,0.0212,1,1.6,7,0.2286,0.13,0.85,0.72,epa,0.18
-4362748,tyler-badie,Tyler Badie,RB,RB,Active,false,7,broncos,DEN,Broncos,0.735,0.002,0.735,1.075,0,1,2026,1.075,65,0.0917,6,7.6584,15,0.5106,0.2,0.92,0.72,epa,0.1
-4688432,elijah-ponder,Elijah Ponder,ED,DL,Active,false,17,patriots,NE,Patriots,1.01,0.003,1.005,0.9933,0.115,3,2025,2.98,465,0.7635,10,,0,,0.24,0.96,0.72,snaps,
-4360277,jalen-redmond,Jalen Redmond,IDL,DL,Active,false,16,vikings,MIN,Vikings,1.075,0.003,1.075,1.075,0,1,2026,1.075,500,0.8224,10,,0,,0.29,0.99,0.7,snaps,
-4431523,connor-colby,Connor Colby,RG,OL,Active,false,25,49ers,SF,49ers,1.0304,0.003,1.005,1.0754,0.1017,4,2025,4.3017,617,1,10,,0,,0.28,0.92,0.64,snaps,
-2576925,darren-waller,Darren Waller,TE,TE,Active,false,29,panthers,CAR,Panthers,1.075,0.003,1.3,1.3,0,1,2026,1.3,349,0.4979,10,15.5885,42,0.3712,0.28,0.92,0.64,epa,0.07
-4243003,ronnie-rivers,Ronnie Rivers,RB,RB,Active,false,14,rams,LAR,Rams,0.905,0.003,1.015,1.251,0.3303,1,2026,1.251,25,0.0317,5,2.0418,21,0.0972,0.23,0.85,0.62,epa,0.44
-4608686,kyle-monangai,Kyle Monangai,RB,RB,Active,false,3,bears,CHI,Bears,1.037,0.003,1.005,1.082,0.1281,4,2025,4.3281,179,0.2249,6,4.7421,84,0.0565,0.27,0.89,0.62,epa,0.22
-4685116,dj-herman,DJ Herman,FB,RB,Active,false,15,dolphins,MIA,Dolphins,1.0333,,,1.0333,0,3,2026,3.1,231,0.3812,10,2.6874,7,0.3839,0.25,0.86,0.61,epa,0.38
-4566190,kahlil-benson,Kahlil Benson,LG,OL,Active,false,12,chiefs,KC,Chiefs,1.0333,,,1.0333,0,3,2026,3.1,695,0.9929,11,,0,,0.29,0.87,0.58,snaps,
-4383409,jalen-sundell,Jalen Sundell,LT,OL,Active,false,26,seahawks,SEA,Seahawks,1.075,0.003,1.075,0.9433,0,3,2024,2.83,650,0.9985,10,,0,,0.32,0.9,0.58,snaps,
-4683243,mitchell-evans,Mitchell Evans,TE,TE,Active,false,29,panthers,CAR,Panthers,1.1027,0.004,1.005,1.1477,0.391,4,2025,4.591,322,0.4593,10,8.2623,21,0.3934,0.31,0.88,0.57,epa,0.13
-4569559,devaughn-vele,Devaughn Vele,WR,WR,Active,false,18,saints,NO,Saints,1.075,0.003,1.075,1.0311,0.1045,4,2024,4.1245,627,0.9087,10,19.0514,69,0.2761,0.37,0.93,0.56,epa,0.06
-4432668,denzel-burke,Denzel Burke,CB,DB,Active,false,22,cardinals,ARI,Cardinals,1.0851,0.003,1.005,1.1301,0.3202,4,2025,4.5202,635,0.8819,11,,0,,0.32,0.87,0.55,snaps,
-4683553,austin-booker,Austin Booker,ED,DL,Active,false,3,bears,CHI,Bears,1.1623,0.004,1.075,1.0923,0.3491,4,2024,4.3691,411,0.6452,11,,0,,0.39,0.9,0.51,snaps,
-4427404,cam-hart,Cam Hart,CB,DB,Active,false,24,chargers,LAC,Chargers,1.166,0.004,1.075,1.096,0.3639,4,2024,4.3839,553,0.882,10,,0,,0.38,0.87,0.49,snaps,
-4432571,tarheeb-still,Tarheeb Still,CB,DB,Active,false,24,chargers,LAC,Chargers,1.1689,0.004,1.075,1.0989,0.3757,4,2024,4.3957,549,0.8756,9,,0,,0.38,0.86,0.48,snaps,
+3919512,jessie-bates-iii,Jessie Bates III,S,DB,Active,false,30,jaguars,JAX,Jaguars,0.65,0.002,0.65,16.005,36,4,2023,64.02,725,1,11,,0,,0.2,0.98,0.78,snaps,
+14880,kirk-cousins,Kirk Cousins,QB,QB,Active,false,16,vikings,MIN,Vikings,0.65,0.002,0.65,11.3,11.3,1,2026,11.3,775,1,12,28.8661,462,0.0625,0.16,0.89,0.73,epa,0.02
+4688432,elijah-ponder,Elijah Ponder,ED,DL,Active,false,17,patriots,NE,Patriots,1.01,0.003,1.005,0.9933,0.115,3,2025,2.98,514,0.7626,11,,0,,0.24,0.97,0.73,snaps,
+4362748,tyler-badie,Tyler Badie,RB,RB,Active,false,7,broncos,DEN,Broncos,0.735,0.002,0.735,1.075,0,1,2026,1.075,65,0.0917,6,7.6584,15,0.5106,0.19,0.91,0.72,epa,0.1
+4360277,jalen-redmond,Jalen Redmond,IDL,DL,Active,false,16,vikings,MIN,Vikings,1.075,0.003,1.075,1.075,0,1,2026,1.075,556,0.8299,11,,0,,0.29,0.99,0.7,snaps,
+4431523,connor-colby,Connor Colby,LG,OL,Active,false,25,49ers,SF,49ers,1.0304,0.003,1.005,1.0754,0.1017,4,2025,4.3017,681,1,11,,0,,0.28,0.93,0.65,snaps,
+2576925,darren-waller,Darren Waller,TE,TE,Active,false,29,panthers,CAR,Panthers,1.075,0.003,1.3,1.3,0,1,2026,1.3,380,0.4987,11,14.4812,45,0.3218,0.28,0.92,0.64,epa,0.07
+4608686,kyle-monangai,Kyle Monangai,RB,RB,Active,false,3,bears,CHI,Bears,1.037,0.003,1.005,1.082,0.1281,4,2025,4.3281,179,0.2249,6,4.7421,84,0.0565,0.26,0.88,0.62,epa,0.22
+4685116,dj-herman,DJ Herman,FB,RB,Active,false,15,dolphins,MIA,Dolphins,1.0333,,,1.0333,0,3,2026,3.1,258,0.38,11,2.6874,7,0.3839,0.25,0.85,0.6,epa,0.38
+4383409,jalen-sundell,Jalen Sundell,C,OL,Active,false,26,seahawks,SEA,Seahawks,1.075,0.003,1.075,0.9433,0,3,2024,2.83,717,0.9986,11,,0,,0.32,0.92,0.6,snaps,
+4566190,kahlil-benson,Kahlil Benson,LT,OL,Active,false,12,chiefs,KC,Chiefs,1.0333,,,1.0333,0,3,2026,3.1,695,0.9929,11,,0,,0.29,0.88,0.59,snaps,
+4683243,mitchell-evans,Mitchell Evans,TE,TE,Active,false,29,panthers,CAR,Panthers,1.1027,0.004,1.005,1.1477,0.391,4,2025,4.591,359,0.4711,11,9.9487,25,0.3979,0.32,0.88,0.56,epa,0.11
+4569559,devaughn-vele,Devaughn Vele,WR,WR,Active,false,18,saints,NO,Saints,1.075,0.003,1.075,1.0311,0.1045,4,2024,4.1245,691,0.908,11,19.0514,69,0.2761,0.37,0.92,0.55,epa,0.06
+4432668,denzel-burke,Denzel Burke,CB,DB,Active,false,22,cardinals,ARI,Cardinals,1.0851,0.003,1.005,1.1301,0.3202,4,2025,4.5202,684,0.8758,12,,0,,0.33,0.87,0.54,snaps,
+5093973,levi-drake-rodriguez,Levi Drake Rodriguez,IDL,DL,Active,false,16,vikings,MIN,Vikings,1.1015,0.004,1.075,1.0315,0.106,4,2024,4.126,410,0.6119,11,,0,,0.32,0.86,0.54,snaps,
+4683553,austin-booker,Austin Booker,ED,DL,Active,false,3,bears,CHI,Bears,1.1623,0.004,1.075,1.0923,0.3491,4,2024,4.3691,411,0.6452,11,,0,,0.38,0.89,0.51,snaps,
+4427404,cam-hart,Cam Hart,CB,DB,Active,false,24,chargers,LAC,Chargers,1.166,0.004,1.075,1.096,0.3639,4,2024,4.3839,607,0.8913,11,,0,,0.39,0.88,0.49,snaps,

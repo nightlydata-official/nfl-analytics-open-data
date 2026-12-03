@@ -1,8 +1,8 @@
 surface,name,cls,games,lower,all
-astroturf,AstroTurf,turf,206,2.09,4.95
-fieldturf,FieldTurf,turf,2236,1.94,4.49
+astroturf,AstroTurf,turf,208,2.08,4.95
+fieldturf,FieldTurf,turf,2240,1.94,4.49
 sportturf,SportTurf,turf,524,1.9,4.3
-matrixturf,Matrix turf,turf,439,1.88,4.34
+matrixturf,Matrix turf,turf,442,1.89,4.34
 a_turf,A-Turf,turf,196,1.82,4.19
-grass,Natural grass,grass,4872,1.77,4.24
+grass,Natural grass,grass,4884,1.77,4.24
 astroplay,AstroPlay,turf,122,1.7,3.84

@@ -3,7 +3,7 @@
 
 Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated every week from the live data on [pigskinnightly.com](https://pigskinnightly.com/lab?utm_source=github).
 
-Last update: **2026-11-30** · 50 tables · License: **CC BY 4.0**
+Last update: **2026-12-03** · 50 tables · License: **CC BY 4.0**
 
 ## Tables
 
@@ -12,8 +12,8 @@ Deserved standings: real record vs the record the play-by-play says each team ea
 
 - `data/standings-rows.csv` (32 rows, 29 columns)
 - `data/standings-conferences.csv` (2 rows, 2 columns)
-- `data/standings-borrowed.csv` (2 rows, 29 columns)
-- `data/standings-lockedOut.csv` (2 rows, 29 columns)
+- `data/standings-borrowed.csv` (3 rows, 29 columns)
+- `data/standings-lockedOut.csv` (3 rows, 29 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=standings
 
@@ -21,7 +21,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=standings
 Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.
 
 - `data/clock-teams.csv` (32 rows, 30 columns)
-- `data/clock-moments.csv` (129 rows, 10 columns)
+- `data/clock-moments.csv` (130 rows, 10 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=clock
 
@@ -44,15 +44,15 @@ Live JSON: https://pigskinnightly.com/api/lab?part=refhistory
 ### sliding
 Sliding doors: the plays that flipped each game and the alternative outcomes.
 
-- `data/sliding-games.csv` (177 rows, 25 columns)
-- `data/sliding-top.csv` (174 rows, 18 columns)
+- `data/sliding-games.csv` (179 rows, 25 columns)
+- `data/sliding-top.csv` (176 rows, 18 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=sliding
 
 ### market
 Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.
 
-- `data/market-games.csv` (177 rows, 28 columns)
+- `data/market-games.csv` (179 rows, 28 columns)
 - `data/market-teams.csv` (32 rows, 19 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=market
@@ -69,7 +69,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=scheme
 Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.
 
 - `data/paid-teams.csv` (32 rows, 99 columns)
-- `data/paid-bargains.csv` (19 rows, 30 columns)
+- `data/paid-bargains.csv` (17 rows, 30 columns)
 - `data/paid-waiting.csv` (18 rows, 30 columns)
 - `data/paid-injured.csv` (18 rows, 30 columns)
 - `data/paid-quarterbacks.csv` (38 rows, 30 columns)
@@ -142,6 +142,8 @@ Coaches Lab: all 32 head coaches graded 0-100 (fourth downs, clock, challenges, 
 Live JSON: https://pigskinnightly.com/api/lab?part=coaches
 
 ## How to cite
+DOI: [10.5281/zenodo.24786119](https://doi.org/10.5281/zenodo.24786119) (Zenodo, always resolves to the latest version)
+
 
 > Source: Pigskin Nightly, pigskinnightly.com (CC BY 4.0)
 

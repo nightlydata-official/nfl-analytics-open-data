@@ -1,0 +1,44 @@
+{
+ "title": "NFL Analytics Open Data (Pigskin Nightly)",
+ "upload_type": "dataset",
+ "description": "<p>Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from <a href=\"https://pigskinnightly.com\">pigskinnightly.com</a>.</p>",
+ "creators": [
+  {
+   "name": "Pigskin Nightly",
+   "affiliation": "CR OU OÜ"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "2026.12.03",
+ "keywords": [
+  "football",
+  "sports",
+  "tabular",
+  "nfl",
+  "sports analytics",
+  "open data"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://pigskinnightly.com/lab",
+   "relation": "isDocumentedBy",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/nightlydata-official/nfl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/nightlydata/nfl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://www.kaggle.com/datasets/nightlydata/nfl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  }
+ ]
+}

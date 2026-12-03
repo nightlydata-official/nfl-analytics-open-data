@@ -2,13 +2,14 @@ kind,good,slug,week,opp,qtr,clock,desc,text,team
 burned,false,2026-11-25-gb-at-lar,12,Packers,4,12:46,Timeout #1 by LA at 12:46.,Offensive timeout with 12:46 left in Q4,rams
 drill,true,2026-11-26-chi-at-det,12,Bears,2,1:07,16-J.Goff pass incomplete deep left to 87-S.LaPorta [50-G.Jarrett].,Touchdown drive started with 1:07 left in the half,lions
 burned,false,2026-11-26-phi-at-dal,12,Eagles,4,7:14,Timeout #2 by DAL at 07:14.,Offensive timeout with 7:14 left in Q4,cowboys
-died,false,2026-11-26-kc-at-buf,12,Bills,4,0:04,"16-T.Bass 57 yard field goal is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",Lost by 3 with 2 timeouts never used,chiefs
 burned,false,2026-11-29-wsh-at-ari,12,Cardinals,4,8:15,Timeout #1 by WAS at 08:15.,Offensive timeout with 8:15 left in Q4,commanders
+died,false,2026-11-26-kc-at-buf,12,Bills,4,0:04,"16-T.Bass 57 yard field goal is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman.",Lost by 3 with 2 timeouts never used,chiefs
 died,false,2026-11-29-bal-at-hou,12,Texans,5,4:35,"15-K.Fairbairn 57 yard field goal is GOOD, Center-40-A.Brinkman, Holder-38-K.Kroeger.",Lost by 3 with 2 timeouts never used,ravens
 burned,false,2026-11-29-bal-at-hou,12,Texans,4,7:57,"11-J.Brissett left guard to BAL 24 for no gain (39-H.To'oTo'o). Baltimore challenged the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",Offensive timeout with 7:57 left in Q4,ravens
 burned,false,2026-11-27-den-at-pit,12,Broncos,4,9:05,Timeout #1 by PIT at 09:05.,Offensive timeout with 9:05 left in Q4,steelers
 burned,false,2026-11-29-sea-at-sf,12,Seahawks,4,6:59,Timeout #1 by SF at 06:59.,Offensive timeout with 6:59 left in Q4,49ers
 burned,false,2026-11-29-ne-at-lac,12,Chargers,3,1:49,Timeout #1 by NE at 01:49.,Offensive timeout with 1:49 left in Q3,patriots
+drill,true,2026-11-29-lv-at-cle,12,Raiders,2,0:59,4-D.Watson pass incomplete short middle to 22-D.Sampson.,Touchdown drive started with 0:59 left in the half,browns
 burned,false,2026-11-22-no-at-chi,11,Bears,4,8:57,Timeout #2 by NO at 08:57.,Offensive timeout with 8:57 left in Q4,saints
 kneel,false,2026-11-22-pit-at-phi,11,Steelers,2,0:54,26-S.Barkley left tackle to PHI 27 for -3 yards (5-J.Ramsey).,"Ran out the half with 54s and 3 timeouts left, ball at the own 30",eagles
 burned,false,2026-11-22-jax-at-nyg,11,Jaguars,3,13:30,Timeout #1 by NYG at 13:30.,Offensive timeout with 13:30 left in Q3,giants
@@ -43,16 +44,16 @@ drill,true,2026-11-02-chi-at-sea,8,Bears,2,0:57,14-S.Darnold pass incomplete sho
 burned,false,2026-11-01-kc-at-den,8,Broncos,3,2:28,Timeout #1 by KC at 02:28.,Offensive timeout with 2:28 left in Q3,chiefs
 burned,false,2026-11-01-bal-at-buf,8,Ravens,4,9:35,Timeout #1 by BUF at 09:35.,Offensive timeout with 9:35 left in Q4,bills
 burned,false,2026-11-01-bal-at-buf,8,Ravens,4,7:30,Timeout #2 by BUF at 07:30.,Offensive timeout with 7:30 left in Q4,bills
-burned,false,2026-11-01-bal-at-buf,8,Bills,3,12:22,Timeout #1 by BAL at 12:22.,Offensive timeout with 12:22 left in Q3,ravens
 burned,false,2026-11-01-ne-at-mia,8,Patriots,3,12:13,Timeout #1 by MIA at 12:13.,Offensive timeout with 12:13 left in Q3,dolphins
+burned,false,2026-11-01-bal-at-buf,8,Bills,3,12:22,Timeout #1 by BAL at 12:22.,Offensive timeout with 12:22 left in Q3,ravens
 drill,true,2026-11-01-cle-at-pit,8,Browns,2,0:40,30-J.Warren up the middle pushed ob at CLE 46 for 23 yards (9-G.Delpit).,Touchdown drive started with 0:40 left in the half,steelers
 burned,false,2026-11-01-cle-at-pit,8,Browns,4,7:05,Timeout #1 by PIT at 07:05.,Offensive timeout with 7:05 left in Q4,steelers
 drill,true,2026-11-01-ind-at-jax,8,Colts,2,1:03,"16-T.Lawrence sacked at JAX 40 for -8 yards (91-J.Tuimoloau). FUMBLES (91-J.Tuimoloau) [91-J.Tuimoloau], RECOVERED by IND-55-C.Curry at JAX 38. 55-C.Curry to JAX 31 for 7 yards (70-C.Van Lanen).",Touchdown drive started with 1:03 left in the half,jaguars
-burned,false,2026-11-01-ind-at-jax,8,Jaguars,3,4:48,Timeout #1 by IND at 04:48.,Offensive timeout with 4:48 left in Q3,colts
-burned,false,2026-11-01-ind-at-jax,8,Jaguars,4,10:23,"5-A.Richardson scrambles right tackle pushed ob at IND 43 for 5 yards (57-Bry.Thomas). Indianapolis challenged the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands. (Timeout #2.)",Offensive timeout with 10:23 left in Q4,colts
 burned,false,2026-11-01-cle-at-pit,8,Steelers,3,11:11,Timeout #1 by CLE at 11:11.,Offensive timeout with 11:11 left in Q3,browns
 kneel,false,2026-11-01-atl-at-tb,8,Falcons,2,1:26,7-B.Irving left end to TB 49 for 13 yards (99-C.Thomas; 31-X.Watts).,"Ran out the half with 86s and 2 timeouts left, ball at the own 36",buccaneers
 burned,false,2026-11-01-atl-at-tb,8,Falcons,4,11:13,Timeout #1 by TB at 11:13.,Offensive timeout with 11:13 left in Q4,buccaneers
+burned,false,2026-11-01-ind-at-jax,8,Jaguars,3,4:48,Timeout #1 by IND at 04:48.,Offensive timeout with 4:48 left in Q3,colts
+burned,false,2026-11-01-ind-at-jax,8,Jaguars,4,10:23,"5-A.Richardson scrambles right tackle pushed ob at IND 43 for 5 yards (57-Bry.Thomas). Indianapolis challenged the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands. (Timeout #2.)",Offensive timeout with 10:23 left in Q4,colts
 burned,false,2026-10-25-lar-at-lv,7,Raiders,4,7:50,Timeout #1 by LA at 07:50.,Offensive timeout with 7:50 left in Q4,rams
 burned,false,2026-10-22-ne-at-chi,7,Patriots,4,9:40,Timeout #1 by CHI at 09:40.,Offensive timeout with 9:40 left in Q4,bears
 burned,false,2026-10-25-lar-at-lv,7,Rams,3,11:21,Timeout #1 by LV at 11:21.,Offensive timeout with 11:21 left in Q3,raiders
@@ -63,8 +64,8 @@ burned,false,2026-10-25-mia-at-nyj,7,Dolphins,3,10:49,Timeout #1 by NYJ at 10:49
 drill,true,2026-10-22-ne-at-chi,7,Bears,2,0:09,10-D.Maye pass deep middle to 1-A.Brown to CHI 48 for 18 yards (24-M.Muhammad).,Touchdown drive started with 0:09 left in the half,patriots
 died,false,2026-10-25-ind-at-min,7,Vikings,4,0:34,1-K.Murray kneels to IND 43 for -1 yards.,Lost by 6 with 1 timeout never used,colts
 died,false,2026-10-25-cle-at-ten,7,Browns,4,0:03,"25-A.Szmyt 32 yard field goal is GOOD, Center-50-R.Sunahara, Holder-13-C.Bojorquez.",Lost by 3 with 3 timeouts never used,titans
-burned,false,2026-10-18-buf-at-lv,6,Bills,3,0:08,"8-K.Cousins pass incomplete short left to 1-T.Tucker. Las Vegas challenged the incomplete pass ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",Offensive timeout with 0:08 left in Q3,raiders
 drill,true,2026-10-18-no-at-nyg,6,Giants,2,1:11,6-T.Shough scrambles right end to NYG 3 for 25 yards (49-T.Edmunds; 20-G.Newsome).,Touchdown drive started with 1:11 left in the half,saints
+burned,false,2026-10-18-buf-at-lv,6,Bills,3,0:08,"8-K.Cousins pass incomplete short left to 1-T.Tucker. Las Vegas challenged the incomplete pass ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",Offensive timeout with 0:08 left in Q3,raiders
 drill,true,2026-10-18-hou-at-jax,6,Jaguars,2,0:48,7-C.Stroud pass deep middle to 13-J.Noel to JAX 13 for 50 yards (4-Jar.Jones).,Touchdown drive started with 0:48 left in the half,texans
 burned,false,2026-10-18-ari-at-lar,6,Rams,4,10:09,Timeout #1 by ARI at 10:09.,Offensive timeout with 10:09 left in Q4,cardinals
 burned,false,2026-10-18-dal-at-gb,6,Packers,4,9:26,"4-D.Prescott pass incomplete deep left to 3-G.Pickens. Dallas challenged the incomplete pass ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",Offensive timeout with 9:26 left in Q4,cowboys
@@ -92,8 +93,8 @@ burned,false,2026-10-01-pit-at-cle,4,Steelers,4,7:39,Timeout #1 by CLE at 07:39.
 died,false,2026-10-04-gb-at-tb,4,Packers,4,0:02,10-J.Love kneels to GB 30 for -5 yards.,Lost by 3 with 1 timeout never used,buccaneers
 burned,false,2026-09-27-ari-at-sf,3,49ers,3,4:29,Timeout #1 by ARI at 04:29.,Offensive timeout with 4:29 left in Q3,cardinals
 burned,false,2026-09-27-ten-at-nyg,3,Titans,4,13:33,Timeout #1 by NYG at 13:33.,Offensive timeout with 13:33 left in Q4,giants
-burned,false,2026-09-27-bal-at-dal,3,Cowboys,3,4:27,Timeout #1 by BAL at 04:27.,Offensive timeout with 4:27 left in Q3,ravens
 burned,false,2026-09-27-kc-at-mia,3,Chiefs,4,10:41,Timeout #1 by MIA at 10:41.,Offensive timeout with 10:41 left in Q4,dolphins
+burned,false,2026-09-27-bal-at-dal,3,Cowboys,3,4:27,Timeout #1 by BAL at 04:27.,Offensive timeout with 4:27 left in Q3,ravens
 died,false,2026-09-27-cin-at-pit,3,Steelers,4,0:17,8-A.Rodgers kneels to PIT 49 for -1 yards.,Lost by 3 with 1 timeout never used,bengals
 burned,false,2026-09-27-cin-at-pit,3,Bengals,4,11:09,Timeout #1 by PIT at 11:09.,Offensive timeout with 11:09 left in Q4,steelers
 burned,false,2026-09-27-ne-at-jax,3,Patriots,3,2:16,Timeout #1 by JAX at 02:16.,Offensive timeout with 2:16 left in Q3,jaguars
@@ -110,10 +111,10 @@ burned,false,2026-09-20-cin-at-hou,2,Texans,4,5:24,Timeout #1 by CIN at 05:24.,O
 burned,false,2026-09-20-jax-at-den,2,Broncos,4,9:50,Timeout #1 by JAX at 09:50.,Offensive timeout with 9:50 left in Q4,jaguars
 died,false,2026-09-20-gb-at-nyj,2,Packers,5,5:26,"28-T.Smack 26 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",Lost by 3 with 1 timeout never used,jets
 burned,false,2026-09-20-gb-at-nyj,2,Packers,4,5:31,Timeout #1 by NYJ at 05:31.,Offensive timeout with 5:31 left in Q4,jets
-burned,false,2026-09-20-ind-at-kc,2,Chiefs,4,9:38,"17-D.Jones pass short left to 10-K.Allen to KC 25 for 5 yards (8-K.Fulton) [51-R.Thomas]. Indianapolis challenged the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",Offensive timeout with 9:38 left in Q4,colts
 burned,false,2026-09-20-cle-at-tb,2,Buccaneers,3,8:12,Timeout #1 by CLE at 08:12.,Offensive timeout with 8:12 left in Q3,browns
-burned,false,2026-09-20-phi-at-ten,2,Eagles,4,6:08,Timeout #1 by TEN at 06:08.,Offensive timeout with 6:08 left in Q4,titans
 died,false,2026-09-20-cle-at-tb,2,Browns,4,0:18,4-D.Watson kneels to CLE 19 for -1 yards.,Lost by 4 with 1 timeout never used,buccaneers
+burned,false,2026-09-20-ind-at-kc,2,Chiefs,4,9:38,"17-D.Jones pass short left to 10-K.Allen to KC 25 for 5 yards (8-K.Fulton) [51-R.Thomas]. Indianapolis challenged the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",Offensive timeout with 9:38 left in Q4,colts
+burned,false,2026-09-20-phi-at-ten,2,Eagles,4,6:08,Timeout #1 by TEN at 06:08.,Offensive timeout with 6:08 left in Q4,titans
 burned,false,2026-09-13-mia-at-lv,1,Dolphins,4,9:04,Timeout #2 by LV at 09:04.,Offensive timeout with 9:04 left in Q4,raiders
 drill,true,2026-09-13-dal-at-nyg,1,Cowboys,2,0:49,6-J.Dart pass incomplete short left to 1-M.Nabers.,Touchdown drive started with 0:49 left in the half,giants
 burned,false,2026-09-09-ne-at-sea,1,Patriots,3,6:12,Timeout #1 by SEA at 06:12.,Offensive timeout with 6:12 left in Q3,seahawks
