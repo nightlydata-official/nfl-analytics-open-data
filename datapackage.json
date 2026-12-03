@@ -3,7 +3,7 @@
  "title": "NFL Analytics Open Data (Pigskin Nightly)",
  "description": "Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from https://pigskinnightly.com.",
  "version": "2026.12.03",
- "created": "2026-12-03T14:18:59.528Z",
+ "created": "2026-12-03T14:45:27.712Z",
  "homepage": "https://pigskinnightly.com/lab",
  "licenses": [
   {
@@ -44,118 +44,147 @@
     "fields": [
      {
       "name": "t.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "t.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "t.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "t.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "t.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "t.city",
+      "description": "Team: city",
       "type": "string"
      },
      {
       "name": "t.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "t.conference",
+      "description": "Team: conference",
       "type": "string"
      },
      {
       "name": "t.division",
+      "description": "Team: division",
       "type": "string"
      },
      {
       "name": "gp",
+      "description": "Games played",
       "type": "integer"
      },
      {
       "name": "w",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "l",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "ties",
+      "description": "Ties",
       "type": "integer"
      },
      {
       "name": "realPct",
+      "description": "Real percentage",
       "type": "number"
      },
      {
       "name": "realSeed",
+      "description": "Real playoff seed",
       "type": "integer"
      },
      {
       "name": "realDiv",
+      "description": "Real division",
       "type": "integer"
      },
      {
       "name": "realConf",
+      "description": "Real conference",
       "type": "integer"
      },
      {
       "name": "dW",
+      "description": "Draws wins",
       "type": "number"
      },
      {
       "name": "dSd",
+      "description": "Draws standard deviation",
       "type": "number"
      },
      {
       "name": "dL",
+      "description": "Draws losses",
       "type": "number"
      },
      {
       "name": "dPct",
+      "description": "Draws percentage",
       "type": "number"
      },
      {
       "name": "dSeed",
+      "description": "Draws playoff seed",
       "type": "integer"
      },
      {
       "name": "dDiv",
+      "description": "Draws division",
       "type": "integer"
      },
      {
       "name": "dConf",
+      "description": "Draws conference",
       "type": "integer"
      },
      {
       "name": "luckW",
+      "description": "Luck wins",
       "type": "number"
      },
      {
       "name": "netEpp",
+      "description": "Net EPA per play",
       "type": "number"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
       "name": "robbedGames",
+      "description": "Robbed games",
       "type": "string"
      },
      {
       "name": "luckyGames",
+      "description": "Lucky games",
       "type": "string"
      }
     ]
@@ -172,10 +201,12 @@
     "fields": [
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "divisions",
+      "description": "Divisions",
       "type": "string"
      }
     ]
@@ -192,118 +223,147 @@
     "fields": [
      {
       "name": "t.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "t.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "t.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "t.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "t.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "t.city",
+      "description": "Team: city",
       "type": "string"
      },
      {
       "name": "t.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "t.conference",
+      "description": "Team: conference",
       "type": "string"
      },
      {
       "name": "t.division",
+      "description": "Team: division",
       "type": "string"
      },
      {
       "name": "gp",
+      "description": "Games played",
       "type": "integer"
      },
      {
       "name": "w",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "l",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "ties",
+      "description": "Ties",
       "type": "integer"
      },
      {
       "name": "realPct",
+      "description": "Real percentage",
       "type": "number"
      },
      {
       "name": "realSeed",
+      "description": "Real playoff seed",
       "type": "integer"
      },
      {
       "name": "realDiv",
+      "description": "Real division",
       "type": "integer"
      },
      {
       "name": "realConf",
+      "description": "Real conference",
       "type": "integer"
      },
      {
       "name": "dW",
+      "description": "Draws wins",
       "type": "number"
      },
      {
       "name": "dSd",
+      "description": "Draws standard deviation",
       "type": "number"
      },
      {
       "name": "dL",
+      "description": "Draws losses",
       "type": "number"
      },
      {
       "name": "dPct",
+      "description": "Draws percentage",
       "type": "number"
      },
      {
       "name": "dSeed",
+      "description": "Draws playoff seed",
       "type": "string"
      },
      {
       "name": "dDiv",
+      "description": "Draws division",
       "type": "integer"
      },
      {
       "name": "dConf",
+      "description": "Draws conference",
       "type": "integer"
      },
      {
       "name": "luckW",
+      "description": "Luck wins",
       "type": "number"
      },
      {
       "name": "netEpp",
+      "description": "Net EPA per play",
       "type": "number"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
       "name": "robbedGames",
+      "description": "Robbed games",
       "type": "string"
      },
      {
       "name": "luckyGames",
+      "description": "Lucky games",
       "type": "string"
      }
     ]
@@ -320,118 +380,147 @@
     "fields": [
      {
       "name": "t.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "t.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "t.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "t.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "t.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "t.city",
+      "description": "Team: city",
       "type": "string"
      },
      {
       "name": "t.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "t.conference",
+      "description": "Team: conference",
       "type": "string"
      },
      {
       "name": "t.division",
+      "description": "Team: division",
       "type": "string"
      },
      {
       "name": "gp",
+      "description": "Games played",
       "type": "integer"
      },
      {
       "name": "w",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "l",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "ties",
+      "description": "Ties",
       "type": "integer"
      },
      {
       "name": "realPct",
+      "description": "Real percentage",
       "type": "number"
      },
      {
       "name": "realSeed",
+      "description": "Real playoff seed",
       "type": "integer"
      },
      {
       "name": "realDiv",
+      "description": "Real division",
       "type": "integer"
      },
      {
       "name": "realConf",
+      "description": "Real conference",
       "type": "integer"
      },
      {
       "name": "dW",
+      "description": "Draws wins",
       "type": "number"
      },
      {
       "name": "dSd",
+      "description": "Draws standard deviation",
       "type": "number"
      },
      {
       "name": "dL",
+      "description": "Draws losses",
       "type": "number"
      },
      {
       "name": "dPct",
+      "description": "Draws percentage",
       "type": "number"
      },
      {
       "name": "dSeed",
+      "description": "Draws playoff seed",
       "type": "integer"
      },
      {
       "name": "dDiv",
+      "description": "Draws division",
       "type": "integer"
      },
      {
       "name": "dConf",
+      "description": "Draws conference",
       "type": "integer"
      },
      {
       "name": "luckW",
+      "description": "Luck wins",
       "type": "number"
      },
      {
       "name": "netEpp",
+      "description": "Net EPA per play",
       "type": "number"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
       "name": "robbedGames",
+      "description": "Robbed games",
       "type": "string"
      },
      {
       "name": "luckyGames",
+      "description": "Lucky games",
       "type": "string"
      }
     ]
@@ -448,122 +537,152 @@
     "fields": [
      {
       "name": "t.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "t.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "t.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "t.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "t.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "t.city",
+      "description": "Team: city",
       "type": "string"
      },
      {
       "name": "t.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "t.conference",
+      "description": "Team: conference",
       "type": "string"
      },
      {
       "name": "t.division",
+      "description": "Team: division",
       "type": "string"
      },
      {
       "name": "coach",
+      "description": "Coach",
       "type": "string"
      },
      {
       "name": "iq",
+      "description": "Iq",
       "type": "integer"
      },
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "drill.drives",
+      "description": "Drill: drives",
       "type": "integer"
      },
      {
       "name": "drill.pts",
+      "description": "Drill: pts",
       "type": "integer"
      },
      {
       "name": "drill.exp",
+      "description": "Drill: expected",
       "type": "number"
      },
      {
       "name": "drill.poe",
+      "description": "Drill: over expected",
       "type": "number"
      },
      {
       "name": "drill.tds",
+      "description": "Drill: touchdowns",
       "type": "integer"
      },
      {
       "name": "kneels",
+      "description": "Kneels",
       "type": "integer"
      },
      {
       "name": "died",
+      "description": "Died",
       "type": "integer"
      },
      {
       "name": "diedTos",
+      "description": "Died tos",
       "type": "integer"
      },
      {
       "name": "burned",
+      "description": "Burned",
       "type": "integer"
      },
      {
       "name": "burnedPg",
+      "description": "Burned per game",
       "type": "number"
      },
      {
       "name": "hurry.snaps",
+      "description": "Hurry: snaps",
       "type": "integer"
      },
      {
       "name": "hurry.sec",
+      "description": "Hurry: seconds",
       "type": "number"
      },
      {
       "name": "closing.snaps",
+      "description": "Closing: snaps",
       "type": "integer"
      },
      {
       "name": "closing.stops",
+      "description": "Closing: stops",
       "type": "integer"
      },
      {
       "name": "closing.rate",
+      "description": "Closing: rate",
       "type": "number"
      },
      {
       "name": "closing.sec",
+      "description": "Closing: seconds",
       "type": "number"
      },
      {
       "name": "parts",
+      "description": "Parts",
       "type": "string"
      },
      {
       "name": "moments",
+      "description": "Moments",
       "type": "string"
      }
     ]
@@ -580,42 +699,52 @@
     "fields": [
      {
       "name": "kind",
+      "description": "Kind",
       "type": "string"
      },
      {
       "name": "good",
+      "description": "Good",
       "type": "boolean"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "week",
+      "description": "Week of the season",
       "type": "integer"
      },
      {
       "name": "opp",
+      "description": "Opponent",
       "type": "string"
      },
      {
       "name": "qtr",
+      "description": "Quarter",
       "type": "integer"
      },
      {
       "name": "clock",
+      "description": "Clock",
       "type": "string"
      },
      {
       "name": "desc",
+      "description": "Description",
       "type": "string"
      },
      {
       "name": "text",
+      "description": "Text",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      }
     ]
@@ -632,122 +761,152 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "referee",
+      "description": "Referee",
       "type": "string"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "flags",
+      "description": "Flags",
       "type": "integer"
      },
      {
       "name": "flagsPg",
+      "description": "Flags per game",
       "type": "number"
      },
      {
       "name": "ydsPg",
+      "description": "Yds per game",
       "type": "number"
      },
      {
       "name": "swingPg",
+      "description": "Swing per game",
       "type": "number"
      },
      {
       "name": "homeShare",
+      "description": "Home share",
       "type": "number"
      },
      {
       "name": "lateFlagsPg",
+      "description": "Late flags per game",
       "type": "number"
      },
      {
       "name": "tdsErased",
+      "description": "Touchdowns erased",
       "type": "integer"
      },
      {
       "name": "rankFlags",
+      "description": "Rank flags",
       "type": "integer"
      },
      {
       "name": "signature",
+      "description": "Signature",
       "type": "string"
      },
      {
       "name": "quiet",
+      "description": "Quiet",
       "type": "string"
      },
      {
       "name": "crew",
+      "description": "Crew",
       "type": "string"
      },
      {
       "name": "log",
+      "description": "Log",
       "type": "string"
      },
      {
       "name": "teams",
+      "description": "Teams",
       "type": "string"
      },
      {
       "name": "biggest.game",
+      "description": "Biggest: game",
       "type": "string"
      },
      {
       "name": "biggest.slug",
+      "description": "Biggest: url slug on the source site",
       "type": "string"
      },
      {
       "name": "biggest.week",
+      "description": "Biggest: week of the season",
       "type": "integer"
      },
      {
       "name": "biggest.qtr",
+      "description": "Biggest: quarter",
       "type": "integer"
      },
      {
       "name": "biggest.clock",
+      "description": "Biggest: clock",
       "type": "string"
      },
      {
       "name": "biggest.on",
+      "description": "Biggest: on",
       "type": "string"
      },
      {
       "name": "biggest.for",
+      "description": "Biggest: for",
       "type": "string"
      },
      {
       "name": "biggest.type",
+      "description": "Biggest: type",
       "type": "string"
      },
      {
       "name": "biggest.yards",
+      "description": "Biggest: yards",
       "type": "integer"
      },
      {
       "name": "biggest.swing",
+      "description": "Biggest: swing",
       "type": "number"
      },
      {
       "name": "biggest.erased",
+      "description": "Biggest: erased",
       "type": "string"
      },
      {
       "name": "biggest.erasedPts",
+      "description": "Biggest: erased pts",
       "type": "number"
      },
      {
       "name": "biggest.late",
+      "description": "Biggest: late",
       "type": "boolean"
      },
      {
       "name": "biggest.desc",
+      "description": "Biggest: description",
       "type": "string"
      }
     ]
@@ -764,10 +923,12 @@
     "fields": [
      {
       "name": "type",
+      "description": "Type",
       "type": "string"
      },
      {
       "name": "perGame",
+      "description": "Per game",
       "type": "number"
      }
     ]
@@ -784,86 +945,107 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "first",
+      "description": "First",
       "type": "integer"
      },
      {
       "name": "last",
+      "description": "Last",
       "type": "integer"
      },
      {
       "name": "active",
+      "description": "Active",
       "type": "boolean"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "playoffs",
+      "description": "Playoffs",
       "type": "integer"
      },
      {
       "name": "superBowls",
+      "description": "Super bowls",
       "type": "integer"
      },
      {
       "name": "flagsPg",
+      "description": "Flags per game",
       "type": "number"
      },
      {
       "name": "flagsEx",
+      "description": "Flags excess over expected",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "homeCover",
+      "description": "Home cover",
       "type": "number"
      },
      {
       "name": "over",
+      "description": "Over",
       "type": "number"
      },
      {
       "name": "homeShare",
+      "description": "Home share",
       "type": "number"
      },
      {
       "name": "dpiEx",
+      "description": "Defensive pass interference excess over expected",
       "type": "number"
      },
      {
       "name": "holdEx",
+      "description": "Hold excess over expected",
       "type": "number"
      },
      {
       "name": "roughEx",
+      "description": "Rough excess over expected",
       "type": "number"
      },
      {
       "name": "presnapEx",
+      "description": "Presnap excess over expected",
       "type": "number"
      },
      {
       "name": "homeWinZ",
+      "description": "Home win z-score",
       "type": "number"
      },
      {
       "name": "overZ",
+      "description": "Over z-score",
       "type": "number"
      },
      {
       "name": "seasons",
+      "description": "Seasons",
       "type": "string"
      }
     ]
@@ -880,18 +1062,22 @@
     "fields": [
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "flagsPg",
+      "description": "Flags per game",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "homeShare",
+      "description": "Home share",
       "type": "number"
      }
     ]
@@ -908,102 +1094,127 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "week",
+      "description": "Week of the season",
       "type": "integer"
      },
      {
       "name": "home.id",
+      "description": "Home team: identifier",
       "type": "integer"
      },
      {
       "name": "home.slug",
+      "description": "Home team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "home.abbr",
+      "description": "Home team: abbreviation",
       "type": "string"
      },
      {
       "name": "home.nfl",
+      "description": "Home team: NFL",
       "type": "string"
      },
      {
       "name": "home.name",
+      "description": "Home team: name",
       "type": "string"
      },
      {
       "name": "home.city",
+      "description": "Home team: city",
       "type": "string"
      },
      {
       "name": "home.full",
+      "description": "Home team: full name",
       "type": "string"
      },
      {
       "name": "home.conference",
+      "description": "Home team: conference",
       "type": "string"
      },
      {
       "name": "home.division",
+      "description": "Home team: division",
       "type": "string"
      },
      {
       "name": "away.id",
+      "description": "Away team: identifier",
       "type": "integer"
      },
      {
       "name": "away.slug",
+      "description": "Away team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "away.abbr",
+      "description": "Away team: abbreviation",
       "type": "string"
      },
      {
       "name": "away.nfl",
+      "description": "Away team: NFL",
       "type": "string"
      },
      {
       "name": "away.name",
+      "description": "Away team: name",
       "type": "string"
      },
      {
       "name": "away.city",
+      "description": "Away team: city",
       "type": "string"
      },
      {
       "name": "away.full",
+      "description": "Away team: full name",
       "type": "string"
      },
      {
       "name": "away.conference",
+      "description": "Away team: conference",
       "type": "string"
      },
      {
       "name": "away.division",
+      "description": "Away team: division",
       "type": "string"
      },
      {
       "name": "hs",
+      "description": "Home score",
       "type": "integer"
      },
      {
       "name": "as",
+      "description": "Away score",
       "type": "integer"
      },
      {
       "name": "winner",
+      "description": "Winner",
       "type": "string"
      },
      {
       "name": "curve",
+      "description": "Curve",
       "type": "string"
      },
      {
       "name": "flips",
+      "description": "Flips",
       "type": "string"
      }
     ]
@@ -1020,74 +1231,92 @@
     "fields": [
      {
       "name": "game",
+      "description": "Game",
       "type": "string"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "week",
+      "description": "Week of the season",
       "type": "integer"
      },
      {
       "name": "kind",
+      "description": "Kind",
       "type": "string"
      },
      {
       "name": "qtr",
+      "description": "Quarter",
       "type": "integer"
      },
      {
       "name": "clock",
+      "description": "Clock",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "teamName",
+      "description": "Team name",
       "type": "string"
      },
      {
       "name": "loser",
+      "description": "Loser",
       "type": "string"
      },
      {
       "name": "loserName",
+      "description": "Loser name",
       "type": "string"
      },
      {
       "name": "actual",
+      "description": "Actual",
       "type": "number"
      },
      {
       "name": "alt",
+      "description": "Alt",
       "type": "number"
      },
      {
       "name": "gain",
+      "description": "Gain",
       "type": "number"
      },
      {
       "name": "flipsGame",
+      "description": "Flips game",
       "type": "boolean"
      },
      {
       "name": "t",
+      "description": "Ties",
       "type": "integer"
      },
      {
       "name": "headline",
+      "description": "Headline",
       "type": "string"
      },
      {
       "name": "what",
+      "description": "What",
       "type": "string"
      },
      {
       "name": "desc",
+      "description": "Description",
       "type": "string"
      }
     ]
@@ -1104,114 +1333,142 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "week",
+      "description": "Week of the season",
       "type": "integer"
      },
      {
       "name": "home.id",
+      "description": "Home team: identifier",
       "type": "integer"
      },
      {
       "name": "home.slug",
+      "description": "Home team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "home.abbr",
+      "description": "Home team: abbreviation",
       "type": "string"
      },
      {
       "name": "home.nfl",
+      "description": "Home team: NFL",
       "type": "string"
      },
      {
       "name": "home.name",
+      "description": "Home team: name",
       "type": "string"
      },
      {
       "name": "home.city",
+      "description": "Home team: city",
       "type": "string"
      },
      {
       "name": "home.full",
+      "description": "Home team: full name",
       "type": "string"
      },
      {
       "name": "home.conference",
+      "description": "Home team: conference",
       "type": "string"
      },
      {
       "name": "home.division",
+      "description": "Home team: division",
       "type": "string"
      },
      {
       "name": "away.id",
+      "description": "Away team: identifier",
       "type": "integer"
      },
      {
       "name": "away.slug",
+      "description": "Away team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "away.abbr",
+      "description": "Away team: abbreviation",
       "type": "string"
      },
      {
       "name": "away.nfl",
+      "description": "Away team: NFL",
       "type": "string"
      },
      {
       "name": "away.name",
+      "description": "Away team: name",
       "type": "string"
      },
      {
       "name": "away.city",
+      "description": "Away team: city",
       "type": "string"
      },
      {
       "name": "away.full",
+      "description": "Away team: full name",
       "type": "string"
      },
      {
       "name": "away.conference",
+      "description": "Away team: conference",
       "type": "string"
      },
      {
       "name": "away.division",
+      "description": "Away team: division",
       "type": "string"
      },
      {
       "name": "hs",
+      "description": "Home score",
       "type": "integer"
      },
      {
       "name": "as",
+      "description": "Away score",
       "type": "integer"
      },
      {
       "name": "line",
+      "description": "Line",
       "type": "number"
      },
      {
       "name": "real",
+      "description": "Real",
       "type": "integer"
      },
      {
       "name": "deserved",
+      "description": "Deserved",
       "type": "number"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "realCover",
+      "description": "Real cover",
       "type": "string"
      },
      {
       "name": "snapCover",
+      "description": "Snap cover",
       "type": "string"
      }
     ]
@@ -1228,78 +1485,97 @@
     "fields": [
      {
       "name": "t.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "t.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "t.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "t.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "t.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "t.city",
+      "description": "Team: city",
       "type": "string"
      },
      {
       "name": "t.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "t.conference",
+      "description": "Team: conference",
       "type": "string"
      },
      {
       "name": "t.division",
+      "description": "Team: division",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "market",
+      "description": "Market",
       "type": "number"
      },
      {
       "name": "snaps",
+      "description": "Snaps",
       "type": "number"
      },
      {
       "name": "results",
+      "description": "Results",
       "type": "number"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "resGap",
+      "description": "Res gap",
       "type": "number"
      },
      {
       "name": "ats",
+      "description": "Against the spread",
       "type": "string"
      },
      {
       "name": "snapAts",
+      "description": "Snap against the spread",
       "type": "string"
      },
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "trend",
+      "description": "Trend",
       "type": "string"
      }
     ]
@@ -1316,190 +1592,237 @@
     "fields": [
      {
       "name": "t.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "t.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "t.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "t.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "t.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "t.city",
+      "description": "Team: city",
       "type": "string"
      },
      {
       "name": "t.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "t.conference",
+      "description": "Team: conference",
       "type": "string"
      },
      {
       "name": "t.division",
+      "description": "Team: division",
       "type": "string"
      },
      {
       "name": "off",
+      "description": "Off",
       "type": "string"
      },
      {
       "name": "def",
+      "description": "Def",
       "type": "string"
      },
      {
       "name": "twins",
+      "description": "Twins",
       "type": "string"
      },
      {
       "name": "defTwins",
+      "description": "Def twins",
       "type": "string"
      },
      {
       "name": "map",
+      "description": "Map",
       "type": "string"
      },
      {
       "name": "tell.gun",
+      "description": "Tell: gun",
       "type": "number"
      },
      {
       "name": "tell.under",
+      "description": "Tell: under",
       "type": "number"
      },
      {
       "name": "tell.gap",
+      "description": "Tell: gap",
       "type": "number"
      },
      {
       "name": "tell.rank",
+      "description": "Tell: rank",
       "type": "integer"
      },
      {
       "name": "gaps.left-end.n",
+      "description": "Gaps › left end: count",
       "type": "integer"
      },
      {
       "name": "gaps.left-end.epa",
+      "description": "Gaps › left end: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "gaps.right-tackle.n",
+      "description": "Gaps › right tackle: count",
       "type": "integer"
      },
      {
       "name": "gaps.right-tackle.epa",
+      "description": "Gaps › right tackle: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "gaps.right-end.n",
+      "description": "Gaps › right end: count",
       "type": "integer"
      },
      {
       "name": "gaps.right-end.epa",
+      "description": "Gaps › right end: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "gaps.middle.n",
+      "description": "Gaps › middle: count",
       "type": "integer"
      },
      {
       "name": "gaps.middle.epa",
+      "description": "Gaps › middle: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "gaps.left-guard.n",
+      "description": "Gaps › left guard: count",
       "type": "integer"
      },
      {
       "name": "gaps.left-guard.epa",
+      "description": "Gaps › left guard: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "gaps.left-tackle.n",
+      "description": "Gaps › left tackle: count",
       "type": "integer"
      },
      {
       "name": "gaps.left-tackle.epa",
+      "description": "Gaps › left tackle: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "gaps.right-guard.n",
+      "description": "Gaps › right guard: count",
       "type": "integer"
      },
      {
       "name": "gaps.right-guard.epa",
+      "description": "Gaps › right guard: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "passMap.deep-middle.n",
+      "description": "Pass map › deep middle: count",
       "type": "integer"
      },
      {
       "name": "passMap.deep-middle.epa",
+      "description": "Pass map › deep middle: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "passMap.short-right.n",
+      "description": "Pass map › short right: count",
       "type": "integer"
      },
      {
       "name": "passMap.short-right.epa",
+      "description": "Pass map › short right: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "passMap.short-left.n",
+      "description": "Pass map › short left: count",
       "type": "integer"
      },
      {
       "name": "passMap.short-left.epa",
+      "description": "Pass map › short left: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "passMap.deep-left.n",
+      "description": "Pass map › deep left: count",
       "type": "integer"
      },
      {
       "name": "passMap.deep-left.epa",
+      "description": "Pass map › deep left: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "passMap.short-middle.n",
+      "description": "Pass map › short middle: count",
       "type": "integer"
      },
      {
       "name": "passMap.short-middle.epa",
+      "description": "Pass map › short middle: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "passMap.deep-right.n",
+      "description": "Pass map › deep right: count",
       "type": "integer"
      },
      {
       "name": "passMap.deep-right.epa",
+      "description": "Pass map › deep right: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "snaps",
+      "description": "Snaps",
       "type": "integer"
      },
      {
       "name": "ftnSnaps",
+      "description": "Ftn snaps",
       "type": "integer"
      },
      {
       "name": "headline",
+      "description": "Headline",
       "type": "string"
      }
     ]
@@ -1516,18 +1839,22 @@
     "fields": [
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "label",
+      "description": "Label",
       "type": "string"
      },
      {
       "name": "side",
+      "description": "Side",
       "type": "string"
      },
      {
       "name": "hint",
+      "description": "Hint",
       "type": "string"
      }
     ]
@@ -1544,398 +1871,497 @@
     "fields": [
      {
       "name": "t.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "t.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "t.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "t.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "t.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "cap",
+      "description": "Cap hit",
       "type": "number"
      },
      {
       "name": "onField",
+      "description": "On field",
       "type": "number"
      },
      {
       "name": "onFieldPct",
+      "description": "On field percentage",
       "type": "number"
      },
      {
       "name": "ir",
+      "description": "Injured reserve",
       "type": "number"
      },
      {
       "name": "idle",
+      "description": "Idle",
       "type": "number"
      },
      {
       "name": "groups.QB.cap",
+      "description": "Groups › qb: cap hit",
       "type": "number"
      },
      {
       "name": "groups.QB.on",
+      "description": "Groups › qb: on",
       "type": "number"
      },
      {
       "name": "groups.QB.n",
+      "description": "Groups › qb: count",
       "type": "integer"
      },
      {
       "name": "groups.RB.cap",
+      "description": "Groups › rb: cap hit",
       "type": "number"
      },
      {
       "name": "groups.RB.on",
+      "description": "Groups › rb: on",
       "type": "number"
      },
      {
       "name": "groups.RB.n",
+      "description": "Groups › rb: count",
       "type": "integer"
      },
      {
       "name": "groups.WR.cap",
+      "description": "Groups › wr: cap hit",
       "type": "number"
      },
      {
       "name": "groups.WR.on",
+      "description": "Groups › wr: on",
       "type": "number"
      },
      {
       "name": "groups.WR.n",
+      "description": "Groups › wr: count",
       "type": "integer"
      },
      {
       "name": "groups.TE.cap",
+      "description": "Groups › te: cap hit",
       "type": "number"
      },
      {
       "name": "groups.TE.on",
+      "description": "Groups › te: on",
       "type": "number"
      },
      {
       "name": "groups.TE.n",
+      "description": "Groups › te: count",
       "type": "integer"
      },
      {
       "name": "groups.OL.cap",
+      "description": "Groups › ol: cap hit",
       "type": "number"
      },
      {
       "name": "groups.OL.on",
+      "description": "Groups › ol: on",
       "type": "number"
      },
      {
       "name": "groups.OL.n",
+      "description": "Groups › ol: count",
       "type": "integer"
      },
      {
       "name": "groups.DL.cap",
+      "description": "Groups › dl: cap hit",
       "type": "number"
      },
      {
       "name": "groups.DL.on",
+      "description": "Groups › dl: on",
       "type": "number"
      },
      {
       "name": "groups.DL.n",
+      "description": "Groups › dl: count",
       "type": "integer"
      },
      {
       "name": "groups.LB.cap",
+      "description": "Groups › lb: cap hit",
       "type": "number"
      },
      {
       "name": "groups.LB.on",
+      "description": "Groups › lb: on",
       "type": "number"
      },
      {
       "name": "groups.LB.n",
+      "description": "Groups › lb: count",
       "type": "integer"
      },
      {
       "name": "groups.DB.cap",
+      "description": "Groups › db: cap hit",
       "type": "number"
      },
      {
       "name": "groups.DB.on",
+      "description": "Groups › db: on",
       "type": "number"
      },
      {
       "name": "groups.DB.n",
+      "description": "Groups › db: count",
       "type": "integer"
      },
      {
       "name": "groups.ST.cap",
+      "description": "Groups › st: cap hit",
       "type": "number"
      },
      {
       "name": "groups.ST.on",
+      "description": "Groups › st: on",
       "type": "number"
      },
      {
       "name": "groups.ST.n",
+      "description": "Groups › st: count",
       "type": "integer"
      },
      {
       "name": "bargain.id",
+      "description": "Best-value contract: identifier",
       "type": "integer"
      },
      {
       "name": "bargain.slug",
+      "description": "Best-value contract: url slug on the source site",
       "type": "string"
      },
      {
       "name": "bargain.name",
+      "description": "Best-value contract: name",
       "type": "string"
      },
      {
       "name": "bargain.pos",
+      "description": "Best-value contract: position",
       "type": "string"
      },
      {
       "name": "bargain.group",
+      "description": "Best-value contract: group",
       "type": "string"
      },
      {
       "name": "bargain.status",
+      "description": "Best-value contract: status",
       "type": "string"
      },
      {
       "name": "bargain.injured",
+      "description": "Best-value contract: injured",
       "type": "boolean"
      },
      {
       "name": "bargain.team.id",
+      "description": "Best-value contract › team: identifier",
       "type": "integer"
      },
      {
       "name": "bargain.team.slug",
+      "description": "Best-value contract › team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "bargain.team.abbr",
+      "description": "Best-value contract › team: abbreviation",
       "type": "string"
      },
      {
       "name": "bargain.team.name",
+      "description": "Best-value contract › team: name",
       "type": "string"
      },
      {
       "name": "bargain.cap",
+      "description": "Best-value contract: cap hit",
       "type": "number"
      },
      {
       "name": "bargain.capPct",
+      "description": "Best-value contract: cap hit percentage",
       "type": "number"
      },
      {
       "name": "bargain.cash",
+      "description": "Best-value contract: cash",
       "type": "number"
      },
      {
       "name": "bargain.apy",
+      "description": "Best-value contract: average per year",
       "type": "number"
      },
      {
       "name": "bargain.guaranteed",
+      "description": "Best-value contract: guaranteed",
       "type": "number"
      },
      {
       "name": "bargain.years",
+      "description": "Best-value contract: years",
       "type": "integer"
      },
      {
       "name": "bargain.signed",
+      "description": "Best-value contract: signed",
       "type": "integer"
      },
      {
       "name": "bargain.value",
+      "description": "Best-value contract: value",
       "type": "number"
      },
      {
       "name": "bargain.snaps",
+      "description": "Best-value contract: snaps",
       "type": "integer"
      },
      {
       "name": "bargain.share",
+      "description": "Best-value contract: share",
       "type": "number"
      },
      {
       "name": "bargain.games",
+      "description": "Best-value contract: games",
       "type": "integer"
      },
      {
       "name": "bargain.epa",
+      "description": "Best-value contract: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "bargain.plays",
+      "description": "Best-value contract: plays",
       "type": "integer"
      },
      {
       "name": "bargain.epaPer",
+      "description": "Best-value contract: EPA (expected points added) per",
       "type": "number"
      },
      {
       "name": "bargain.paidPct",
+      "description": "Best-value contract: paid percentage",
       "type": "number"
      },
      {
       "name": "bargain.playedPct",
+      "description": "Best-value contract: played percentage",
       "type": "number"
      },
      {
       "name": "bargain.gap",
+      "description": "Best-value contract: gap",
       "type": "number"
      },
      {
       "name": "bargain.metric",
+      "description": "Best-value contract: metric",
       "type": "string"
      },
      {
       "name": "bargain.perEpa",
+      "description": "Best-value contract: per EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "pit.id",
+      "description": "Worst-value contract: identifier",
       "type": "integer"
      },
      {
       "name": "pit.slug",
+      "description": "Worst-value contract: url slug on the source site",
       "type": "string"
      },
      {
       "name": "pit.name",
+      "description": "Worst-value contract: name",
       "type": "string"
      },
      {
       "name": "pit.pos",
+      "description": "Worst-value contract: position",
       "type": "string"
      },
      {
       "name": "pit.group",
+      "description": "Worst-value contract: group",
       "type": "string"
      },
      {
       "name": "pit.status",
+      "description": "Worst-value contract: status",
       "type": "string"
      },
      {
       "name": "pit.injured",
+      "description": "Worst-value contract: injured",
       "type": "boolean"
      },
      {
       "name": "pit.team.id",
+      "description": "Worst-value contract › team: identifier",
       "type": "integer"
      },
      {
       "name": "pit.team.slug",
+      "description": "Worst-value contract › team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "pit.team.abbr",
+      "description": "Worst-value contract › team: abbreviation",
       "type": "string"
      },
      {
       "name": "pit.team.name",
+      "description": "Worst-value contract › team: name",
       "type": "string"
      },
      {
       "name": "pit.cap",
+      "description": "Worst-value contract: cap hit",
       "type": "number"
      },
      {
       "name": "pit.capPct",
+      "description": "Worst-value contract: cap hit percentage",
       "type": "number"
      },
      {
       "name": "pit.cash",
+      "description": "Worst-value contract: cash",
       "type": "number"
      },
      {
       "name": "pit.apy",
+      "description": "Worst-value contract: average per year",
       "type": "number"
      },
      {
       "name": "pit.guaranteed",
+      "description": "Worst-value contract: guaranteed",
       "type": "number"
      },
      {
       "name": "pit.years",
+      "description": "Worst-value contract: years",
       "type": "integer"
      },
      {
       "name": "pit.signed",
+      "description": "Worst-value contract: signed",
       "type": "integer"
      },
      {
       "name": "pit.value",
+      "description": "Worst-value contract: value",
       "type": "number"
      },
      {
       "name": "pit.snaps",
+      "description": "Worst-value contract: snaps",
       "type": "integer"
      },
      {
       "name": "pit.share",
+      "description": "Worst-value contract: share",
       "type": "number"
      },
      {
       "name": "pit.games",
+      "description": "Worst-value contract: games",
       "type": "integer"
      },
      {
       "name": "pit.epa",
+      "description": "Worst-value contract: EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "pit.plays",
+      "description": "Worst-value contract: plays",
       "type": "integer"
      },
      {
       "name": "pit.epaPer",
+      "description": "Worst-value contract: EPA (expected points added) per",
       "type": "number"
      },
      {
       "name": "pit.paidPct",
+      "description": "Worst-value contract: paid percentage",
       "type": "number"
      },
      {
       "name": "pit.playedPct",
+      "description": "Worst-value contract: played percentage",
       "type": "number"
      },
      {
       "name": "pit.gap",
+      "description": "Worst-value contract: gap",
       "type": "number"
      },
      {
       "name": "pit.metric",
+      "description": "Worst-value contract: metric",
       "type": "string"
      },
      {
       "name": "pit.perEpa",
+      "description": "Worst-value contract: per EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "valueScore",
+      "description": "Value score",
       "type": "number"
      },
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      }
     ]
@@ -1952,122 +2378,152 @@
     "fields": [
      {
       "name": "id",
+      "description": "Identifier",
       "type": "integer"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "pos",
+      "description": "Position",
       "type": "string"
      },
      {
       "name": "group",
+      "description": "Group",
       "type": "string"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
       "name": "injured",
+      "description": "Injured",
       "type": "boolean"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "cap",
+      "description": "Cap hit",
       "type": "number"
      },
      {
       "name": "capPct",
+      "description": "Cap percentage",
       "type": "number"
      },
      {
       "name": "cash",
+      "description": "Cash",
       "type": "number"
      },
      {
       "name": "apy",
+      "description": "Average per year",
       "type": "number"
      },
      {
       "name": "guaranteed",
+      "description": "Guaranteed",
       "type": "number"
      },
      {
       "name": "years",
+      "description": "Years",
       "type": "integer"
      },
      {
       "name": "signed",
+      "description": "Signed",
       "type": "integer"
      },
      {
       "name": "value",
+      "description": "Value",
       "type": "number"
      },
      {
       "name": "snaps",
+      "description": "Snaps",
       "type": "integer"
      },
      {
       "name": "share",
+      "description": "Share",
       "type": "number"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "epa",
+      "description": "EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "plays",
+      "description": "Plays",
       "type": "integer"
      },
      {
       "name": "epaPer",
+      "description": "EPA (expected points added) per",
       "type": "number"
      },
      {
       "name": "paidPct",
+      "description": "Paid percentage",
       "type": "number"
      },
      {
       "name": "playedPct",
+      "description": "Played percentage",
       "type": "number"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "metric",
+      "description": "Metric",
       "type": "string"
      },
      {
       "name": "perEpa",
+      "description": "Per EPA (expected points added)",
       "type": "number"
      }
     ]
@@ -2084,122 +2540,152 @@
     "fields": [
      {
       "name": "id",
+      "description": "Identifier",
       "type": "integer"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "pos",
+      "description": "Position",
       "type": "string"
      },
      {
       "name": "group",
+      "description": "Group",
       "type": "string"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
       "name": "injured",
+      "description": "Injured",
       "type": "boolean"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "cap",
+      "description": "Cap hit",
       "type": "number"
      },
      {
       "name": "capPct",
+      "description": "Cap percentage",
       "type": "number"
      },
      {
       "name": "cash",
+      "description": "Cash",
       "type": "number"
      },
      {
       "name": "apy",
+      "description": "Average per year",
       "type": "number"
      },
      {
       "name": "guaranteed",
+      "description": "Guaranteed",
       "type": "number"
      },
      {
       "name": "years",
+      "description": "Years",
       "type": "integer"
      },
      {
       "name": "signed",
+      "description": "Signed",
       "type": "integer"
      },
      {
       "name": "value",
+      "description": "Value",
       "type": "number"
      },
      {
       "name": "snaps",
+      "description": "Snaps",
       "type": "integer"
      },
      {
       "name": "share",
+      "description": "Share",
       "type": "number"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "epa",
+      "description": "EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "plays",
+      "description": "Plays",
       "type": "integer"
      },
      {
       "name": "epaPer",
+      "description": "EPA (expected points added) per",
       "type": "number"
      },
      {
       "name": "paidPct",
+      "description": "Paid percentage",
       "type": "number"
      },
      {
       "name": "playedPct",
+      "description": "Played percentage",
       "type": "number"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "metric",
+      "description": "Metric",
       "type": "string"
      },
      {
       "name": "perEpa",
+      "description": "Per EPA (expected points added)",
       "type": "string"
      }
     ]
@@ -2216,122 +2702,152 @@
     "fields": [
      {
       "name": "id",
+      "description": "Identifier",
       "type": "integer"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "pos",
+      "description": "Position",
       "type": "string"
      },
      {
       "name": "group",
+      "description": "Group",
       "type": "string"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
       "name": "injured",
+      "description": "Injured",
       "type": "boolean"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "cap",
+      "description": "Cap hit",
       "type": "number"
      },
      {
       "name": "capPct",
+      "description": "Cap percentage",
       "type": "number"
      },
      {
       "name": "cash",
+      "description": "Cash",
       "type": "number"
      },
      {
       "name": "apy",
+      "description": "Average per year",
       "type": "number"
      },
      {
       "name": "guaranteed",
+      "description": "Guaranteed",
       "type": "number"
      },
      {
       "name": "years",
+      "description": "Years",
       "type": "integer"
      },
      {
       "name": "signed",
+      "description": "Signed",
       "type": "integer"
      },
      {
       "name": "value",
+      "description": "Value",
       "type": "number"
      },
      {
       "name": "snaps",
+      "description": "Snaps",
       "type": "integer"
      },
      {
       "name": "share",
+      "description": "Share",
       "type": "number"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "epa",
+      "description": "EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "plays",
+      "description": "Plays",
       "type": "integer"
      },
      {
       "name": "epaPer",
+      "description": "EPA (expected points added) per",
       "type": "number"
      },
      {
       "name": "paidPct",
+      "description": "Paid percentage",
       "type": "number"
      },
      {
       "name": "playedPct",
+      "description": "Played percentage",
       "type": "number"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "metric",
+      "description": "Metric",
       "type": "string"
      },
      {
       "name": "perEpa",
+      "description": "Per EPA (expected points added)",
       "type": "number"
      }
     ]
@@ -2348,122 +2864,152 @@
     "fields": [
      {
       "name": "id",
+      "description": "Identifier",
       "type": "integer"
      },
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "pos",
+      "description": "Position",
       "type": "string"
      },
      {
       "name": "group",
+      "description": "Group",
       "type": "string"
      },
      {
       "name": "status",
+      "description": "Status",
       "type": "string"
      },
      {
       "name": "injured",
+      "description": "Injured",
       "type": "boolean"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "cap",
+      "description": "Cap hit",
       "type": "number"
      },
      {
       "name": "capPct",
+      "description": "Cap percentage",
       "type": "number"
      },
      {
       "name": "cash",
+      "description": "Cash",
       "type": "number"
      },
      {
       "name": "apy",
+      "description": "Average per year",
       "type": "number"
      },
      {
       "name": "guaranteed",
+      "description": "Guaranteed",
       "type": "number"
      },
      {
       "name": "years",
+      "description": "Years",
       "type": "integer"
      },
      {
       "name": "signed",
+      "description": "Signed",
       "type": "integer"
      },
      {
       "name": "value",
+      "description": "Value",
       "type": "number"
      },
      {
       "name": "snaps",
+      "description": "Snaps",
       "type": "integer"
      },
      {
       "name": "share",
+      "description": "Share",
       "type": "number"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "epa",
+      "description": "EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "plays",
+      "description": "Plays",
       "type": "integer"
      },
      {
       "name": "epaPer",
+      "description": "EPA (expected points added) per",
       "type": "number"
      },
      {
       "name": "paidPct",
+      "description": "Paid percentage",
       "type": "number"
      },
      {
       "name": "playedPct",
+      "description": "Played percentage",
       "type": "number"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "metric",
+      "description": "Metric",
       "type": "string"
      },
      {
       "name": "perEpa",
+      "description": "Per EPA (expected points added)",
       "type": "number"
      }
     ]
@@ -2480,114 +3026,142 @@
     "fields": [
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "sid",
+      "description": "Sid",
       "type": "string"
      },
      {
       "name": "stadium",
+      "description": "Stadium",
       "type": "string"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "team.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "first",
+      "description": "First",
       "type": "integer"
      },
      {
       "name": "last",
+      "description": "Last",
       "type": "integer"
      },
      {
       "name": "current",
+      "description": "Current",
       "type": "boolean"
      },
      {
       "name": "roof",
+      "description": "Roof",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "noise",
+      "description": "Noise",
       "type": "number"
      },
      {
       "name": "fsEff",
+      "description": "Field position start efficiency",
       "type": "number"
      },
      {
       "name": "toEff",
+      "description": "To efficiency",
       "type": "number"
      },
      {
       "name": "t3Eff",
+      "description": "Ties 3eff",
       "type": "number"
      },
      {
       "name": "pre",
+      "description": "Before the game",
       "type": "number"
      },
      {
       "name": "fs",
+      "description": "Field position start",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "cover",
+      "description": "Cover",
       "type": "number"
      },
      {
       "name": "att",
+      "description": "Att",
       "type": "integer"
      },
      {
       "name": "late",
+      "description": "Late",
       "type": "number"
      },
      {
       "name": "seasons",
+      "description": "Seasons",
       "type": "string"
      },
      {
       "name": "victims",
+      "description": "Victims",
       "type": "string"
      },
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "z",
+      "description": "Z-score",
       "type": "number"
      }
     ]
@@ -2604,114 +3178,142 @@
     "fields": [
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "sid",
+      "description": "Sid",
       "type": "string"
      },
      {
       "name": "stadium",
+      "description": "Stadium",
       "type": "string"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "team.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "first",
+      "description": "First",
       "type": "integer"
      },
      {
       "name": "last",
+      "description": "Last",
       "type": "integer"
      },
      {
       "name": "current",
+      "description": "Current",
       "type": "boolean"
      },
      {
       "name": "roof",
+      "description": "Roof",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "noise",
+      "description": "Noise",
       "type": "number"
      },
      {
       "name": "fsEff",
+      "description": "Field position start efficiency",
       "type": "number"
      },
      {
       "name": "toEff",
+      "description": "To efficiency",
       "type": "number"
      },
      {
       "name": "t3Eff",
+      "description": "Ties 3eff",
       "type": "number"
      },
      {
       "name": "pre",
+      "description": "Before the game",
       "type": "number"
      },
      {
       "name": "fs",
+      "description": "Field position start",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "cover",
+      "description": "Cover",
       "type": "number"
      },
      {
       "name": "att",
+      "description": "Att",
       "type": "integer"
      },
      {
       "name": "late",
+      "description": "Late",
       "type": "number"
      },
      {
       "name": "seasons",
+      "description": "Seasons",
       "type": "string"
      },
      {
       "name": "victims",
+      "description": "Victims",
       "type": "string"
      },
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "z",
+      "description": "Z-score",
       "type": "integer"
      }
     ]
@@ -2728,50 +3330,62 @@
     "fields": [
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "pre",
+      "description": "Before the game",
       "type": "number"
      },
      {
       "name": "fs",
+      "description": "Field position start",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "homeMargin",
+      "description": "Home margin",
       "type": "number"
      },
      {
       "name": "att",
+      "description": "Att",
       "type": "integer"
      },
      {
       "name": "noise",
+      "description": "Noise",
       "type": "number"
      },
      {
       "name": "homePre",
+      "description": "Home before the game",
       "type": "number"
      },
      {
       "name": "homeFs",
+      "description": "Home field position start",
       "type": "number"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "fsGap",
+      "description": "Field position start gap",
       "type": "number"
      }
     ]
@@ -2788,18 +3402,22 @@
     "fields": [
      {
       "name": "label",
+      "description": "Label",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "noise",
+      "description": "Noise",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      }
     ]
@@ -2816,18 +3434,22 @@
     "fields": [
      {
       "name": "roof",
+      "description": "Roof",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "noise",
+      "description": "Noise",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      }
     ]
@@ -2844,42 +3466,52 @@
     "fields": [
      {
       "name": "region",
+      "description": "Region",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "grass",
+      "description": "Grass",
       "type": "number"
      },
      {
       "name": "turf",
+      "description": "Turf",
       "type": "number"
      },
      {
       "name": "rr",
+      "description": "Relative rating",
       "type": "number"
      },
      {
       "name": "lo",
+      "description": "Low",
       "type": "number"
      },
      {
       "name": "hi",
+      "description": "High",
       "type": "number"
      },
      {
       "name": "nG",
+      "description": "Number of games",
       "type": "integer"
      },
      {
       "name": "nT",
+      "description": "Number of teams",
       "type": "integer"
      },
      {
       "name": "sig",
+      "description": "Significant strikes",
       "type": "boolean"
      }
     ]
@@ -2896,26 +3528,32 @@
     "fields": [
      {
       "name": "surface",
+      "description": "Surface",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "cls",
+      "description": "Cls",
       "type": "string"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "lower",
+      "description": "Lower",
       "type": "number"
      },
      {
       "name": "all",
+      "description": "All",
       "type": "number"
      }
     ]
@@ -2932,38 +3570,47 @@
     "fields": [
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "grass",
+      "description": "Grass",
       "type": "number"
      },
      {
       "name": "turf",
+      "description": "Turf",
       "type": "number"
      },
      {
       "name": "rr",
+      "description": "Relative rating",
       "type": "number"
      },
      {
       "name": "lo",
+      "description": "Low",
       "type": "number"
      },
      {
       "name": "hi",
+      "description": "High",
       "type": "number"
      },
      {
       "name": "nG",
+      "description": "Number of games",
       "type": "integer"
      },
      {
       "name": "nT",
+      "description": "Number of teams",
       "type": "integer"
      },
      {
       "name": "sig",
+      "description": "Significant strikes",
       "type": "boolean"
      }
     ]
@@ -2980,38 +3627,47 @@
     "fields": [
      {
       "name": "group",
+      "description": "Group",
       "type": "string"
      },
      {
       "name": "grass",
+      "description": "Grass",
       "type": "number"
      },
      {
       "name": "turf",
+      "description": "Turf",
       "type": "number"
      },
      {
       "name": "rr",
+      "description": "Relative rating",
       "type": "number"
      },
      {
       "name": "lo",
+      "description": "Low",
       "type": "number"
      },
      {
       "name": "hi",
+      "description": "High",
       "type": "number"
      },
      {
       "name": "nG",
+      "description": "Number of games",
       "type": "integer"
      },
      {
       "name": "nT",
+      "description": "Number of teams",
       "type": "integer"
      },
      {
       "name": "sig",
+      "description": "Significant strikes",
       "type": "boolean"
      }
     ]
@@ -3028,86 +3684,107 @@
     "fields": [
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "sid",
+      "description": "Sid",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "team.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "cls",
+      "description": "Cls",
       "type": "string"
      },
      {
       "name": "surface",
+      "description": "Surface",
       "type": "string"
      },
      {
       "name": "first",
+      "description": "First",
       "type": "integer"
      },
      {
       "name": "last",
+      "description": "Last",
       "type": "integer"
      },
      {
       "name": "current",
+      "description": "Current",
       "type": "boolean"
      },
      {
       "name": "fresh",
+      "description": "Fresh",
       "type": "boolean"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "lower",
+      "description": "Lower",
       "type": "number"
      },
      {
       "name": "all",
+      "description": "All",
       "type": "number"
      },
      {
       "name": "severe",
+      "description": "Severe",
       "type": "number"
      },
      {
       "name": "knee",
+      "description": "Knee",
       "type": "number"
      },
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      }
     ]
@@ -3124,42 +3801,52 @@
     "fields": [
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "label",
+      "description": "Label",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "pts",
+      "description": "Pts",
       "type": "number"
      },
      {
       "name": "line",
+      "description": "Line",
       "type": "number"
      },
      {
       "name": "under",
+      "description": "Under",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "passRate",
+      "description": "Pass rate",
       "type": "number"
      },
      {
       "name": "epa",
+      "description": "EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "to",
+      "description": "To",
       "type": "number"
      }
     ]
@@ -3176,42 +3863,52 @@
     "fields": [
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "label",
+      "description": "Label",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "pts",
+      "description": "Pts",
       "type": "number"
      },
      {
       "name": "line",
+      "description": "Line",
       "type": "number"
      },
      {
       "name": "under",
+      "description": "Under",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "passRate",
+      "description": "Pass rate",
       "type": "number"
      },
      {
       "name": "epa",
+      "description": "EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "to",
+      "description": "To",
       "type": "number"
      }
     ]
@@ -3228,42 +3925,52 @@
     "fields": [
      {
       "name": "key",
+      "description": "Key",
       "type": "string"
      },
      {
       "name": "label",
+      "description": "Label",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "pts",
+      "description": "Pts",
       "type": "number"
      },
      {
       "name": "line",
+      "description": "Line",
       "type": "number"
      },
      {
       "name": "under",
+      "description": "Under",
       "type": "number"
      },
      {
       "name": "homeWin",
+      "description": "Home win",
       "type": "number"
      },
      {
       "name": "passRate",
+      "description": "Pass rate",
       "type": "number"
      },
      {
       "name": "epa",
+      "description": "EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "to",
+      "description": "To",
       "type": "number"
      }
     ]
@@ -3280,22 +3987,27 @@
     "fields": [
      {
       "name": "label",
+      "description": "Label",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "under",
+      "description": "Under",
       "type": "number"
      },
      {
       "name": "pts",
+      "description": "Pts",
       "type": "number"
      },
      {
       "name": "line",
+      "description": "Line",
       "type": "number"
      }
     ]
@@ -3312,38 +4024,47 @@
     "fields": [
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "team.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "w",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "l",
+      "description": "Losses",
       "type": "integer"
      }
     ]
@@ -3360,42 +4081,52 @@
     "fields": [
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "team.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "w",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "l",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "pct",
+      "description": "Percentage",
       "type": "number"
      }
     ]
@@ -3412,62 +4143,77 @@
     "fields": [
      {
       "name": "id",
+      "description": "Identifier",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "team.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "cold",
+      "description": "Cold",
       "type": "integer"
      },
      {
       "name": "coldW",
+      "description": "Cold wins",
       "type": "integer"
      },
      {
       "name": "coldL",
+      "description": "Cold losses",
       "type": "integer"
      },
      {
       "name": "coldEpa",
+      "description": "Cold EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "warmEpa",
+      "description": "Warm EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "diff",
+      "description": "Diff",
       "type": "number"
      },
      {
       "name": "coldPts",
+      "description": "Cold pts",
       "type": "number"
      }
     ]
@@ -3484,62 +4230,77 @@
     "fields": [
      {
       "name": "id",
+      "description": "Identifier",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team.id",
+      "description": "Team: identifier",
       "type": "integer"
      },
      {
       "name": "team.slug",
+      "description": "Team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "team.abbr",
+      "description": "Team: abbreviation",
       "type": "string"
      },
      {
       "name": "team.nfl",
+      "description": "Team: NFL",
       "type": "string"
      },
      {
       "name": "team.name",
+      "description": "Team: name",
       "type": "string"
      },
      {
       "name": "team.full",
+      "description": "Team: full name",
       "type": "string"
      },
      {
       "name": "cold",
+      "description": "Cold",
       "type": "integer"
      },
      {
       "name": "coldW",
+      "description": "Cold wins",
       "type": "integer"
      },
      {
       "name": "coldL",
+      "description": "Cold losses",
       "type": "integer"
      },
      {
       "name": "coldEpa",
+      "description": "Cold EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "warmEpa",
+      "description": "Warm EPA (expected points added)",
       "type": "number"
      },
      {
       "name": "diff",
+      "description": "Diff",
       "type": "number"
      },
      {
       "name": "coldPts",
+      "description": "Cold pts",
       "type": "number"
      }
     ]
@@ -3556,94 +4317,117 @@
     "fields": [
      {
       "name": "g",
+      "description": "Games",
       "type": "string"
      },
      {
       "name": "day",
+      "description": "Day",
       "type": "string"
      },
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "home.id",
+      "description": "Home team: identifier",
       "type": "integer"
      },
      {
       "name": "home.slug",
+      "description": "Home team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "home.abbr",
+      "description": "Home team: abbreviation",
       "type": "string"
      },
      {
       "name": "home.nfl",
+      "description": "Home team: NFL",
       "type": "string"
      },
      {
       "name": "home.name",
+      "description": "Home team: name",
       "type": "string"
      },
      {
       "name": "home.full",
+      "description": "Home team: full name",
       "type": "string"
      },
      {
       "name": "away.id",
+      "description": "Away team: identifier",
       "type": "integer"
      },
      {
       "name": "away.slug",
+      "description": "Away team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "away.abbr",
+      "description": "Away team: abbreviation",
       "type": "string"
      },
      {
       "name": "away.nfl",
+      "description": "Away team: NFL",
       "type": "string"
      },
      {
       "name": "away.name",
+      "description": "Away team: name",
       "type": "string"
      },
      {
       "name": "away.full",
+      "description": "Away team: full name",
       "type": "string"
      },
      {
       "name": "hs",
+      "description": "Home score",
       "type": "integer"
      },
      {
       "name": "as",
+      "description": "Away score",
       "type": "integer"
      },
      {
       "name": "temp",
+      "description": "Temp",
       "type": "number"
      },
      {
       "name": "feels",
+      "description": "Feels",
       "type": "number"
      },
      {
       "name": "wind",
+      "description": "Wind",
       "type": "number"
      },
      {
       "name": "snow",
+      "description": "Snow",
       "type": "boolean"
      },
      {
       "name": "rain",
+      "description": "Rain",
       "type": "boolean"
      },
      {
       "name": "playoff",
+      "description": "Playoff",
       "type": "boolean"
      }
     ]
@@ -3660,94 +4444,117 @@
     "fields": [
      {
       "name": "g",
+      "description": "Games",
       "type": "string"
      },
      {
       "name": "day",
+      "description": "Day",
       "type": "string"
      },
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "home.id",
+      "description": "Home team: identifier",
       "type": "integer"
      },
      {
       "name": "home.slug",
+      "description": "Home team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "home.abbr",
+      "description": "Home team: abbreviation",
       "type": "string"
      },
      {
       "name": "home.nfl",
+      "description": "Home team: NFL",
       "type": "string"
      },
      {
       "name": "home.name",
+      "description": "Home team: name",
       "type": "string"
      },
      {
       "name": "home.full",
+      "description": "Home team: full name",
       "type": "string"
      },
      {
       "name": "away.id",
+      "description": "Away team: identifier",
       "type": "integer"
      },
      {
       "name": "away.slug",
+      "description": "Away team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "away.abbr",
+      "description": "Away team: abbreviation",
       "type": "string"
      },
      {
       "name": "away.nfl",
+      "description": "Away team: NFL",
       "type": "string"
      },
      {
       "name": "away.name",
+      "description": "Away team: name",
       "type": "string"
      },
      {
       "name": "away.full",
+      "description": "Away team: full name",
       "type": "string"
      },
      {
       "name": "hs",
+      "description": "Home score",
       "type": "integer"
      },
      {
       "name": "as",
+      "description": "Away score",
       "type": "integer"
      },
      {
       "name": "temp",
+      "description": "Temp",
       "type": "number"
      },
      {
       "name": "feels",
+      "description": "Feels",
       "type": "number"
      },
      {
       "name": "wind",
+      "description": "Wind",
       "type": "number"
      },
      {
       "name": "snow",
+      "description": "Snow",
       "type": "boolean"
      },
      {
       "name": "rain",
+      "description": "Rain",
       "type": "boolean"
      },
      {
       "name": "playoff",
+      "description": "Playoff",
       "type": "boolean"
      }
     ]
@@ -3764,94 +4571,117 @@
     "fields": [
      {
       "name": "g",
+      "description": "Games",
       "type": "string"
      },
      {
       "name": "day",
+      "description": "Day",
       "type": "string"
      },
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "home.id",
+      "description": "Home team: identifier",
       "type": "integer"
      },
      {
       "name": "home.slug",
+      "description": "Home team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "home.abbr",
+      "description": "Home team: abbreviation",
       "type": "string"
      },
      {
       "name": "home.nfl",
+      "description": "Home team: NFL",
       "type": "string"
      },
      {
       "name": "home.name",
+      "description": "Home team: name",
       "type": "string"
      },
      {
       "name": "home.full",
+      "description": "Home team: full name",
       "type": "string"
      },
      {
       "name": "away.id",
+      "description": "Away team: identifier",
       "type": "integer"
      },
      {
       "name": "away.slug",
+      "description": "Away team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "away.abbr",
+      "description": "Away team: abbreviation",
       "type": "string"
      },
      {
       "name": "away.nfl",
+      "description": "Away team: NFL",
       "type": "string"
      },
      {
       "name": "away.name",
+      "description": "Away team: name",
       "type": "string"
      },
      {
       "name": "away.full",
+      "description": "Away team: full name",
       "type": "string"
      },
      {
       "name": "hs",
+      "description": "Home score",
       "type": "integer"
      },
      {
       "name": "as",
+      "description": "Away score",
       "type": "integer"
      },
      {
       "name": "temp",
+      "description": "Temp",
       "type": "number"
      },
      {
       "name": "feels",
+      "description": "Feels",
       "type": "number"
      },
      {
       "name": "wind",
+      "description": "Wind",
       "type": "number"
      },
      {
       "name": "snow",
+      "description": "Snow",
       "type": "boolean"
      },
      {
       "name": "rain",
+      "description": "Rain",
       "type": "boolean"
      },
      {
       "name": "playoff",
+      "description": "Playoff",
       "type": "boolean"
      }
     ]
@@ -3868,90 +4698,112 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "kickoff",
+      "description": "Kickoff",
       "type": "string"
      },
      {
       "name": "venue",
+      "description": "Venue (ground or arena)",
       "type": "string"
      },
      {
       "name": "home.slug",
+      "description": "Home team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "home.abbr",
+      "description": "Home team: abbreviation",
       "type": "string"
      },
      {
       "name": "home.name",
+      "description": "Home team: name",
       "type": "string"
      },
      {
       "name": "away.slug",
+      "description": "Away team: url slug on the source site",
       "type": "string"
      },
      {
       "name": "away.abbr",
+      "description": "Away team: abbreviation",
       "type": "string"
      },
      {
       "name": "away.name",
+      "description": "Away team: name",
       "type": "string"
      },
      {
       "name": "total",
+      "description": "Total",
       "type": "number"
      },
      {
       "name": "temp",
+      "description": "Temp",
       "type": "number"
      },
      {
       "name": "feels",
+      "description": "Feels",
       "type": "number"
      },
      {
       "name": "wind",
+      "description": "Wind",
       "type": "number"
      },
      {
       "name": "gust",
+      "description": "Gust",
       "type": "number"
      },
      {
       "name": "pop",
+      "description": "Pop",
       "type": "integer"
      },
      {
       "name": "precip",
+      "description": "Precip",
       "type": "number"
      },
      {
       "name": "snow",
-      "type": "number"
+      "description": "Snow",
+      "type": "integer"
      },
      {
       "name": "code",
+      "description": "Code",
       "type": "integer"
      },
      {
       "name": "similar.n",
+      "description": "Similar: count",
       "type": "integer"
      },
      {
       "name": "similar.pts",
+      "description": "Similar: pts",
       "type": "number"
      },
      {
       "name": "similar.under",
+      "description": "Similar: under",
       "type": "number"
      },
      {
       "name": "similar.line",
+      "description": "Similar: line",
       "type": "number"
      }
     ]
@@ -3968,18 +4820,22 @@
     "fields": [
      {
       "name": "bin",
+      "description": "Bin",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "p",
+      "description": "Probability",
       "type": "number"
      },
      {
       "name": "won",
+      "description": "Won",
       "type": "number"
      }
     ]
@@ -3996,26 +4852,32 @@
     "fields": [
      {
       "name": "q",
+      "description": "Quarter",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "luck",
+      "description": "Luck",
       "type": "number"
      },
      {
       "name": "r1",
+      "description": "Round 1",
       "type": "number"
      },
      {
       "name": "r2",
+      "description": "Round 2",
       "type": "number"
      },
      {
       "name": "d1",
+      "description": "Draws 1",
       "type": "number"
      }
     ]
@@ -4032,18 +4894,22 @@
     "fields": [
      {
       "name": "q",
+      "description": "Quarter",
       "type": "integer"
      },
      {
       "name": "n",
+      "description": "Count",
       "type": "integer"
      },
      {
       "name": "gap",
+      "description": "Gap",
       "type": "number"
      },
      {
       "name": "ats",
+      "description": "Against the spread",
       "type": "number"
      }
     ]
@@ -4060,18 +4926,22 @@
     "fields": [
      {
       "name": "slug",
+      "description": "URL slug on the source site",
       "type": "string"
      },
      {
       "name": "abbr",
+      "description": "Abbreviation",
       "type": "string"
      },
      {
       "name": "odd",
+      "description": "Odd",
       "type": "integer"
      },
      {
       "name": "even",
+      "description": "Even",
       "type": "integer"
      }
     ]
@@ -4088,14 +4958,17 @@
     "fields": [
      {
       "name": "week",
+      "description": "Week of the season",
       "type": "integer"
      },
      {
       "name": "r",
+      "description": "Round",
       "type": "number"
      },
      {
       "name": "full",
+      "description": "Full name",
       "type": "number"
      }
     ]
@@ -4112,298 +4985,372 @@
     "fields": [
      {
       "name": "rank",
+      "description": "Rank",
       "type": "integer"
      },
      {
       "name": "coach",
+      "description": "Coach",
       "type": "string"
      },
      {
       "name": "coachSlug",
+      "description": "Coach URL slug",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "teamSlug",
+      "description": "Team URL slug",
       "type": "string"
      },
      {
       "name": "teamName",
+      "description": "Team name",
       "type": "string"
      },
      {
       "name": "division",
+      "description": "Division",
       "type": "string"
      },
      {
       "name": "gameDay.grade",
+      "description": "Game day: grade",
       "type": "integer"
      },
      {
       "name": "gameDay.letter",
+      "description": "Game day: letter",
       "type": "string"
      },
      {
       "name": "gameDay.z",
+      "description": "Game day: z-score",
       "type": "number"
      },
      {
       "name": "grades.fourthDowns",
+      "description": "Grades: fourth downs",
       "type": "integer"
      },
      {
       "name": "grades.clock",
+      "description": "Grades: clock",
       "type": "integer"
      },
      {
       "name": "grades.challenges",
+      "description": "Grades: challenges",
       "type": "integer"
      },
      {
       "name": "grades.oneScore",
+      "description": "Grades: one score",
       "type": "integer"
      },
      {
       "name": "record.w",
+      "description": "Record: wins",
       "type": "integer"
      },
      {
       "name": "record.l",
+      "description": "Record: losses",
       "type": "integer"
      },
      {
       "name": "record.t",
+      "description": "Record: ties",
       "type": "integer"
      },
      {
       "name": "record.pf",
+      "description": "Record: points for",
       "type": "integer"
      },
      {
       "name": "record.pa",
+      "description": "Record: points against",
       "type": "integer"
      },
      {
       "name": "record.deservedWins",
+      "description": "Record: deserved wins",
       "type": "number"
      },
      {
       "name": "record.winsVsDeserved",
+      "description": "Record: wins vs deserved",
       "type": "number"
      },
      {
       "name": "record.oneScoreW",
+      "description": "Record: one score wins",
       "type": "integer"
      },
      {
       "name": "record.oneScoreL",
+      "description": "Record: one score losses",
       "type": "integer"
      },
      {
       "name": "fourthDowns.graded",
+      "description": "Fourth downs: graded",
       "type": "integer"
      },
      {
       "name": "fourthDowns.pointsLostPerGame",
+      "description": "Fourth downs: points lost per game",
       "type": "number"
      },
      {
       "name": "fourthDowns.pointsLost",
+      "description": "Fourth downs: points lost",
       "type": "number"
      },
      {
       "name": "fourthDowns.goCalls",
+      "description": "Fourth downs: go calls",
       "type": "integer"
      },
      {
       "name": "fourthDowns.wentOnGoCalls",
+      "description": "Fourth downs: went on go calls",
       "type": "integer"
      },
      {
       "name": "fourthDowns.goRate",
+      "description": "Fourth downs: go rate",
       "type": "number"
      },
      {
       "name": "fourthDowns.clearMisses",
+      "description": "Fourth downs: clear misses",
       "type": "integer"
      },
      {
       "name": "clock.clockIQ",
+      "description": "Clock: clock iq",
       "type": "integer"
      },
      {
       "name": "clock.rank",
+      "description": "Clock: rank",
       "type": "integer"
      },
      {
       "name": "clock.twoMinutePointsVsExpected",
+      "description": "Clock: two minute points vs expected",
       "type": "number"
      },
      {
       "name": "clock.timeoutsBurnedPerGame",
+      "description": "Clock: timeouts burned per game",
       "type": "number"
      },
      {
       "name": "clock.closeLossesWithTimeouts",
+      "description": "Clock: close losses with timeouts",
       "type": "integer"
      },
      {
       "name": "clock.halvesLeftOnTable",
+      "description": "Clock: halves left on table",
       "type": "integer"
      },
      {
       "name": "challenges.thrown",
+      "description": "Challenges: thrown",
       "type": "integer"
      },
      {
       "name": "challenges.won",
+      "description": "Challenges: won",
       "type": "integer"
      },
      {
       "name": "challenges.shrunkWinRate",
+      "description": "Challenges: shrunk win rate",
       "type": "number"
      },
      {
       "name": "twoPoint.attempts",
+      "description": "Two point: attempts",
       "type": "integer"
      },
      {
       "name": "twoPoint.made",
+      "description": "Two point: made",
       "type": "integer"
      },
      {
       "name": "style.passRateOverExpectedPctPoints",
+      "description": "Style: pass rate over expected percentage points",
       "type": "number"
      },
      {
       "name": "style.earlyDownPassRate",
+      "description": "Style: early down pass rate",
       "type": "number"
      },
      {
       "name": "style.noHuddleRate",
+      "description": "Style: no huddle rate",
       "type": "number"
      },
      {
       "name": "style.plays",
+      "description": "Style: plays",
       "type": "integer"
      },
      {
       "name": "tenure.since",
+      "description": "Tenure with the club: since",
       "type": "integer"
      },
      {
       "name": "tenure.seasonWithClub",
+      "description": "Tenure with the club: season with club",
       "type": "integer"
      },
      {
       "name": "tenure.w",
+      "description": "Tenure with the club: wins",
       "type": "integer"
      },
      {
       "name": "tenure.l",
+      "description": "Tenure with the club: losses",
       "type": "integer"
      },
      {
       "name": "tenure.t",
+      "description": "Tenure with the club: ties",
       "type": "integer"
      },
      {
       "name": "tenure.winPct",
+      "description": "Tenure with the club: win percentage",
       "type": "number"
      },
      {
       "name": "tenure.seasonBefore",
+      "description": "Tenure with the club: season before",
       "type": "integer"
      },
      {
       "name": "tenure.winPctBefore",
+      "description": "Tenure with the club: win percentage before",
       "type": "number"
      },
      {
       "name": "tenure.change",
+      "description": "Tenure with the club: change",
       "type": "number"
      },
      {
       "name": "career.seasons",
+      "description": "Career: seasons",
       "type": "integer"
      },
      {
       "name": "career.w",
+      "description": "Career: wins",
       "type": "integer"
      },
      {
       "name": "career.l",
+      "description": "Career: losses",
       "type": "integer"
      },
      {
       "name": "career.t",
+      "description": "Career: ties",
       "type": "integer"
      },
      {
       "name": "career.winPct",
+      "description": "Career: win percentage",
       "type": "number"
      },
      {
       "name": "career.playoffW",
+      "description": "Career: playoff wins",
       "type": "integer"
      },
      {
       "name": "career.playoffL",
+      "description": "Career: playoff losses",
       "type": "integer"
      },
      {
       "name": "career.playoffSeasons",
+      "description": "Career: playoff seasons",
       "type": "integer"
      },
      {
       "name": "career.superBowlTitles",
+      "description": "Career: super bowl titles",
       "type": "integer"
      },
      {
       "name": "career.superBowlTrips",
+      "description": "Career: super bowl trips",
       "type": "integer"
      },
      {
       "name": "career.teams",
+      "description": "Career: teams",
       "type": "string"
      },
      {
       "name": "career.firstSeason",
+      "description": "Career: first season",
       "type": "integer"
      },
      {
       "name": "hotSeat.score",
+      "description": "Hot seat: score",
       "type": "integer"
      },
      {
       "name": "hotSeat.record",
+      "description": "Hot seat: record",
       "type": "number"
      },
      {
       "name": "hotSeat.quality",
+      "description": "Hot seat: quality",
       "type": "number"
      },
      {
       "name": "hotSeat.trend",
+      "description": "Hot seat: trend",
       "type": "number"
      },
      {
       "name": "hotSeat.prior",
+      "description": "Hot seat: prior",
       "type": "number"
      },
      {
       "name": "hotSeat.tenureFactor",
+      "description": "Hot seat: tenure factor",
       "type": "number"
      },
      {
       "name": "page",
+      "description": "Page",
       "type": "string"
      },
      {
       "name": "teamPage",
+      "description": "Team page",
       "type": "string"
      }
     ]
@@ -4420,58 +5367,72 @@
     "fields": [
      {
       "name": "coach",
+      "description": "Coach",
       "type": "string"
      },
      {
       "name": "coachSlug",
+      "description": "Coach URL slug",
       "type": "string"
      },
      {
       "name": "currentTeam",
+      "description": "Current team",
       "type": "string"
      },
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "w",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "l",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "t",
+      "description": "Ties",
       "type": "integer"
      },
      {
       "name": "pf",
+      "description": "Points for",
       "type": "integer"
      },
      {
       "name": "pa",
+      "description": "Points against",
       "type": "integer"
      },
      {
       "name": "winPct",
+      "description": "Win percentage",
       "type": "number"
      },
      {
       "name": "playoffW",
+      "description": "Playoff wins",
       "type": "integer"
      },
      {
       "name": "playoffL",
+      "description": "Playoff losses",
       "type": "integer"
      },
      {
       "name": "playoffResult",
+      "description": "Playoff result",
       "type": "string"
      }
     ]
