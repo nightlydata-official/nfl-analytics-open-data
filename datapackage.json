@@ -3,7 +3,7 @@
  "title": "NFL Analytics Open Data (Pigskin Nightly)",
  "description": "Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from https://pigskinnightly.com.",
  "version": "2026.12.03",
- "created": "2026-12-03T14:45:27.712Z",
+ "created": "2026-12-03T14:54:41.726Z",
  "homepage": "https://pigskinnightly.com/lab",
  "licenses": [
   {

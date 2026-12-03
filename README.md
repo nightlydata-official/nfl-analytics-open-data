@@ -5,6 +5,32 @@ Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. U
 
 Last update: **2026-12-03** · 50 tables · License: **CC BY 4.0**
 
+## Quick start
+
+Python with pandas, reading straight from GitHub:
+
+```python
+import pandas as pd
+base = "https://raw.githubusercontent.com/nightlydata-official/nfl-analytics-open-data/main/data/"
+df = pd.read_csv(base + "standings-rows.csv")
+```
+
+Hugging Face `datasets` (each table is a config):
+
+```python
+from datasets import load_dataset
+ds = load_dataset("nightlydata/nfl-analytics-open-data", "standings-rows")
+```
+
+## Where to get it
+
+- GitHub: https://github.com/nightlydata-official/nfl-analytics-open-data
+- Hugging Face: https://huggingface.co/datasets/nightlydata/nfl-analytics-open-data
+- Kaggle: https://www.kaggle.com/datasets/nightlydata/nfl-analytics-open-data
+- Zenodo (monthly versions with a DOI): https://doi.org/10.5281/zenodo.24786119
+- Live JSON API: https://pigskinnightly.com/api/open
+- Column types and descriptions: `datapackage.json`
+
 ## Tables
 
 ### standings
@@ -149,6 +175,17 @@ DOI: [10.5281/zenodo.24786119](https://doi.org/10.5281/zenodo.24786119) (Zenodo,
 
 You are free to use, share and adapt the data, including commercially, as long as you credit Pigskin Nightly with a link to https://pigskinnightly.com.
 Full terms: https://pigskinnightly.com/data-license
+
+```bibtex
+@dataset{nfl_analytics_open_data,
+  title     = {NFL Analytics Open Data (Pigskin Nightly)},
+  author    = {Pigskin Nightly},
+  year      = {2026},
+  publisher = {Zenodo},
+  url       = {https://pigskinnightly.com/lab},
+  doi       = {10.5281/zenodo.24786119}
+}
+```
 
 ## Notes
 

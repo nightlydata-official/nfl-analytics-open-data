@@ -1,9 +1,9 @@
 slug,kickoff,venue,home.slug,home.abbr,home.name,away.slug,away.abbr,away.name,total,temp,feels,wind,gust,pop,precip,snow,code,similar.n,similar.pts,similar.under,similar.line
-2026-12-06-wsh-at-ten,2026-12-06 18:00:00+00,Nissan Stadium,titans,TEN,Titans,commanders,WSH,Commanders,44.5,68.9,69.3,13.5,37.8,98,0.52,0,82,50,39,0.64,42.2
 2026-12-06-lac-at-tb,2026-12-06 18:00:00+00,Raymond James Stadium,buccaneers,TB,Buccaneers,chargers,LAC,Chargers,40.5,84.6,87.8,9.9,12.1,0,0,0,3,514,42.4,0.52,42.6
 2026-12-06-sf-at-nyg,2026-12-06 18:00:00+00,MetLife Stadium,giants,NYG,Giants,49ers,SF,49ers,46.5,49.3,41.9,9.5,17.4,5,0,0,3,648,43.4,0.53,42.9
 2026-12-06-jax-at-chi,2026-12-06 18:00:00+00,Soldier Field,bears,CHI,Bears,jaguars,JAX,Jaguars,45.5,46.8,40.1,13.1,28.6,96,0.16,0,63,80,38.2,0.68,41.6
 2026-12-06-cin-at-cle,2026-12-06 18:00:00+00,Huntington Bank Field,browns,CLE,Browns,bengals,CIN,Bengals,42.5,54,49.4,11.8,34.2,82,0.14,0,63,111,41,0.57,42.1
+2026-12-06-wsh-at-ten,2026-12-06 18:00:00+00,Nissan Stadium,titans,TEN,Titans,commanders,WSH,Commanders,44.5,68.9,69.3,13.5,37.8,98,0.52,0,82,50,39,0.64,42.2
 2026-12-06-mia-at-den,2026-12-06 21:05:00+00,Empower Field at Mile High,broncos,DEN,Broncos,dolphins,MIA,Dolphins,36.5,35.6,27.7,6.8,10.7,42,0,0,3,422,45.2,0.47,43.1
 2026-12-06-buf-at-ne,2026-12-06 21:25:00+00,Gillette Stadium,patriots,NE,Patriots,bills,BUF,Bills,42.5,37.2,31.3,4.5,17.2,1,0,0,3,424,45.2,0.5,43.3
 2026-12-06-hou-at-pit,2026-12-07 01:20:00+00,Acrisure Stadium,steelers,PIT,Steelers,texans,HOU,Texans,38.5,60,58.3,10.4,33.3,97,0.21,0,81,119,40.2,0.6,42.4
