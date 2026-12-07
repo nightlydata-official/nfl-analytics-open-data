@@ -2,8 +2,8 @@
  "name": "nfl-analytics-open-data",
  "title": "NFL Analytics Open Data (Pigskin Nightly)",
  "description": "Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from https://pigskinnightly.com.",
- "version": "2026.12.03",
- "created": "2026-12-03T14:54:41.726Z",
+ "version": "2026.12.07",
+ "created": "2026-12-07T06:00:11.507Z",
  "homepage": "https://pigskinnightly.com/lab",
  "licenses": [
   {
@@ -2352,7 +2352,7 @@
      {
       "name": "pit.perEpa",
       "description": "Worst-value contract: per EPA (expected points added)",
-      "type": "number"
+      "type": "string"
      },
      {
       "name": "valueScore",
@@ -5434,6 +5434,580 @@
       "name": "playoffResult",
       "description": "Playoff result",
       "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "drives-teams",
+   "path": "data/drives-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Drive Charts: every drive of the regular season (team, start, end, result, plays, yards, EPA), team drive profiles (EPA per drive, scoring and touchdown rate, start, three-and-outs) and the best drives.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "drives",
+      "description": "Drives",
+      "type": "integer"
+     },
+     {
+      "name": "ptsDrives",
+      "description": "Pts drives",
+      "type": "integer"
+     },
+     {
+      "name": "tdRate",
+      "description": "Takedowns rate",
+      "type": "number"
+     },
+     {
+      "name": "scoreRate",
+      "description": "Score rate",
+      "type": "number"
+     },
+     {
+      "name": "startToGoal",
+      "description": "Start to goal",
+      "type": "number"
+     },
+     {
+      "name": "threeOut",
+      "description": "Three out",
+      "type": "number"
+     },
+     {
+      "name": "toRate",
+      "description": "To rate",
+      "type": "number"
+     },
+     {
+      "name": "epa",
+      "description": "EPA (expected points added)",
+      "type": "number"
+     },
+     {
+      "name": "rank.score",
+      "description": "Rank: score",
+      "type": "integer"
+     },
+     {
+      "name": "rank.start",
+      "description": "Rank: start",
+      "type": "integer"
+     },
+     {
+      "name": "rank.epa",
+      "description": "Rank: EPA (expected points added)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "drives-best",
+   "path": "data/drives-best.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Drive Charts: every drive of the regular season (team, start, end, result, plays, yards, EPA), team drive profiles (EPA per drive, scoring and touchdown rate, start, three-and-outs) and the best drives.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game",
+      "description": "Game",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opp",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "side",
+      "description": "Side",
+      "type": "string"
+     },
+     {
+      "name": "start",
+      "description": "Start",
+      "type": "integer"
+     },
+     {
+      "name": "end",
+      "description": "End",
+      "type": "integer"
+     },
+     {
+      "name": "q",
+      "description": "Quarter",
+      "type": "integer"
+     },
+     {
+      "name": "clock",
+      "description": "Clock",
+      "type": "string"
+     },
+     {
+      "name": "startToGoal",
+      "description": "Start to goal",
+      "type": "integer"
+     },
+     {
+      "name": "result",
+      "description": "Result",
+      "type": "string"
+     },
+     {
+      "name": "tag",
+      "description": "Tag",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "description": "Kind",
+      "type": "string"
+     },
+     {
+      "name": "plays",
+      "description": "Plays",
+      "type": "integer"
+     },
+     {
+      "name": "yards",
+      "description": "Yards",
+      "type": "integer"
+     },
+     {
+      "name": "elapsed",
+      "description": "Elapsed",
+      "type": "string"
+     },
+     {
+      "name": "epa",
+      "description": "EPA (expected points added)",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "drives-drives",
+   "path": "data/drives-drives.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Drive Charts: every drive of the regular season (team, start, end, result, plays, yards, EPA), team drive profiles (EPA per drive, scoring and touchdown rate, start, three-and-outs) and the best drives.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game",
+      "description": "Game",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opp",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "side",
+      "description": "Side",
+      "type": "string"
+     },
+     {
+      "name": "start",
+      "description": "Start",
+      "type": "integer"
+     },
+     {
+      "name": "end",
+      "description": "End",
+      "type": "integer"
+     },
+     {
+      "name": "q",
+      "description": "Quarter",
+      "type": "integer"
+     },
+     {
+      "name": "clock",
+      "description": "Clock",
+      "type": "string"
+     },
+     {
+      "name": "startToGoal",
+      "description": "Start to goal",
+      "type": "integer"
+     },
+     {
+      "name": "result",
+      "description": "Result",
+      "type": "string"
+     },
+     {
+      "name": "tag",
+      "description": "Tag",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "description": "Kind",
+      "type": "string"
+     },
+     {
+      "name": "plays",
+      "description": "Plays",
+      "type": "integer"
+     },
+     {
+      "name": "yards",
+      "description": "Yards",
+      "type": "integer"
+     },
+     {
+      "name": "elapsed",
+      "description": "Elapsed",
+      "type": "string"
+     },
+     {
+      "name": "epa",
+      "description": "EPA (expected points added)",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "identity-axes",
+   "path": "data/identity-axes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "short",
+      "description": "Short",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "description": "Unit",
+      "type": "string"
+     },
+     {
+      "name": "hint",
+      "description": "Hint",
+      "type": "string"
+     },
+     {
+      "name": "low",
+      "description": "Low",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "identity-defenseAxes",
+   "path": "data/identity-defenseAxes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "short",
+      "description": "Short",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "description": "Unit",
+      "type": "string"
+     },
+     {
+      "name": "hint",
+      "description": "Hint",
+      "type": "string"
+     },
+     {
+      "name": "low",
+      "description": "Low",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "identity-labelRules",
+   "path": "data/identity-labelRules.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "rule",
+      "description": "Rule",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "identity-teams",
+   "path": "data/identity-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "efficiency",
+      "description": "Efficiency",
+      "type": "string"
+     },
+     {
+      "name": "sentence",
+      "description": "Sentence",
+      "type": "string"
+     },
+     {
+      "name": "early",
+      "description": "Early",
+      "type": "number"
+     },
+     {
+      "name": "early_rank",
+      "description": "Early rank",
+      "type": "integer"
+     },
+     {
+      "name": "pace",
+      "description": "Pace",
+      "type": "number"
+     },
+     {
+      "name": "pace_rank",
+      "description": "Pace rank",
+      "type": "integer"
+     },
+     {
+      "name": "adot",
+      "description": "Adot",
+      "type": "number"
+     },
+     {
+      "name": "adot_rank",
+      "description": "Adot rank",
+      "type": "integer"
+     },
+     {
+      "name": "pa",
+      "description": "Points against",
+      "type": "number"
+     },
+     {
+      "name": "pa_rank",
+      "description": "Points against rank",
+      "type": "integer"
+     },
+     {
+      "name": "gun",
+      "description": "Gun",
+      "type": "number"
+     },
+     {
+      "name": "gun_rank",
+      "description": "Gun rank",
+      "type": "integer"
+     },
+     {
+      "name": "rush",
+      "description": "Rush",
+      "type": "number"
+     },
+     {
+      "name": "rush_rank",
+      "description": "Rush rank",
+      "type": "integer"
+     },
+     {
+      "name": "pass",
+      "description": "Pass",
+      "type": "number"
+     },
+     {
+      "name": "pass_rank",
+      "description": "Pass rank",
+      "type": "integer"
+     },
+     {
+      "name": "expl",
+      "description": "Expl",
+      "type": "number"
+     },
+     {
+      "name": "expl_rank",
+      "description": "Expl rank",
+      "type": "integer"
+     },
+     {
+      "name": "rz",
+      "description": "Rz",
+      "type": "number"
+     },
+     {
+      "name": "rz_rank",
+      "description": "Rz rank",
+      "type": "integer"
+     },
+     {
+      "name": "fourth",
+      "description": "Fourth",
+      "type": "number"
+     },
+     {
+      "name": "fourth_rank",
+      "description": "Fourth rank",
+      "type": "integer"
+     },
+     {
+      "name": "def_pass",
+      "description": "Def pass",
+      "type": "number"
+     },
+     {
+      "name": "def_pass_rank",
+      "description": "Def pass rank",
+      "type": "integer"
+     },
+     {
+      "name": "def_rush",
+      "description": "Def rush",
+      "type": "number"
+     },
+     {
+      "name": "def_rush_rank",
+      "description": "Def rush rank",
+      "type": "integer"
+     },
+     {
+      "name": "def_expl",
+      "description": "Def expl",
+      "type": "number"
+     },
+     {
+      "name": "def_expl_rank",
+      "description": "Def expl rank",
+      "type": "integer"
+     },
+     {
+      "name": "def_rz",
+      "description": "Def rz",
+      "type": "number"
+     },
+     {
+      "name": "def_rz_rank",
+      "description": "Def rz rank",
+      "type": "integer"
+     },
+     {
+      "name": "twin",
+      "description": "Twin",
+      "type": "string"
+     },
+     {
+      "name": "plays",
+      "description": "Plays",
+      "type": "integer"
+     },
+     {
+      "name": "fourthDownSample",
+      "description": "Fourth down sample",
+      "type": "integer"
+     },
+     {
+      "name": "redZoneDrives",
+      "description": "Red zone drives",
+      "type": "integer"
      }
     ]
    }

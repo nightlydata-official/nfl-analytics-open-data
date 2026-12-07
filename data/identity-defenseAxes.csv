@@ -1,0 +1,5 @@
+key,label,short,unit,hint,low
+pass,Pass EPA allowed,Pass D,epa,per dropback faced (rank 1 = stingiest),true
+rush,Rush EPA allowed,Run D,epa,per designed run faced (rank 1 = stingiest),true
+expl,Explosive plays allowed,Explosive D,pct,share of plays faced (rank 1 = fewest),true
+rz,Red-zone TD rate allowed,Red-zone D,pct,drives faced inside the 20 that ended in a TD (rank 1 = fewest),true

@@ -3,7 +3,7 @@
 
 Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated every week from the live data on [pigskinnightly.com](https://pigskinnightly.com/lab?utm_source=github).
 
-Last update: **2026-12-03** · 50 tables · License: **CC BY 4.0**
+Last update: **2026-12-07** · 57 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -47,7 +47,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=standings
 Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.
 
 - `data/clock-teams.csv` (32 rows, 30 columns)
-- `data/clock-moments.csv` (130 rows, 10 columns)
+- `data/clock-moments.csv` (138 rows, 10 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=clock
 
@@ -70,15 +70,15 @@ Live JSON: https://pigskinnightly.com/api/lab?part=refhistory
 ### sliding
 Sliding doors: the plays that flipped each game and the alternative outcomes.
 
-- `data/sliding-games.csv` (179 rows, 25 columns)
-- `data/sliding-top.csv` (176 rows, 18 columns)
+- `data/sliding-games.csv` (191 rows, 25 columns)
+- `data/sliding-top.csv` (188 rows, 18 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=sliding
 
 ### market
 Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.
 
-- `data/market-games.csv` (179 rows, 28 columns)
+- `data/market-games.csv` (191 rows, 28 columns)
 - `data/market-teams.csv` (32 rows, 19 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=market
@@ -95,10 +95,10 @@ Live JSON: https://pigskinnightly.com/api/lab?part=scheme
 Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.
 
 - `data/paid-teams.csv` (32 rows, 99 columns)
-- `data/paid-bargains.csv` (17 rows, 30 columns)
-- `data/paid-waiting.csv` (18 rows, 30 columns)
+- `data/paid-bargains.csv` (18 rows, 30 columns)
+- `data/paid-waiting.csv` (17 rows, 30 columns)
 - `data/paid-injured.csv` (18 rows, 30 columns)
-- `data/paid-quarterbacks.csv` (38 rows, 30 columns)
+- `data/paid-quarterbacks.csv` (41 rows, 30 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=paid
 
@@ -144,7 +144,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=weather
 ### forecast
 Forecast for this week's outdoor games: temperature, wind, precipitation.
 
-- `data/forecast.csv` (10 rows, 22 columns)
+- `data/forecast.csv` (14 rows, 22 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=forecast
 
@@ -155,7 +155,7 @@ Model validation: calibration of win probability, luck regression, market gaps.
 - `data/validation-luck.csv` (5 rows, 6 columns)
 - `data/validation-market-quartiles.csv` (4 rows, 4 columns)
 - `data/validation-clock-pts.csv` (32 rows, 4 columns)
-- `data/validation-clock-trend.csv` (9 rows, 3 columns)
+- `data/validation-clock-trend.csv` (10 rows, 3 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=validation
 
@@ -166,6 +166,25 @@ Coaches Lab: all 32 head coaches graded 0-100 (fourth downs, clock, challenges, 
 - `data/coaches-careerSeasons.csv` (214 rows, 14 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=coaches
+
+### drives
+Drive Charts: every drive of the regular season (team, start, end, result, plays, yards, EPA), team drive profiles (EPA per drive, scoring and touchdown rate, start, three-and-outs) and the best drives.
+
+- `data/drives-teams.csv` (32 rows, 13 columns)
+- `data/drives-best.csv` (25 rows, 17 columns)
+- `data/drives-drives.csv` (4214 rows, 17 columns)
+
+Live JSON: https://pigskinnightly.com/api/lab?part=drives
+
+### identity
+Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.
+
+- `data/identity-axes.csv` (10 rows, 6 columns)
+- `data/identity-defenseAxes.csv` (4 rows, 6 columns)
+- `data/identity-labelRules.csv` (10 rows, 2 columns)
+- `data/identity-teams.csv` (32 rows, 37 columns)
+
+Live JSON: https://pigskinnightly.com/api/lab?part=identity
 
 ## How to cite
 DOI: [10.5281/zenodo.24786119](https://doi.org/10.5281/zenodo.24786119) (Zenodo, always resolves to the latest version)

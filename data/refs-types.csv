@@ -1,47 +1,47 @@
 type,perGame
-Offensive Holding,2.75
-False Start,2.7
+Offensive Holding,2.7
+False Start,2.67
 Defensive Pass Interference,1.13
-Delay of Game,0.87
-Unnecessary Roughness,0.72
+Delay of Game,0.85
+Unnecessary Roughness,0.71
 Defensive Holding,0.67
-Defensive Offside,0.65
-Roughing the Passer,0.42
-Neutral Zone Infraction,0.4
+Defensive Offside,0.64
+Roughing the Passer,0.41
+Neutral Zone Infraction,0.39
+Illegal Formation,0.38
 Face Mask,0.37
-Illegal Formation,0.37
-Illegal Shift,0.3
-Illegal Block Above the Waist,0.3
-Illegal Contact,0.3
+Illegal Shift,0.29
+Illegal Block Above the Waist,0.29
+Illegal Contact,0.29
 Offensive Pass Interference,0.27
-Illegal Use of Hands,0.23
-Encroachment,0.16
+Illegal Use of Hands,0.24
+Encroachment,0.15
 Ineligible Downfield Pass,0.15
 Kickoff Short of Landing Zone,0.15
+Defensive Too Many Men on Field,0.13
 Intentional Grounding,0.12
 Kickoff Out of Bounds,0.12
-Unsportsmanlike Conduct,0.12
-Defensive Too Many Men on Field,0.11
-Taunting,0.1
+Unsportsmanlike Conduct,0.11
+Taunting,0.09
 Illegal Blindside Block,0.07
+Chop Block,0.05
 Player Out of Bounds on Kick,0.05
 Offensive Offside,0.04
-Chop Block,0.04
 Offensive Too Many Men on Field,0.03
 Illegal Forward Pass,0.03
 Low Block,0.03
 Lowering the Head to Make Forcible Contact,0.03
 Fair Catch Interference,0.03
+Illegal Motion,0.03
 Roughing the Kicker,0.02
 Tripping,0.02
+Ineligible Downfield Kick,0.02
 Invalid Fair Catch Signal,0.02
 Illegal Touch Kick,0.02
 Horse Collar Tackle,0.02
-Illegal Motion,0.02
 Disqualification,0.02
 Running Into the Kicker,0.02
 Illegal Double-Team Block,0.02
-Ineligible Downfield Kick,0.01
 Defensive Delay of Game,0.01
 Illegal Touch Pass,0.01
 Leverage,0.01

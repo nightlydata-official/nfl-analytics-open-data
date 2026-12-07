@@ -1,0 +1,26 @@
+game,week,team,opp,side,start,end,q,clock,startToGoal,result,tag,kind,plays,yards,elapsed,epa
+2026-09-10-sf-at-lar,1,49ers,rams,a,99,0,3,3:41,99,Touchdown,TD,td,11,99,5:44,7.01
+2026-11-22-min-at-sf,11,49ers,vikings,h,2,100,3,5:30,98,Touchdown,TD,td,13,98,7:04,6.91
+2026-11-15-pit-at-cin,10,steelers,bengals,a,84,0,3,0:21,84,Touchdown,TD,td,10,84,3:05,6.71
+2026-10-22-ne-at-chi,7,patriots,bears,a,66,0,2,0:14,66,Touchdown,TD,td,2,66,0:14,6.61
+2026-10-01-pit-at-cle,4,steelers,browns,a,80,0,4,3:32,80,Touchdown,TD,td,8,80,1:50,6.53
+2026-10-04-ne-at-buf,4,patriots,bills,a,97,0,1,13:29,97,Touchdown,TD,td,12,97,6:28,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,60,23,2,14:15,60,Fumble,Fumble,to,8,30,4:07,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,63,0,2,8:21,63,Touchdown,TD,td,6,63,2:43,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,65,65,2,1:00,65,Punt,Punt,punt,3,0,0:31,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,64,64,2,0:16,64,Interception,INT,to,1,0,0:11,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,0,0,2,0:02,0,End of Half,Half,half,0,0,0:02,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,73,0,3,15:00,73,Touchdown,TD,td,14,73,6:45,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,74,56,3,6:23,74,Punt,Punt,punt,6,18,2:59,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,63,55,3,2:29,63,Punt,Punt,punt,3,8,1:42,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,74,58,4,11:07,74,Punt,Punt,punt,6,16,4:31,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,73,0,4,4:27,73,Touchdown,TD,td,8,73,2:37,6.3
+2026-10-04-ne-at-buf,4,patriots,bills,a,81,68,4,1:05,81,End of Game,End,half,6,12,1:05,6.3
+2026-11-15-ne-at-det,10,lions,patriots,h,3,100,1,3:25,97,Touchdown,TD,td,11,97,5:28,6.3
+2026-12-03-kc-at-lar,13,chiefs,rams,a,80,0,3,0:19,80,Touchdown,TD,td,10,80,4:24,6.3
+2026-10-12-buf-at-lar,5,bills,rams,a,80,0,4,14:16,80,Touchdown,TD,td,5,80,2:48,6.29
+2026-11-22-min-at-sf,11,vikings,49ers,a,90,0,1,6:01,90,Touchdown,TD,td,9,90,4:48,6.29
+2026-10-11-bal-at-atl,5,ravens,falcons,a,71,0,4,2:31,71,Touchdown,TD,td,6,71,1:51,6.17
+2026-09-24-atl-at-gb,3,falcons,packers,a,92,0,3,9:56,92,Touchdown,TD,td,10,92,6:18,6.13
+2026-11-15-sf-at-dal,10,cowboys,49ers,h,24,100,4,3:23,76,Touchdown,TD,td,12,76,2:40,6.1
+2026-11-29-lv-at-cle,12,browns,raiders,h,31,100,2,1:08,69,Touchdown,TD,td,8,69,1:04,5.97

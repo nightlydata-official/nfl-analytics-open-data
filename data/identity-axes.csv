@@ -1,0 +1,11 @@
+key,label,short,unit,hint,low
+early,Early-down pass rate,Early pass,pct,"dropbacks on 1st and 2nd down, neutral game state",
+pace,Pace,Pace,sec,"seconds between snaps in neutral situations, clock running (rank 1 = fastest)",true
+adot,Average depth of target,Depth,yd,air yards per pass thrown,
+pa,Play-action rate,Play action,pct,share of dropbacks with a play fake (FTN charting),
+gun,Shotgun rate,Shotgun,pct,share of snaps from shotgun or pistol,
+rush,Rush EPA,Rush EPA,epa,expected points added per designed run,
+pass,Pass EPA,Pass EPA,epa,expected points added per dropback,
+expl,Explosive play rate,Explosive,pct,"runs of 10+ and passes of 20+ yards, share of plays",
+rz,Red-zone TD rate,Red zone,pct,drives that reached the 20 and ended in a touchdown,
+fourth,4th-down aggressiveness,4th down,pct,"go rate on 4th-and-4 or shorter from the opponent's 40 in, no desperation",

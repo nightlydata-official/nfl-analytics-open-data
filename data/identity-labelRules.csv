@@ -1,0 +1,11 @@
+label,rule
+Air raid,top 5 in early-down pass rate and top 10 in depth of target
+Ground and pound,bottom 5 in early-down pass rate (the most run-heavy on early downs)
+Vertical shot-taker,"top 4 in depth of target, top half in early-down pass rate"
+Quick-game passing,"top 10 in early-down pass rate, bottom 10 in depth of target"
+Play-action heavy,top 4 in play-action rate
+Up-tempo,top 4 in pace
+Under-center power,bottom 4 in shotgun rate
+Run-leaning,bottom 11 in early-down pass rate
+Pass-first,top 10 in early-down pass rate
+Balanced,none of the above

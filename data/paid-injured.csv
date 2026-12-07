@@ -1,19 +1,19 @@
 id,slug,name,pos,group,status,injured,team.id,team.slug,team.abbr,team.name,cap,capPct,cash,apy,guaranteed,years,signed,value,snaps,share,games,epa,plays,epaPer,paidPct,playedPct,gap,metric,perEpa
-3122840,deshaun-watson,Deshaun Watson,QB,QB,Day-To-Day,true,5,browns,CLE,Browns,40.9591,0.121,46,46,230,5,2022,230,643,0.8906,10,-2.9906,429,-0.007,0.96,0.66,-0.3,epa,
-4040715,jalen-hurts,Jalen Hurts,QB,QB,Day-To-Day,true,21,eagles,PHI,Eagles,31.9718,0.101,51.5,51,110,5,2023,255,300,0.4373,5,-4.6336,190,-0.0244,0.89,0.63,-0.26,epa,
-16800,davante-adams,Davante Adams,WR,WR,Day-To-Day,true,14,rams,LAR,Rams,28,0.089,24,22,26,2,2025,44,327,0.415,6,17.2495,49,0.352,1,0.91,-0.09,epa,1.62
+3122840,deshaun-watson,Deshaun Watson,QB,QB,Day-To-Day,true,5,browns,CLE,Browns,40.9591,0.121,46,46,230,5,2022,230,643,0.8906,10,-2.9906,429,-0.007,0.96,0.63,-0.33,epa,
+4040715,jalen-hurts,Jalen Hurts,QB,QB,Day-To-Day,true,21,eagles,PHI,Eagles,31.9718,0.101,51.5,51,110,5,2023,255,300,0.4373,5,-4.6336,190,-0.0244,0.89,0.6,-0.29,epa,
+16800,davante-adams,Davante Adams,WR,WR,Day-To-Day,true,14,rams,LAR,Rams,28,0.089,24,22,26,2,2025,44,327,0.3888,6,17.2495,49,0.352,1,0.89,-0.11,epa,1.62
 3691739,derwin-james-jr,Derwin James Jr.,S,DB,Day-To-Day,true,24,chargers,LAC,Chargers,24.6065,0.081,26.5,25.2,41,3,2026,75.6,193,0.2834,3,,0,,1,0.52,-0.48,snaps,
 4242547,paulson-adebo,Paulson Adebo,CB,DB,Day-To-Day,true,19,giants,NYG,Giants,24.1994,0.081,17.75,18,34.75,3,2025,54,202,0.2821,5,,0,,0.99,0.52,-0.47,snaps,
 4242283,rashawn-slater,Rashawn Slater,LT,OL,Day-To-Day,true,24,chargers,LAC,Chargers,23.8,0.078,18,28.5,56,4,2025,114,252,0.3495,4,,0,,0.99,0.58,-0.41,snaps,
 4035631,brian-burns,Brian Burns,ED,DL,Day-To-Day,true,19,giants,NYG,Giants,21.3833,0.071,25.55,28.2,76,5,2024,141,116,0.162,3,,0,,0.98,0.39,-0.59,snaps,
-3121422,terry-mclaurin,Terry McLaurin,WR,WR,Day-To-Day,true,28,commanders,WSH,Commanders,18,0.055,14.25,29,44.65,3,2025,87,206,0.2849,5,10.8209,28,0.3865,0.97,0.82,-0.15,epa,1.66
+3121422,terry-mclaurin,Terry McLaurin,WR,WR,Day-To-Day,true,28,commanders,WSH,Commanders,18,0.055,14.25,29,44.65,3,2025,87,206,0.2849,5,10.8209,28,0.3865,0.97,0.81,-0.16,epa,1.66
 4427132,ikem-ekwonu,Ikem Ekwonu,LT,OL,Day-To-Day,true,29,panthers,CAR,Panthers,17.56,0.056,17.56,6.892,27.5681,4,2022,27.5681,0,0,0,,0,,0.97,0,-0.97,snaps,
 4046545,mike-onwenu,Mike Onwenu,RG,OL,Day-To-Day,true,17,patriots,NE,Patriots,17.5,0.05,10,10,8.95,1,2026,10,86,0.1227,2,,0,,0.97,0.45,-0.52,snaps,
 2973051,taylor-moton,Taylor Moton,RT,OL,Day-To-Day,true,29,panthers,CAR,Panthers,17.456,0.056,14.195,22,36.8,2,2025,44,102,0.1339,2,,0,,0.96,0.46,-0.5,snaps,
 3122793,harold-landry-iii,Harold Landry III,ED,DL,Day-To-Day,true,17,patriots,NE,Patriots,16.35,0.046,12.5,14.5,26,3,2025,43.5,0,0,0,,0,,0.95,0,-0.95,snaps,
-4259491,javon-kinlaw,Javon Kinlaw,IDL,DL,Day-To-Day,true,28,commanders,WSH,Commanders,16.2,0.049,12.9,15,30,3,2025,45,239,0.331,6,,0,,0.95,0.56,-0.39,snaps,
-4242659,dayo-odeyingbo,Dayo Odeyingbo,ED,DL,Day-To-Day,true,3,bears,CHI,Bears,13.5,0.044,16,16,29.5,3,2025,48,147,0.2308,5,,0,,0.93,0.46,-0.47,snaps,
+4259491,javon-kinlaw,Javon Kinlaw,IDL,DL,Day-To-Day,true,28,commanders,WSH,Commanders,16.2,0.049,12.9,15,30,3,2025,45,239,0.331,6,,0,,0.95,0.57,-0.38,snaps,
+4242659,dayo-odeyingbo,Dayo Odeyingbo,ED,DL,Day-To-Day,true,3,bears,CHI,Bears,13.5,0.044,16,16,29.5,3,2025,48,147,0.2308,5,,0,,0.93,0.45,-0.48,snaps,
 4870808,jeremiyah-love,Jeremiyah Love,RB,RB,Day-To-Day,true,22,cardinals,ARI,Cardinals,13.2557,,,13.2557,53.0228,4,2026,53.0228,189,0.2386,6,-8.5225,90,-0.0947,0.99,0.39,-0.6,epa,
 4429100,peter-skoronski,Peter Skoronski,LG,OL,Day-To-Day,true,10,titans,TEN,Titans,13.227,0.039,24,25,40.7123,4,2026,100,459,0.683,8,,0,,0.94,0.65,-0.29,snaps,
-3915520,davon-hamilton,DaVon Hamilton,IDL,DL,Day-To-Day,true,30,jaguars,JAX,Jaguars,12.4488,0.04,8.435,11.5,20,3,2023,34.5,183,0.2752,7,,0,,0.92,0.5,-0.42,snaps,
+3915520,davon-hamilton,DaVon Hamilton,IDL,DL,Day-To-Day,true,30,jaguars,JAX,Jaguars,12.4488,0.04,8.435,11.5,20,3,2023,34.5,183,0.2752,7,,0,,0.92,0.51,-0.41,snaps,
 3051890,laremy-tunsil,Laremy Tunsil,LT,OL,Day-To-Day,true,28,commanders,WSH,Commanders,11.905,0.036,34.25,30.1,52.665,2,2026,60.2,0,0,0,,0,,0.92,0,-0.92,snaps,

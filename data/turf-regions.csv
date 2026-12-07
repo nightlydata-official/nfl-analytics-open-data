@@ -1,17 +1,17 @@
 region,name,grass,turf,rr,lo,hi,nG,nT,sig
-knee,Knee,0.7178,0.773,1.08,1.03,1.13,3517,2885,true
-ankle,Ankle,0.601,0.6506,1.08,1.03,1.14,2945,2428,true
-foot,Foot and heel,0.1882,0.2117,1.12,1.02,1.24,922,790,true
-toe,Toe,0.0767,0.0882,1.15,0.99,1.33,376,329,false
+knee,Knee,0.7176,0.7731,1.08,1.03,1.13,3517,2886,true
+ankle,Ankle,0.6015,0.6507,1.08,1.03,1.14,2948,2429,true
+foot,Foot and heel,0.1885,0.2116,1.12,1.02,1.23,924,790,true
+toe,Toe,0.0767,0.0881,1.15,0.99,1.33,376,329,false
 achilles,Achilles,0.0263,0.0214,0.81,0.62,1.08,129,80,false
-calf,Calf and shin,0.1576,0.1744,1.11,1,1.23,772,651,false
-hamstring,Hamstring,0.368,0.3773,1.03,0.96,1.1,1803,1408,false
-quad,Quad and thigh,0.1643,0.1581,0.96,0.87,1.07,805,590,false
-groin,Groin and hip,0.3714,0.3658,0.98,0.92,1.06,1820,1365,false
-back,Back,0.2057,0.2224,1.08,0.99,1.19,1008,830,false
-shoulder,Shoulder,0.412,0.3909,0.95,0.89,1.01,2019,1459,false
-head,Head and concussion,0.2812,0.313,1.11,1.03,1.2,1378,1168,true
-hand,Hand and wrist,0.1994,0.2095,1.05,0.96,1.15,977,782,false
-elbow,Elbow and arm,0.1216,0.1243,1.02,0.91,1.15,596,464,false
-chest,Chest and ribs,0.1959,0.1889,0.96,0.87,1.06,960,705,false
-neck,Neck,0.1233,0.1434,1.16,1.04,1.31,604,535,true
+calf,Calf and shin,0.1575,0.1744,1.11,1,1.23,772,651,false
+hamstring,Hamstring,0.3679,0.3772,1.03,0.96,1.1,1803,1408,false
+quad,Quad and thigh,0.1643,0.158,0.96,0.87,1.07,805,590,false
+groin,Groin and hip,0.3714,0.3657,0.98,0.92,1.06,1820,1365,false
+back,Back,0.2059,0.2226,1.08,0.99,1.19,1009,831,false
+shoulder,Shoulder,0.412,0.3908,0.95,0.89,1.01,2019,1459,false
+head,Head and concussion,0.2812,0.3129,1.11,1.03,1.2,1378,1168,true
+hand,Hand and wrist,0.1993,0.2095,1.05,0.96,1.15,977,782,false
+elbow,Elbow and arm,0.1218,0.1243,1.02,0.9,1.15,597,464,false
+chest,Chest and ribs,0.1959,0.1891,0.97,0.88,1.06,960,706,false
+neck,Neck,0.1232,0.1433,1.16,1.04,1.31,604,535,true

@@ -1,4 +1,4 @@
 t.id,t.slug,t.abbr,t.nfl,t.name,t.city,t.full,t.conference,t.division,gp,w,l,ties,realPct,realSeed,realDiv,realConf,dW,dSd,dL,dPct,dSeed,dDiv,dConf,luckW,netEpp,status,robbedGames,luckyGames
-34,texans,HOU,HOU,Texans,Houston,Houston Texans,AFC,AFC South,11,5,6,0,0.455,9,2,9,6.1,1.2,4.9,0.555,6,2,6,-1.1,0.054,lockedOut,[],[]
-5,browns,CLE,CLE,Browns,Cleveland,Cleveland Browns,AFC,AFC North,11,6,5,0,0.545,8,3,8,6,1.1,5,0.545,7,3,7,0,-0.005,lockedOut,"[{""slug"":""2026-11-29-lv-at-cle"",""week"":12,""opp"":""Raiders"",""score"":""13-16""}]",[]
-26,seahawks,SEA,SEA,Seahawks,Seattle,Seattle Seahawks,NFC,NFC West,11,6,5,0,0.545,9,3,7,6.8,1,4.2,0.618,7,3,6,-0.8,0.072,lockedOut,[],[]
+5,browns,CLE,CLE,Browns,Cleveland,Cleveland Browns,AFC,AFC North,12,7,5,0,0.583,8,3,8,7.1,1.1,4.9,0.592,5,2,5,-0.1,0.015,lockedOut,"[{""slug"":""2026-11-29-lv-at-cle"",""week"":12,""opp"":""Raiders"",""score"":""13-16""}]",[]
+34,texans,HOU,HOU,Texans,Houston,Houston Texans,AFC,AFC South,11,5,6,0,0.455,9,2,9,6.1,1.2,4.9,0.555,7,2,7,-1.1,0.054,lockedOut,[],[]
+26,seahawks,SEA,SEA,Seahawks,Seattle,Seattle Seahawks,NFC,NFC West,11,6,5,0,0.545,9,3,8,6.7,1,4.3,0.609,7,3,5,-0.7,0.072,lockedOut,[],[]
