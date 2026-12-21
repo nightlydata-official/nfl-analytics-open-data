@@ -3,7 +3,7 @@
 
 Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated every week from the live data on [pigskinnightly.com](https://pigskinnightly.com/lab?utm_source=github).
 
-Last update: **2026-12-14** · 55 tables · License: **CC BY 4.0**
+Last update: **2026-12-21** · 74 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -45,7 +45,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=standings
 Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.
 
 - `data/clock-teams.csv` (32 rows, 30 columns)
-- `data/clock-moments.csv` (154 rows, 10 columns)
+- `data/clock-moments.csv` (166 rows, 10 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=clock
 
@@ -53,7 +53,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=clock
 Referee crews this season: flags, yards and win-probability swing per game, home share.
 
 - `data/refs-crews.csv` (19 rows, 30 columns)
-- `data/refs-types.csv` (49 rows, 2 columns)
+- `data/refs-types.csv` (50 rows, 2 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=refs
 
@@ -68,15 +68,15 @@ Live JSON: https://pigskinnightly.com/api/lab?part=refhistory
 ### sliding
 Sliding doors: the plays that flipped each game and the alternative outcomes.
 
-- `data/sliding-games.csv` (206 rows, 25 columns)
-- `data/sliding-top.csv` (202 rows, 18 columns)
+- `data/sliding-games.csv` (222 rows, 25 columns)
+- `data/sliding-top.csv` (218 rows, 18 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=sliding
 
 ### market
 Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.
 
-- `data/market-games.csv` (206 rows, 28 columns)
+- `data/market-games.csv` (222 rows, 28 columns)
 - `data/market-teams.csv` (32 rows, 19 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=market
@@ -93,10 +93,10 @@ Live JSON: https://pigskinnightly.com/api/lab?part=scheme
 Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.
 
 - `data/paid-teams.csv` (32 rows, 99 columns)
-- `data/paid-bargains.csv` (20 rows, 30 columns)
+- `data/paid-bargains.csv` (17 rows, 30 columns)
 - `data/paid-waiting.csv` (18 rows, 30 columns)
 - `data/paid-injured.csv` (18 rows, 30 columns)
-- `data/paid-quarterbacks.csv` (44 rows, 30 columns)
+- `data/paid-quarterbacks.csv` (46 rows, 30 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=paid
 
@@ -131,7 +131,7 @@ Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky
 - `data/weather-combo.csv` (4 rows, 5 columns)
 - `data/weather-domeCold-teams.csv` (11 rows, 9 columns)
 - `data/weather-hostsCold.csv` (15 rows, 10 columns)
-- `data/weather-qbs-best.csv` (5 rows, 15 columns)
+- `data/weather-qbs-best.csv` (6 rows, 15 columns)
 - `data/weather-qbs-worst.csv` (6 rows, 15 columns)
 - `data/weather-coldest.csv` (8 rows, 23 columns)
 - `data/weather-windiest.csv` (6 rows, 23 columns)
@@ -142,7 +142,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=weather
 ### forecast
 Forecast for this week's outdoor games: temperature, wind, precipitation.
 
-- `data/forecast.csv` (11 rows, 22 columns)
+- `data/forecast.csv` (10 rows, 22 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=forecast
 
@@ -153,7 +153,7 @@ Model validation: calibration of win probability, luck regression, market gaps.
 - `data/validation-luck.csv` (5 rows, 6 columns)
 - `data/validation-market-quartiles.csv` (4 rows, 4 columns)
 - `data/validation-clock-pts.csv` (32 rows, 4 columns)
-- `data/validation-clock-trend.csv` (11 rows, 3 columns)
+- `data/validation-clock-trend.csv` (12 rows, 3 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=validation
 
@@ -170,7 +170,7 @@ Drive Charts: every drive of the regular season (team, start, end, result, plays
 
 - `data/drives-teams.csv` (32 rows, 13 columns)
 - `data/drives-best.csv` (25 rows, 17 columns)
-- `data/drives-drives.csv` (4523 rows, 17 columns)
+- `data/drives-drives.csv` (4871 rows, 17 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=drives
 
@@ -183,6 +183,31 @@ Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, dep
 - `data/identity-teams.csv` (32 rows, 37 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=identity
+
+### context
+Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.
+
+- `data/context-cold-cells.csv` (3 rows, 35 columns)
+- `data/context-rest-cells.csv` (5 rows, 11 columns)
+- `data/context-clock-cells.csv` (4 rows, 11 columns)
+- `data/context-season-teams.csv` (32 rows, 13 columns)
+- `data/context-travel-km.csv` (4 rows, 11 columns)
+- `data/context-travel-tz.csv` (7 rows, 11 columns)
+- `data/context-passing-temp.csv` (7 rows, 14 columns)
+- `data/context-passing-wind.csv` (5 rows, 14 columns)
+- `data/context-records-snow.csv` (8 rows, 15 columns)
+- `data/context-records-coldest.csv` (8 rows, 15 columns)
+- `data/context-records-hottest.csv` (5 rows, 15 columns)
+- `data/context-records-windiest.csv` (8 rows, 15 columns)
+- `data/context-records-longestTrips.csv` (8 rows, 18 columns)
+- `data/context-altitude-cells.csv` (2 rows, 11 columns)
+- `data/context-fieldGoals-dist.csv` (4 rows, 2 columns)
+- `data/context-fieldGoals-temp.csv` (4 rows, 13 columns)
+- `data/context-fieldGoals-wind.csv` (4 rows, 13 columns)
+- `data/context-fieldGoals-curve.csv` (41 rows, 7 columns)
+- `data/context-venues.csv` (67 rows, 25 columns)
+
+Live JSON: https://pigskinnightly.com/api/lab?part=context
 
 ## How to cite
 DOI: [10.5281/zenodo.24786119](https://doi.org/10.5281/zenodo.24786119) (Zenodo, always resolves to the latest version)

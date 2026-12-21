@@ -3,17 +3,17 @@ proe,Pass rate over expected,off,"neutral downs, against what the situation pred
 early,Early-down pass rate,off,"1st and 2nd down, neutral game state"
 gun,Shotgun rate,off,snaps from shotgun
 nohuddle,No-huddle rate,off,snaps without a huddle
-motion,Pre-snap motion,off,FTN charting
-pa,Play action,off,"share of dropbacks, FTN"
-screen,Screen rate,off,"share of passes, FTN"
-rpo,RPO rate,off,"run-pass options, FTN"
+motion,Pre-snap motion,off,charting data
+pa,Play action,off,"share of dropbacks, charting data"
+screen,Screen rate,off,"share of passes, charting data"
+rpo,RPO rate,off,"run-pass options, charting data"
 deep,Deep shots,off,passes 20+ air yards
 middle,Middle of the field,off,passes thrown between the numbers
 outside,Outside runs,off,runs to the edge (end gap)
 pace,Pace,off,seconds between neutral snaps (lower = faster)
-blitz,Blitz rate,def,"dropbacks with an added rusher, FTN"
-rush5,Five-plus rushers,def,"dropbacks with 5 or more rushers, FTN"
-box,Men in the box,def,"average defenders in the box on runs, FTN"
-heavy,Stacked boxes,def,"runs faced with 8+ in the box, FTN"
+blitz,Blitz rate,def,"dropbacks with an added rusher, charting data"
+rush5,Five-plus rushers,def,"dropbacks with 5 or more rushers, charting data"
+box,Men in the box,def,"average defenders in the box on runs, charting data"
+heavy,Stacked boxes,def,"runs faced with 8+ in the box, charting data"
 dproe,Pass rate faced,def,"how often offenses throw on them, over expected"
 ddeep,Deep shots allowed,def,passes 20+ air yards against them

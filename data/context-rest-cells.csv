@@ -1,0 +1,6 @@
+n,hi,lo,ok,exp,key,win,label,resid,expWin,margin
+726,2.35,0.54,true,0,bye,0.541,Off a bye against a team on normal rest,1.45,0.5,1.45
+14,7.73,-7.6,false,2.29,short,0.5,Short week (5 days or less) against a team on 6+ days,0.06,0.561,2.36
+614,1.82,-0.14,true,0.2,mini,0.505,"Mini-bye after a Thursday game, against normal rest",0.84,0.505,1.05
+1377,1.79,0.47,true,0.06,plus3,0.521,Three or more extra days of rest,1.13,0.502,1.19
+10602,0.25,-0.25,true,0,even,0.5,Even rest (within a day),0,0.5,0

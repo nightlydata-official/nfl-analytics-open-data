@@ -2,7 +2,7 @@ key,label,short,unit,hint,low
 early,Early-down pass rate,Early pass,pct,"dropbacks on 1st and 2nd down, neutral game state",
 pace,Pace,Pace,sec,"seconds between snaps in neutral situations, clock running (rank 1 = fastest)",true
 adot,Average depth of target,Depth,yd,air yards per pass thrown,
-pa,Play-action rate,Play action,pct,share of dropbacks with a play fake (FTN charting),
+pa,Play-action rate,Play action,pct,share of dropbacks with a play fake (charting data),
 gun,Shotgun rate,Shotgun,pct,share of snaps from shotgun or pistol,
 rush,Rush EPA,Rush EPA,epa,expected points added per designed run,
 pass,Pass EPA,Pass EPA,epa,expected points added per dropback,

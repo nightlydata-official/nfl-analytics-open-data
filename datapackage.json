@@ -2,8 +2,8 @@
  "name": "nfl-analytics-open-data",
  "title": "NFL Analytics Open Data (Pigskin Nightly)",
  "description": "Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from https://pigskinnightly.com.",
- "version": "2026.12.14",
- "created": "2026-12-14T06:00:06.308Z",
+ "version": "2026.12.21",
+ "created": "2026-12-21T06:00:08.417Z",
  "homepage": "https://pigskinnightly.com/lab",
  "licenses": [
   {
@@ -5694,6 +5694,1579 @@
       "name": "redZoneDrives",
       "description": "Red zone drives",
       "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-cold-cells",
+   "path": "data/context-cold-cells.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "cold.n",
+      "description": "Cold: count",
+      "type": "integer"
+     },
+     {
+      "name": "cold.hi",
+      "description": "Cold: high",
+      "type": "number"
+     },
+     {
+      "name": "cold.lo",
+      "description": "Cold: low",
+      "type": "number"
+     },
+     {
+      "name": "cold.ok",
+      "description": "Cold: ok",
+      "type": "boolean"
+     },
+     {
+      "name": "cold.epa.hi",
+      "description": "Cold › EPA (expected points added): high",
+      "type": "number"
+     },
+     {
+      "name": "cold.epa.lo",
+      "description": "Cold › EPA (expected points added): low",
+      "type": "number"
+     },
+     {
+      "name": "cold.epa.mean",
+      "description": "Cold › EPA (expected points added): mean",
+      "type": "number"
+     },
+     {
+      "name": "cold.epa.games",
+      "description": "Cold › EPA (expected points added): games",
+      "type": "integer"
+     },
+     {
+      "name": "cold.epa.plays",
+      "description": "Cold › EPA (expected points added): plays",
+      "type": "integer"
+     },
+     {
+      "name": "cold.exp",
+      "description": "Cold: expected",
+      "type": "number"
+     },
+     {
+      "name": "cold.key",
+      "description": "Cold: key",
+      "type": "string"
+     },
+     {
+      "name": "cold.win",
+      "description": "Cold: win",
+      "type": "number"
+     },
+     {
+      "name": "cold.label",
+      "description": "Cold: label",
+      "type": "string"
+     },
+     {
+      "name": "cold.resid",
+      "description": "Cold: resid",
+      "type": "number"
+     },
+     {
+      "name": "cold.teams",
+      "description": "Cold: teams",
+      "type": "string"
+     },
+     {
+      "name": "cold.expWin",
+      "description": "Cold: expected win",
+      "type": "number"
+     },
+     {
+      "name": "cold.margin",
+      "description": "Cold: margin",
+      "type": "number"
+     },
+     {
+      "name": "mild.n",
+      "description": "Mild: count",
+      "type": "integer"
+     },
+     {
+      "name": "mild.hi",
+      "description": "Mild: high",
+      "type": "number"
+     },
+     {
+      "name": "mild.lo",
+      "description": "Mild: low",
+      "type": "number"
+     },
+     {
+      "name": "mild.ok",
+      "description": "Mild: ok",
+      "type": "boolean"
+     },
+     {
+      "name": "mild.epa.hi",
+      "description": "Mild › EPA (expected points added): high",
+      "type": "number"
+     },
+     {
+      "name": "mild.epa.lo",
+      "description": "Mild › EPA (expected points added): low",
+      "type": "number"
+     },
+     {
+      "name": "mild.epa.mean",
+      "description": "Mild › EPA (expected points added): mean",
+      "type": "number"
+     },
+     {
+      "name": "mild.epa.games",
+      "description": "Mild › EPA (expected points added): games",
+      "type": "integer"
+     },
+     {
+      "name": "mild.epa.plays",
+      "description": "Mild › EPA (expected points added): plays",
+      "type": "integer"
+     },
+     {
+      "name": "mild.exp",
+      "description": "Mild: expected",
+      "type": "number"
+     },
+     {
+      "name": "mild.key",
+      "description": "Mild: key",
+      "type": "string"
+     },
+     {
+      "name": "mild.win",
+      "description": "Mild: win",
+      "type": "number"
+     },
+     {
+      "name": "mild.label",
+      "description": "Mild: label",
+      "type": "string"
+     },
+     {
+      "name": "mild.resid",
+      "description": "Mild: resid",
+      "type": "number"
+     },
+     {
+      "name": "mild.expWin",
+      "description": "Mild: expected win",
+      "type": "number"
+     },
+     {
+      "name": "mild.margin",
+      "description": "Mild: margin",
+      "type": "number"
+     },
+     {
+      "name": "type",
+      "description": "Type",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-rest-cells",
+   "path": "data/context-rest-cells.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "hi",
+      "description": "High",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "description": "Low",
+      "type": "number"
+     },
+     {
+      "name": "ok",
+      "description": "Ok",
+      "type": "boolean"
+     },
+     {
+      "name": "exp",
+      "description": "Expected",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "win",
+      "description": "Win",
+      "type": "number"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "resid",
+      "description": "Resid",
+      "type": "number"
+     },
+     {
+      "name": "expWin",
+      "description": "Expected win",
+      "type": "number"
+     },
+     {
+      "name": "margin",
+      "description": "Margin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-clock-cells",
+   "path": "data/context-clock-cells.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "hi",
+      "description": "High",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "description": "Low",
+      "type": "number"
+     },
+     {
+      "name": "ok",
+      "description": "Ok",
+      "type": "boolean"
+     },
+     {
+      "name": "exp",
+      "description": "Expected",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "win",
+      "description": "Win",
+      "type": "number"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "resid",
+      "description": "Resid",
+      "type": "number"
+     },
+     {
+      "name": "expWin",
+      "description": "Expected win",
+      "type": "number"
+     },
+     {
+      "name": "margin",
+      "description": "Margin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-season-teams",
+   "path": "data/context-season-teams.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "km",
+      "description": "Km",
+      "type": "integer"
+     },
+     {
+      "name": "tz",
+      "description": "Time zone",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "description": "Lat",
+      "type": "number"
+     },
+     {
+      "name": "lon",
+      "description": "Lon",
+      "type": "number"
+     },
+     {
+      "name": "byes",
+      "description": "Byes",
+      "type": "integer"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "intl",
+      "description": "Intl",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "early",
+      "description": "Early",
+      "type": "integer"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "string"
+     },
+     {
+      "name": "short",
+      "description": "Short",
+      "type": "integer"
+     },
+     {
+      "name": "zones",
+      "description": "Zones",
+      "type": "integer"
+     },
+     {
+      "name": "kmPlayed",
+      "description": "Km played",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-travel-km",
+   "path": "data/context-travel-km.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "hi",
+      "description": "High",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "description": "Low",
+      "type": "number"
+     },
+     {
+      "name": "ok",
+      "description": "Ok",
+      "type": "boolean"
+     },
+     {
+      "name": "exp",
+      "description": "Expected",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "win",
+      "description": "Win",
+      "type": "number"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "resid",
+      "description": "Resid",
+      "type": "number"
+     },
+     {
+      "name": "expWin",
+      "description": "Expected win",
+      "type": "number"
+     },
+     {
+      "name": "margin",
+      "description": "Margin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-travel-tz",
+   "path": "data/context-travel-tz.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "hi",
+      "description": "High",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "description": "Low",
+      "type": "number"
+     },
+     {
+      "name": "ok",
+      "description": "Ok",
+      "type": "boolean"
+     },
+     {
+      "name": "exp",
+      "description": "Expected",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "win",
+      "description": "Win",
+      "type": "number"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "resid",
+      "description": "Resid",
+      "type": "number"
+     },
+     {
+      "name": "expWin",
+      "description": "Expected win",
+      "type": "number"
+     },
+     {
+      "name": "margin",
+      "description": "Margin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-passing-temp",
+   "path": "data/context-passing-temp.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ok",
+      "description": "Ok",
+      "type": "boolean"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "run.hi",
+      "description": "Run: high",
+      "type": "number"
+     },
+     {
+      "name": "run.lo",
+      "description": "Run: low",
+      "type": "number"
+     },
+     {
+      "name": "run.mean",
+      "description": "Run: mean",
+      "type": "number"
+     },
+     {
+      "name": "run.games",
+      "description": "Run: games",
+      "type": "integer"
+     },
+     {
+      "name": "run.plays",
+      "description": "Run: plays",
+      "type": "integer"
+     },
+     {
+      "name": "pass.hi",
+      "description": "Pass: high",
+      "type": "number"
+     },
+     {
+      "name": "pass.lo",
+      "description": "Pass: low",
+      "type": "number"
+     },
+     {
+      "name": "pass.mean",
+      "description": "Pass: mean",
+      "type": "number"
+     },
+     {
+      "name": "pass.games",
+      "description": "Pass: games",
+      "type": "integer"
+     },
+     {
+      "name": "pass.plays",
+      "description": "Pass: plays",
+      "type": "integer"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-passing-wind",
+   "path": "data/context-passing-wind.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "ok",
+      "description": "Ok",
+      "type": "boolean"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "run.hi",
+      "description": "Run: high",
+      "type": "number"
+     },
+     {
+      "name": "run.lo",
+      "description": "Run: low",
+      "type": "number"
+     },
+     {
+      "name": "run.mean",
+      "description": "Run: mean",
+      "type": "number"
+     },
+     {
+      "name": "run.games",
+      "description": "Run: games",
+      "type": "integer"
+     },
+     {
+      "name": "run.plays",
+      "description": "Run: plays",
+      "type": "integer"
+     },
+     {
+      "name": "pass.hi",
+      "description": "Pass: high",
+      "type": "number"
+     },
+     {
+      "name": "pass.lo",
+      "description": "Pass: low",
+      "type": "number"
+     },
+     {
+      "name": "pass.mean",
+      "description": "Pass: mean",
+      "type": "number"
+     },
+     {
+      "name": "pass.games",
+      "description": "Pass: games",
+      "type": "integer"
+     },
+     {
+      "name": "pass.plays",
+      "description": "Pass: plays",
+      "type": "integer"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-records-snow",
+   "path": "data/context-records-snow.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "as",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "hs",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "day",
+      "description": "Day",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "game",
+      "description": "Game",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "rain",
+      "description": "Rain",
+      "type": "boolean"
+     },
+     {
+      "name": "snow",
+      "description": "Snow",
+      "type": "boolean"
+     },
+     {
+      "name": "temp",
+      "description": "Temp",
+      "type": "integer"
+     },
+     {
+      "name": "type",
+      "description": "Type",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "wind",
+      "description": "Wind",
+      "type": "integer"
+     },
+     {
+      "name": "feels",
+      "description": "Feels",
+      "type": "number"
+     },
+     {
+      "name": "venue",
+      "description": "Venue (ground or arena)",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-records-coldest",
+   "path": "data/context-records-coldest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "as",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "hs",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "day",
+      "description": "Day",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "game",
+      "description": "Game",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "rain",
+      "description": "Rain",
+      "type": "boolean"
+     },
+     {
+      "name": "snow",
+      "description": "Snow",
+      "type": "boolean"
+     },
+     {
+      "name": "temp",
+      "description": "Temp",
+      "type": "integer"
+     },
+     {
+      "name": "type",
+      "description": "Type",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "wind",
+      "description": "Wind",
+      "type": "integer"
+     },
+     {
+      "name": "feels",
+      "description": "Feels",
+      "type": "number"
+     },
+     {
+      "name": "venue",
+      "description": "Venue (ground or arena)",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-records-hottest",
+   "path": "data/context-records-hottest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "as",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "hs",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "day",
+      "description": "Day",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "game",
+      "description": "Game",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "rain",
+      "description": "Rain",
+      "type": "boolean"
+     },
+     {
+      "name": "snow",
+      "description": "Snow",
+      "type": "boolean"
+     },
+     {
+      "name": "temp",
+      "description": "Temp",
+      "type": "integer"
+     },
+     {
+      "name": "type",
+      "description": "Type",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "wind",
+      "description": "Wind",
+      "type": "integer"
+     },
+     {
+      "name": "feels",
+      "description": "Feels",
+      "type": "integer"
+     },
+     {
+      "name": "venue",
+      "description": "Venue (ground or arena)",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-records-windiest",
+   "path": "data/context-records-windiest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "as",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "hs",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "day",
+      "description": "Day",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "game",
+      "description": "Game",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "rain",
+      "description": "Rain",
+      "type": "boolean"
+     },
+     {
+      "name": "snow",
+      "description": "Snow",
+      "type": "boolean"
+     },
+     {
+      "name": "temp",
+      "description": "Temp",
+      "type": "integer"
+     },
+     {
+      "name": "type",
+      "description": "Type",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "wind",
+      "description": "Wind",
+      "type": "number"
+     },
+     {
+      "name": "feels",
+      "description": "Feels",
+      "type": "number"
+     },
+     {
+      "name": "venue",
+      "description": "Venue (ground or arena)",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-records-longestTrips",
+   "path": "data/context-records-longestTrips.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "as",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "hs",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "km",
+      "description": "Km",
+      "type": "integer"
+     },
+     {
+      "name": "tz",
+      "description": "Time zone",
+      "type": "integer"
+     },
+     {
+      "name": "day",
+      "description": "Day",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "game",
+      "description": "Game",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "rain",
+      "description": "Rain",
+      "type": "boolean"
+     },
+     {
+      "name": "snow",
+      "description": "Snow",
+      "type": "boolean"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "temp",
+      "description": "Temp",
+      "type": "number"
+     },
+     {
+      "name": "type",
+      "description": "Type",
+      "type": "string"
+     },
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "wind",
+      "description": "Wind",
+      "type": "number"
+     },
+     {
+      "name": "feels",
+      "description": "Feels",
+      "type": "number"
+     },
+     {
+      "name": "venue",
+      "description": "Venue (ground or arena)",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-altitude-cells",
+   "path": "data/context-altitude-cells.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "hi",
+      "description": "High",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "description": "Low",
+      "type": "number"
+     },
+     {
+      "name": "ok",
+      "description": "Ok",
+      "type": "boolean"
+     },
+     {
+      "name": "exp",
+      "description": "Expected",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "win",
+      "description": "Win",
+      "type": "number"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     },
+     {
+      "name": "resid",
+      "description": "Resid",
+      "type": "number"
+     },
+     {
+      "name": "expWin",
+      "description": "Expected win",
+      "type": "number"
+     },
+     {
+      "name": "margin",
+      "description": "Margin",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-fieldGoals-dist",
+   "path": "data/context-fieldGoals-dist.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-fieldGoals-temp",
+   "path": "data/context-fieldGoals-temp.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "all.n",
+      "description": "All: count",
+      "type": "integer"
+     },
+     {
+      "name": "all.hi",
+      "description": "All: high",
+      "type": "number"
+     },
+     {
+      "name": "all.lo",
+      "description": "All: low",
+      "type": "number"
+     },
+     {
+      "name": "all.ok",
+      "description": "All: ok",
+      "type": "boolean"
+     },
+     {
+      "name": "all.exp",
+      "description": "All: expected",
+      "type": "number"
+     },
+     {
+      "name": "all.diff",
+      "description": "All: diff",
+      "type": "number"
+     },
+     {
+      "name": "all.made",
+      "description": "All: made",
+      "type": "integer"
+     },
+     {
+      "name": "all.rate",
+      "description": "All: rate",
+      "type": "number"
+     },
+     {
+      "name": "all.diffHi",
+      "description": "All: diff high",
+      "type": "number"
+     },
+     {
+      "name": "all.diffLo",
+      "description": "All: diff low",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "cells",
+      "description": "Cells",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-fieldGoals-wind",
+   "path": "data/context-fieldGoals-wind.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "all.n",
+      "description": "All: count",
+      "type": "integer"
+     },
+     {
+      "name": "all.hi",
+      "description": "All: high",
+      "type": "number"
+     },
+     {
+      "name": "all.lo",
+      "description": "All: low",
+      "type": "number"
+     },
+     {
+      "name": "all.ok",
+      "description": "All: ok",
+      "type": "boolean"
+     },
+     {
+      "name": "all.exp",
+      "description": "All: expected",
+      "type": "number"
+     },
+     {
+      "name": "all.diff",
+      "description": "All: diff",
+      "type": "number"
+     },
+     {
+      "name": "all.made",
+      "description": "All: made",
+      "type": "integer"
+     },
+     {
+      "name": "all.rate",
+      "description": "All: rate",
+      "type": "number"
+     },
+     {
+      "name": "all.diffHi",
+      "description": "All: diff high",
+      "type": "number"
+     },
+     {
+      "name": "all.diffLo",
+      "description": "All: diff low",
+      "type": "number"
+     },
+     {
+      "name": "key",
+      "description": "Key",
+      "type": "string"
+     },
+     {
+      "name": "cells",
+      "description": "Cells",
+      "type": "string"
+     },
+     {
+      "name": "label",
+      "description": "Label",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-fieldGoals-curve",
+   "path": "data/context-fieldGoals-curve.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "yd",
+      "description": "Yd",
+      "type": "integer"
+     },
+     {
+      "name": "calm",
+      "description": "Calm",
+      "type": "number"
+     },
+     {
+      "name": "calmN",
+      "description": "Calm count",
+      "type": "integer"
+     },
+     {
+      "name": "windy",
+      "description": "Windy",
+      "type": "number"
+     },
+     {
+      "name": "indoor",
+      "description": "Indoor",
+      "type": "number"
+     },
+     {
+      "name": "windyN",
+      "description": "Windy count",
+      "type": "integer"
+     },
+     {
+      "name": "indoorN",
+      "description": "Indoor count",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "context-venues",
+   "path": "data/context-venues.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "description": "Identifier",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "description": "City",
+      "type": "string"
+     },
+     {
+      "name": "country",
+      "description": "Country",
+      "type": "string"
+     },
+     {
+      "name": "lat",
+      "description": "Lat",
+      "type": "number"
+     },
+     {
+      "name": "lon",
+      "description": "Lon",
+      "type": "number"
+     },
+     {
+      "name": "alt",
+      "description": "Alt",
+      "type": "integer"
+     },
+     {
+      "name": "tz",
+      "description": "Time zone",
+      "type": "string"
+     },
+     {
+      "name": "roof",
+      "description": "Roof",
+      "type": "string"
+     },
+     {
+      "name": "surface",
+      "description": "Surface",
+      "type": "string"
+     },
+     {
+      "name": "surfaceDetail",
+      "description": "Surface detail",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "description": "Note",
+      "type": "string"
+     },
+     {
+      "name": "first",
+      "description": "First",
+      "type": "integer"
+     },
+     {
+      "name": "last",
+      "description": "Last",
+      "type": "integer"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "homes",
+      "description": "Homes",
+      "type": "string"
+     },
+     {
+      "name": "intl",
+      "description": "Intl",
+      "type": "boolean"
+     },
+     {
+      "name": "outdoorGames",
+      "description": "Outdoor games",
+      "type": "integer"
+     },
+     {
+      "name": "avgTempF",
+      "description": "Average temp f",
+      "type": "number"
+     },
+     {
+      "name": "avgWindMph",
+      "description": "Average wind mph",
+      "type": "number"
+     },
+     {
+      "name": "decFebTempF",
+      "description": "Decision feb temp f",
+      "type": "number"
+     },
+     {
+      "name": "coldShare",
+      "description": "Cold share",
+      "type": "number"
+     },
+     {
+      "name": "windyShare",
+      "description": "Windy share",
+      "type": "number"
+     },
+     {
+      "name": "snowGames",
+      "description": "Snow games",
+      "type": "integer"
+     },
+     {
+      "name": "roofClosedShare",
+      "description": "Roof closed share",
+      "type": "number"
      }
     ]
    }

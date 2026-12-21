@@ -1,0 +1,9 @@
+as,hs,day,away,game,home,rain,snow,temp,type,week,wind,feels,venue,season
+7,26,2024-01-13,MIA,2023_19_MIA_KC,KC,false,false,-4,WC,19,19,-26.7,GEHA Field at Arrowhead Stadium,2023
+10,9,2016-01-10,SEA,2015_18_SEA_MIN,MIN,false,false,-6,WC,18,12,-25,Huntington Bank Stadium,2015
+23,20,2008-01-20,NYG,2007_20_NYG_GB,GB,false,false,-1,CON,20,12,-18.7,Lambeau Field,2007
+17,10,2022-12-24,NO,2022_16_NO_CLE,CLE,false,true,6,REG,16,27,-16.8,Huntington Bank Field,2022
+17,20,2008-12-22,GB,2008_16_GB_CHI,CHI,false,false,2,REG,16,9,-12.6,Soldier Field,2008
+35,13,2022-12-24,BUF,2022_16_BUF_CHI,CHI,false,false,7,REG,16,17,-11.5,Soldier Field,2022
+14,17,2004-01-10,TEN,2003_19_TEN_NE,NE,false,false,4,DIV,19,10,-11,Gillette Stadium,2003
+10,13,2022-12-24,LV,2022_16_LV_PIT,PIT,false,true,9,REG,16,21,-10.6,Acrisure Stadium,2022
