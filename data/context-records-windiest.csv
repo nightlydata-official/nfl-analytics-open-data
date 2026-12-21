@@ -1,9 +1,9 @@
-as,hs,day,away,game,home,rain,snow,temp,type,week,wind,feels,venue,season
-10,6,2008-09-14,PIT,2008_02_PIT_CLE,CLE,true,false,80,REG,2,40,80,Huntington Bank Field,2008
-24,0,2000-12-17,TEN,2000_16_TEN_CLE,CLE,false,true,20,REG,16,35,0.1,Huntington Bank Field,2000
-16,6,2020-11-01,LV,2020_08_LV_CLE,CLE,true,false,49,REG,8,35,40,Huntington Bank Field,2020
-0,8,2007-12-16,BUF,2007_15_BUF_CLE,CLE,true,true,30,REG,15,32,14.5,Huntington Bank Field,2007
-3,31,2000-10-22,SEA,2000_08_SEA_OAK,OAK,false,false,70,REG,8,31,70,Oakland Coliseum,2000
-30,14,2015-11-15,MIN,2015_10_MIN_OAK,OAK,false,false,62,REG,10,31,62,Oakland Coliseum,2015
-24,7,2008-09-14,TEN,2008_02_TEN_CIN,CIN,false,false,88,REG,2,30.3,88,Paycor Stadium,2008
-24,17,1999-11-15,NYJ,1999_10_NYJ_NE,NE,,,42,REG,10,30,31.2,Foxboro Stadium,1999
+as,hs,day,away,game,home,rain,snow,temp,type,week,wind,feels,venue,season,start_utc,end_utc
+10,6,2008-09-14,PIT,2008_02_PIT_CLE,CLE,true,false,80,REG,2,40,80,Huntington Bank Field,2008,2008-09-15T00:15:00Z,
+24,0,2000-12-17,TEN,2000_16_TEN_CLE,CLE,false,true,20,REG,16,35,0.1,Huntington Bank Field,2000,2000-12-17T18:00:00Z,
+16,6,2020-11-01,LV,2020_08_LV_CLE,CLE,true,false,49,REG,8,35,40,Huntington Bank Field,2020,2020-11-01T18:00:00Z,
+0,8,2007-12-16,BUF,2007_15_BUF_CLE,CLE,true,true,30,REG,15,32,14.5,Huntington Bank Field,2007,2007-12-16T18:00:00Z,
+3,31,2000-10-22,SEA,2000_08_SEA_OAK,OAK,false,false,70,REG,8,31,70,Oakland Coliseum,2000,2000-10-22T20:05:00Z,
+30,14,2015-11-15,MIN,2015_10_MIN_OAK,OAK,false,false,62,REG,10,31,62,Oakland Coliseum,2015,2015-11-15T21:05:00Z,
+24,7,2008-09-14,TEN,2008_02_TEN_CIN,CIN,false,false,88,REG,2,30.3,88,Paycor Stadium,2008,2008-09-14T17:00:00Z,
+24,17,1999-11-15,NYJ,1999_10_NYJ_NE,NE,,,42,REG,10,30,31.2,Foxboro Stadium,1999,,

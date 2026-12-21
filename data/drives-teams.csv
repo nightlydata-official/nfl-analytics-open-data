@@ -1,33 +1,33 @@
 team,name,drives,ptsDrives,tdRate,scoreRate,startToGoal,threeOut,toRate,epa,rank.score,rank.start,rank.epa
-49ers,San Francisco 49ers,131,67,0.397,0.511,70,0.198,0.122,1.74,3,21,1
-titans,Tennessee Titans,137,54,0.212,0.394,71.3,0.219,0.19,1.09,19,28,2
-jaguars,Jacksonville Jaguars,144,71,0.278,0.493,65.2,0.174,0.153,1.02,6,1,3
-jets,New York Jets,141,64,0.191,0.454,66.7,0.255,0.135,0.67,9,3,4
-chiefs,Kansas City Chiefs,129,57,0.287,0.442,70.5,0.171,0.14,0.64,13,25,5
-cowboys,Dallas Cowboys,134,71,0.358,0.53,69.3,0.164,0.179,0.62,2,13,6
-patriots,New England Patriots,132,51,0.25,0.386,70.1,0.212,0.197,0.47,21,22,7
-panthers,Carolina Panthers,144,70,0.34,0.486,67.8,0.174,0.153,0.42,7,8,8
-texans,Houston Texans,144,63,0.229,0.438,71.9,0.25,0.146,0.41,14,31,9
-cardinals,Arizona Cardinals,149,53,0.174,0.356,70.4,0.282,0.215,0.37,28,24,10
-raiders,Las Vegas Raiders,147,67,0.238,0.456,67,0.245,0.184,0.36,8,4,11
-bears,Chicago Bears,148,67,0.297,0.453,67.6,0.176,0.216,0.24,10,6,12
-bills,Buffalo Bills,138,78,0.355,0.565,66.6,0.101,0.181,0.17,1,2,13
-ravens,Baltimore Ravens,154,57,0.221,0.37,69.9,0.266,0.175,0.02,26,20,14
-bengals,Cincinnati Bengals,129,65,0.326,0.504,68.9,0.163,0.147,-0.01,5,11,15
-packers,Green Bay Packers,146,61,0.267,0.418,69.5,0.247,0.178,-0.09,15,15,16
-dolphins,Miami Dolphins,134,42,0.149,0.313,71.9,0.291,0.216,-0.12,30,32,17
-lions,Detroit Lions,138,70,0.333,0.507,69.8,0.181,0.109,-0.14,4,18,18
-commanders,Washington Commanders,144,58,0.201,0.403,70.1,0.271,0.132,-0.14,17,23,19
-colts,Indianapolis Colts,149,57,0.188,0.383,69.2,0.195,0.228,-0.22,23,12,20
-chargers,Los Angeles Chargers,147,49,0.17,0.333,70.7,0.211,0.272,-0.31,29,26,21
-rams,Los Angeles Rams,132,59,0.288,0.447,71.3,0.167,0.189,-0.4,11,27,22
-seahawks,Seattle Seahawks,141,63,0.27,0.447,67.6,0.184,0.177,-0.43,12,7,23
-broncos,Denver Broncos,145,59,0.241,0.407,69.7,0.29,0.124,-0.69,16,16,24
-giants,New York Giants,145,57,0.228,0.393,68.5,0.241,0.172,-0.74,20,10,25
-vikings,Minnesota Vikings,143,55,0.182,0.385,68.3,0.28,0.182,-0.84,22,9,26
-browns,Cleveland Browns,146,55,0.178,0.377,71.7,0.253,0.178,-1.24,25,29,27
-eagles,Philadelphia Eagles,142,44,0.204,0.31,69.8,0.324,0.225,-1.26,31,19,28
+49ers,San Francisco 49ers,131,67,0.397,0.511,70,0.198,0.122,1.65,3,21,1
+titans,Tennessee Titans,137,54,0.212,0.394,71.3,0.219,0.19,1.19,19,27,2
+jaguars,Jacksonville Jaguars,144,71,0.278,0.493,65.2,0.174,0.153,1.09,6,1,3
+chiefs,Kansas City Chiefs,129,57,0.287,0.442,70.5,0.171,0.14,1.07,13,25,4
+cowboys,Dallas Cowboys,134,71,0.358,0.53,69.3,0.164,0.179,0.72,2,13,5
+jets,New York Jets,141,64,0.191,0.454,66.7,0.255,0.135,0.66,9,3,6
+panthers,Carolina Panthers,144,70,0.34,0.486,67.8,0.174,0.153,0.46,7,8,7
+patriots,New England Patriots,132,51,0.25,0.386,70.1,0.212,0.197,0.45,21,22,8
+cardinals,Arizona Cardinals,149,53,0.174,0.356,70.4,0.282,0.215,0.44,28,24,9
+texans,Houston Texans,144,63,0.229,0.438,71.9,0.25,0.146,0.42,14,31,10
+raiders,Las Vegas Raiders,147,67,0.238,0.456,67,0.245,0.184,0.39,8,4,11
+bears,Chicago Bears,148,67,0.297,0.453,67.6,0.176,0.216,0.32,10,6,12
+bills,Buffalo Bills,138,78,0.355,0.565,66.6,0.101,0.181,0.14,1,2,13
+packers,Green Bay Packers,146,61,0.267,0.418,69.5,0.247,0.178,-0.09,15,15,14
+ravens,Baltimore Ravens,154,57,0.221,0.37,69.9,0.266,0.175,-0.1,26,19,15
+commanders,Washington Commanders,144,58,0.201,0.403,70.1,0.271,0.132,-0.11,17,23,16
+dolphins,Miami Dolphins,134,42,0.149,0.313,71.9,0.291,0.216,-0.13,30,32,17
+bengals,Cincinnati Bengals,129,65,0.326,0.504,68.9,0.163,0.147,-0.14,5,11,18
+lions,Detroit Lions,138,70,0.333,0.507,69.8,0.181,0.109,-0.14,4,17,19
+colts,Indianapolis Colts,149,57,0.188,0.383,69.2,0.195,0.228,-0.25,23,12,20
+chargers,Los Angeles Chargers,147,49,0.17,0.333,70.7,0.211,0.272,-0.27,29,26,21
+seahawks,Seattle Seahawks,141,63,0.27,0.447,67.6,0.184,0.177,-0.36,12,7,22
+rams,Los Angeles Rams,131,59,0.29,0.45,71.4,0.168,0.191,-0.46,11,28,23
+broncos,Denver Broncos,144,59,0.243,0.41,69.9,0.292,0.125,-0.7,16,20,24
+giants,New York Giants,145,57,0.228,0.393,68.5,0.241,0.172,-0.72,20,10,25
+vikings,Minnesota Vikings,143,55,0.182,0.385,68.3,0.28,0.182,-0.85,22,9,26
+eagles,Philadelphia Eagles,142,44,0.204,0.31,69.8,0.324,0.225,-1.21,31,18,27
+browns,Cleveland Browns,146,55,0.178,0.377,71.7,0.253,0.178,-1.24,25,29,28
 buccaneers,Tampa Bay Buccaneers,147,58,0.218,0.395,67.3,0.245,0.218,-1.26,18,5,29
-falcons,Atlanta Falcons,147,45,0.197,0.306,71.9,0.224,0.272,-1.38,32,30,30
-steelers,Pittsburgh Steelers,142,54,0.162,0.38,69.4,0.303,0.148,-1.38,24,14,31
-saints,New Orleans Saints,149,55,0.242,0.369,69.7,0.208,0.228,-1.84,27,17,32
+steelers,Pittsburgh Steelers,142,54,0.162,0.38,69.4,0.303,0.148,-1.36,24,14,30
+falcons,Atlanta Falcons,147,45,0.197,0.306,71.9,0.224,0.272,-1.38,32,30,31
+saints,New Orleans Saints,149,55,0.242,0.369,69.7,0.208,0.228,-1.76,27,16,32

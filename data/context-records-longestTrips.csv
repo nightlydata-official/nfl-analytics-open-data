@@ -1,9 +1,9 @@
-as,hs,km,tz,day,away,game,home,rain,snow,team,temp,type,week,wind,feels,venue,season
-27,7,12760,-7,2026-09-10,SF,2026_01_SF_LA,LA,false,false,LA,57,REG,1,4,57,Melbourne Cricket Ground,2026
-32,37,8802,7,2008-10-26,SD,2008_08_SD_NO,NO,false,false,SD,54,REG,8,9,54,Wembley Stadium,2008
-19,20,8762,8,2018-10-21,TEN,2018_07_TEN_LAC,LAC,false,false,LAC,66,REG,7,6,66,Wembley Stadium,2018
-17,10,8754,8,2016-10-23,NYG,2016_07_NYG_LA,LA,false,false,LA,55,REG,7,12,55,Twickenham Stadium,2016
-0,33,8754,8,2017-10-22,ARI,2017_07_ARI_LA,LA,true,false,LA,54,REG,7,10,54,Twickenham Stadium,2017
-10,24,8750,7,2019-10-27,CIN,2019_08_CIN_LA,LA,false,false,LA,48,REG,8,5,45.9,Wembley Stadium,2019
-29,34,8666,2,2024-09-06,GB,2024_01_GB_PHI,PHI,false,false,GB,62.2,REG,1,2.9,62.2,Neo Química Arena,2024
-16,24,8609,7,2010-10-31,DEN,2010_08_DEN_SF,SF,true,false,SF,54,REG,8,6,54,Wembley Stadium,2010
+as,hs,km,tz,day,away,game,home,rain,snow,team,temp,type,week,wind,feels,venue,season,start_utc,end_utc
+27,7,12760,-7,2026-09-10,SF,2026_01_SF_LA,LA,false,false,LA,57,REG,1,4,57,Melbourne Cricket Ground,2026,2026-09-11T00:35:00Z,
+32,37,8802,7,2008-10-26,SD,2008_08_SD_NO,NO,false,false,SD,54,REG,8,9,54,Wembley Stadium,2008,2008-10-26T17:00:00Z,
+19,20,8762,8,2018-10-21,TEN,2018_07_TEN_LAC,LAC,false,false,LAC,66,REG,7,6,66,Wembley Stadium,2018,2018-10-22T01:30:00Z,
+17,10,8754,8,2016-10-23,NYG,2016_07_NYG_LA,LA,false,false,LA,55,REG,7,12,55,Twickenham Stadium,2016,2016-10-23T13:30:00Z,
+0,33,8754,8,2017-10-22,ARI,2017_07_ARI_LA,LA,true,false,LA,54,REG,7,10,54,Twickenham Stadium,2017,2017-10-22T17:00:00Z,
+10,24,8750,7,2019-10-27,CIN,2019_08_CIN_LA,LA,false,false,LA,48,REG,8,5,45.9,Wembley Stadium,2019,2019-10-27T17:00:00Z,
+29,34,8666,2,2024-09-06,GB,2024_01_GB_PHI,PHI,false,false,GB,62.2,REG,1,2.9,62.2,Neo Química Arena,2024,2024-09-07T00:15:00Z,
+16,24,8609,7,2010-10-31,DEN,2010_08_DEN_SF,SF,true,false,SF,54,REG,8,6,54,Wembley Stadium,2010,2010-10-31T17:00:00Z,

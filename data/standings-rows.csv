@@ -15,8 +15,8 @@ t.id,t.slug,t.abbr,t.nfl,t.name,t.city,t.full,t.conference,t.division,gp,w,l,tie
 33,ravens,BAL,BAL,Ravens,Baltimore,Baltimore Ravens,AFC,AFC North,14,4,9,1,0.321,12,4,12,6.1,1.3,7.9,0.436,,4,11,-1.6,-0.013,out,[],"[{""slug"":""2026-09-27-bal-at-dal"",""week"":3,""opp"":""Cowboys"",""score"":""34-31""}]"
 34,texans,HOU,HOU,Texans,Houston,Houston Texans,AFC,AFC South,14,5,9,0,0.357,9,2,9,6.7,1.3,7.3,0.479,,2,10,-1.7,0.025,out,[],[]
 20,jets,NYJ,NYJ,Jets,New York,New York Jets,AFC,AFC East,14,5,9,0,0.357,11,3,10,7.1,1,6.9,0.507,,3,9,-2.1,-0.012,out,"[{""slug"":""2026-09-20-gb-at-nyj"",""week"":2,""opp"":""Packers"",""score"":""17-20""}]",[]
-16,vikings,MIN,MIN,Vikings,Minnesota,Minnesota Vikings,NFC,NFC North,13,10,3,0,0.769,6,3,4,8.2,1.2,4.8,0.631,,3,6,1.8,0.021,borrowed,[],[]
-8,lions,DET,DET,Lions,Detroit,Detroit Lions,NFC,NFC North,13,10,3,0,0.769,5,2,3,8.8,1.2,4.2,0.677,5,2,3,1.2,0.087,in,[],[]
+16,vikings,MIN,MIN,Vikings,Minnesota,Minnesota Vikings,NFC,NFC North,14,10,4,0,0.714,6,3,4,8.3,1.3,5.7,0.593,,3,6,1.7,0.009,borrowed,[],[]
+8,lions,DET,DET,Lions,Detroit,Detroit Lions,NFC,NFC North,14,11,3,0,0.786,5,2,3,9.7,1.2,4.3,0.693,5,2,3,1.3,0.092,in,[],[]
 22,cardinals,ARI,ARI,Cardinals,Arizona,Arizona Cardinals,NFC,NFC West,14,4,10,0,0.286,14,4,16,3,0.8,11,0.214,,4,16,1,-0.173,out,[],[]
 21,eagles,PHI,PHI,Eagles,Philadelphia,Philadelphia Eagles,NFC,NFC East,14,4,10,0,0.286,16,4,15,3.1,1.2,10.9,0.221,,4,15,0.9,-0.151,out,[],"[{""slug"":""2026-11-26-phi-at-dal"",""week"":12,""opp"":""Cowboys"",""score"":""39-38""}]"
 28,commanders,WSH,WAS,Commanders,Washington,Washington Commanders,NFC,NFC East,14,6,7,1,0.464,10,2,10,6,1.3,8,0.429,,3,12,0.5,-0.018,out,[],[]
