@@ -1,33 +1,33 @@
 key,sid,name,team.id,team.slug,team.abbr,team.nfl,team.name,team.full,cls,surface,first,last,current,fresh,games,lower,all,severe,knee,rank
-VEG00|raiders|grass,VEG00,Allegiant Stadium,13,raiders,LV,LV,Raiders,Las Vegas Raiders,grass,grass,2020,2026,true,false,104,2.31,5.05,0.69,0.99,1
-HOU00|texans|turf,HOU00,NRG Stadium,34,texans,HOU,HOU,Texans,Houston Texans,turf,astroturf,2015,2026,true,false,152,2.24,5.36,0.63,0.95,2
-CIN00|bengals|turf,CIN00,Paycor Stadium,4,bengals,CIN,CIN,Bengals,Cincinnati Bengals,turf,fieldturf,2009,2026,true,false,237,2.22,4.57,0.75,0.93,3
+VEG00|raiders|grass,VEG00,Allegiant Stadium,13,raiders,LV,LV,Raiders,Las Vegas Raiders,grass,grass,2020,2026,true,false,105,2.31,5.04,0.7,0.99,1
+HOU00|texans|turf,HOU00,NRG Stadium,34,texans,HOU,HOU,Texans,Houston Texans,turf,astroturf,2015,2026,true,false,153,2.28,5.39,0.63,0.96,2
+CIN00|bengals|turf,CIN00,Paycor Stadium,4,bengals,CIN,CIN,Bengals,Cincinnati Bengals,turf,fieldturf,2009,2026,true,false,238,2.23,4.57,0.75,0.93,3
 LAX01|chargers|turf,LAX01,SoFi Stadium,24,chargers,LAC,LAC,Chargers,Los Angeles Chargers,turf,matrixturf,2020,2026,true,false,112,2.11,4.95,0.71,0.82,4
-LAX01|rams|turf,LAX01,SoFi Stadium,14,rams,LAR,LA,Rams,Los Angeles Rams,turf,matrixturf,2020,2026,true,false,104,2.04,4.39,0.71,0.9,5
+LAX01|rams|turf,LAX01,SoFi Stadium,14,rams,LAR,LA,Rams,Los Angeles Rams,turf,matrixturf,2020,2026,true,false,105,2.02,4.37,0.7,0.9,5
 IND00|colts|turf,IND00,Lucas Oil Stadium,11,colts,IND,IND,Colts,Indianapolis Colts,turf,fieldturf,2009,2026,true,false,268,2.02,4.79,0.83,0.77,6
 SEA00|seahawks|turf,SEA00,Lumen Field,26,seahawks,SEA,SEA,Seahawks,Seattle Seahawks,turf,fieldturf,2009,2026,true,false,274,2.01,4.82,0.62,0.79,7
 NYC01|jets|turf,NYC01,MetLife Stadium,20,jets,NYJ,NYJ,Jets,New York Jets,turf,fieldturf,2010,2026,true,false,266,1.97,4.8,0.57,0.73,8
 MIA00|dolphins|grass,MIA00,Hard Rock Stadium,15,dolphins,MIA,MIA,Dolphins,Miami Dolphins,grass,grass,2009,2026,true,false,266,1.95,4.41,0.49,0.81,9
-NAS00|titans|grass,NAS00,Nissan Stadium,10,titans,TEN,TEN,Titans,Tennessee Titans,grass,grass,2009,2026,true,false,272,1.93,4.34,0.74,0.88,10
-MIN01|vikings|turf,MIN01,U.S. Bank Stadium,16,vikings,MIN,MIN,Vikings,Minnesota Vikings,turf,sportturf,2016,2026,true,false,162,1.91,4.38,0.47,0.75,11
-BOS00|patriots|turf,BOS00,Gillette Stadium,17,patriots,NE,NE,Patriots,New England Patriots,turf,fieldturf,2009,2026,true,false,235,1.89,4.22,0.56,0.78,12
-CAR00|panthers|grass,CAR00,Bank of America Stadium,29,panthers,CAR,CAR,Panthers,Carolina Panthers,grass,grass,2009,2026,true,false,276,1.89,4.34,0.59,0.7,13
+NAS00|titans|grass,NAS00,Nissan Stadium,10,titans,TEN,TEN,Titans,Tennessee Titans,grass,grass,2009,2026,true,false,273,1.93,4.34,0.74,0.88,10
+MIN01|vikings|turf,MIN01,U.S. Bank Stadium,16,vikings,MIN,MIN,Vikings,Minnesota Vikings,turf,sportturf,2016,2026,true,false,163,1.91,4.39,0.47,0.75,11
+BOS00|patriots|turf,BOS00,Gillette Stadium,17,patriots,NE,NE,Patriots,New England Patriots,turf,fieldturf,2009,2026,true,false,236,1.9,4.23,0.56,0.79,12
+CAR00|panthers|grass,CAR00,Bank of America Stadium,29,panthers,CAR,CAR,Panthers,Carolina Panthers,grass,grass,2009,2026,true,false,277,1.9,4.35,0.59,0.7,13
 SFO01|49ers|grass,SFO01,Levi's Stadium,25,49ers,SF,SF,49ers,San Francisco 49ers,grass,grass,2014,2026,true,false,192,1.88,4.24,0.74,0.8,14
 NOR00|saints|turf,NOR00,Caesars Superdome,18,saints,NO,NO,Saints,New Orleans Saints,turf,sportturf,2009,2026,true,false,270,1.88,4.31,0.74,0.8,15
 DET00|lions|turf,DET00,Ford Field,8,lions,DET,DET,Lions,Detroit Lions,turf,fieldturf,2009,2026,true,false,270,1.87,4.35,0.69,0.74,16
 ATL97|falcons|turf,ATL97,Mercedes-Benz Stadium,1,falcons,ATL,ATL,Falcons,Atlanta Falcons,turf,fieldturf,2017,2026,true,false,148,1.85,4.6,0.56,0.84,17
 PHO00|cardinals|grass,PHO00,State Farm Stadium,22,cardinals,ARI,ARI,Cardinals,Arizona Cardinals,grass,grass,2009,2026,true,false,272,1.82,4.45,0.57,0.73,18
 CLE00|browns|grass,CLE00,Huntington Bank Field,5,browns,CLE,CLE,Browns,Cleveland Browns,grass,grass,2009,2026,true,false,278,1.81,4.58,0.54,0.8,19
-WAS00|commanders|grass,WAS00,Northwest Stadium,28,commanders,WSH,WAS,Commanders,Washington Commanders,grass,grass,2009,2026,true,false,274,1.81,4.41,0.57,0.69,20
+WAS00|commanders|grass,WAS00,Northwest Stadium,28,commanders,WSH,WAS,Commanders,Washington Commanders,grass,grass,2009,2026,true,false,275,1.81,4.41,0.57,0.69,20
 BAL00|ravens|grass,BAL00,M&T Bank Stadium,33,ravens,BAL,BAL,Ravens,Baltimore Ravens,grass,grass,2016,2026,true,false,166,1.78,4.01,0.57,0.66,21
 DAL00|cowboys|turf,DAL00,AT&T Stadium,6,cowboys,DAL,DAL,Cowboys,Dallas Cowboys,turf,matrixturf,2009,2026,true,false,278,1.77,4.04,0.58,0.75,22
 DEN00|broncos|grass,DEN00,Empower Field at Mile High,7,broncos,DEN,DEN,Broncos,Denver Broncos,grass,grass,2009,2026,true,false,260,1.76,4.35,0.48,0.68,23
 NYC01|giants|turf,NYC01,MetLife Stadium,19,giants,NYG,NYG,Giants,New York Giants,turf,fieldturf,2010,2026,true,false,250,1.74,4.24,0.6,0.64,24
-GNB00|packers|grass,GNB00,Lambeau Field,9,packers,GB,GB,Packers,Green Bay Packers,grass,grass,2009,2026,true,false,270,1.74,4.39,0.6,0.74,25
+GNB00|packers|grass,GNB00,Lambeau Field,9,packers,GB,GB,Packers,Green Bay Packers,grass,grass,2009,2026,true,false,271,1.74,4.37,0.6,0.73,25
 PIT00|steelers|grass,PIT00,Acrisure Stadium,23,steelers,PIT,PIT,Steelers,Pittsburgh Steelers,grass,grass,2009,2026,true,false,272,1.72,4,0.51,0.73,26
 TAM00|buccaneers|grass,TAM00,Raymond James Stadium,27,buccaneers,TB,TB,Buccaneers,Tampa Bay Buccaneers,grass,grass,2009,2026,true,false,262,1.72,3.81,0.58,0.68,27
-PHI00|eagles|grass,PHI00,Lincoln Financial Field,21,eagles,PHI,PHI,Eagles,Philadelphia Eagles,grass,grass,2009,2026,true,false,270,1.69,4.26,0.53,0.63,28
+PHI00|eagles|grass,PHI00,Lincoln Financial Field,21,eagles,PHI,PHI,Eagles,Philadelphia Eagles,grass,grass,2009,2026,true,false,272,1.69,4.28,0.54,0.63,28
 CHI98|bears|grass,CHI98,Soldier Field,3,bears,CHI,CHI,Bears,Chicago Bears,grass,grass,2009,2026,true,false,278,1.67,3.99,0.56,0.72,29
 JAX00|jaguars|grass,JAX00,EverBank Stadium,30,jaguars,JAX,JAX,Jaguars,Jacksonville Jaguars,grass,grass,2009,2026,true,false,258,1.64,4.19,0.48,0.63,30
 KAN00|chiefs|grass,KAN00,GEHA Field at Arrowhead Stadium,12,chiefs,KC,KC,Chiefs,Kansas City Chiefs,grass,grass,2009,2026,true,false,246,1.52,3.89,0.41,0.67,31
-BUF00|bills|grass,BUF00,Highmark Stadium,2,bills,BUF,BUF,Bills,Buffalo Bills,grass,grass,2026,2026,true,true,12,2.17,5.17,0.83,0.5,0
+BUF00|bills|grass,BUF00,Highmark Stadium,2,bills,BUF,BUF,Bills,Buffalo Bills,grass,grass,2026,2026,true,true,14,2.07,5.07,0.86,0.43,0

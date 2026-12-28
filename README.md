@@ -3,7 +3,7 @@
 
 Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated every week from the live data on [pigskinnightly.com](https://pigskinnightly.com/lab?utm_source=github).
 
-Last update: **2026-12-21** · 75 tables · License: **CC BY 4.0**
+Last update: **2026-12-28** · 77 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -38,6 +38,8 @@ Deserved standings: real record vs the record the play-by-play says each team ea
 
 - `data/standings-rows.csv` (32 rows, 29 columns)
 - `data/standings-conferences.csv` (2 rows, 2 columns)
+- `data/standings-borrowed.csv` (3 rows, 29 columns)
+- `data/standings-lockedOut.csv` (3 rows, 29 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=standings
 
@@ -45,7 +47,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=standings
 Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.
 
 - `data/clock-teams.csv` (32 rows, 30 columns)
-- `data/clock-moments.csv` (167 rows, 12 columns)
+- `data/clock-moments.csv` (176 rows, 12 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=clock
 
@@ -68,15 +70,15 @@ Live JSON: https://pigskinnightly.com/api/lab?part=refhistory
 ### sliding
 Sliding doors: the plays that flipped each game and the alternative outcomes.
 
-- `data/sliding-games.csv` (223 rows, 27 columns)
-- `data/sliding-top.csv` (219 rows, 20 columns)
+- `data/sliding-games.csv` (238 rows, 27 columns)
+- `data/sliding-top.csv` (235 rows, 20 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=sliding
 
 ### market
 Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.
 
-- `data/market-games.csv` (223 rows, 30 columns)
+- `data/market-games.csv` (238 rows, 30 columns)
 - `data/market-teams.csv` (32 rows, 19 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=market
@@ -93,10 +95,10 @@ Live JSON: https://pigskinnightly.com/api/lab?part=scheme
 Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.
 
 - `data/paid-teams.csv` (32 rows, 99 columns)
-- `data/paid-bargains.csv` (17 rows, 30 columns)
+- `data/paid-bargains.csv` (18 rows, 30 columns)
 - `data/paid-waiting.csv` (18 rows, 30 columns)
 - `data/paid-injured.csv` (18 rows, 30 columns)
-- `data/paid-quarterbacks.csv` (45 rows, 30 columns)
+- `data/paid-quarterbacks.csv` (46 rows, 30 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=paid
 
@@ -142,7 +144,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=weather
 ### forecast
 Forecast for this week's outdoor games: temperature, wind, precipitation.
 
-- `data/forecast.csv` (10 rows, 24 columns)
+- `data/forecast.csv` (11 rows, 24 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=forecast
 
@@ -153,7 +155,7 @@ Model validation: calibration of win probability, luck regression, market gaps.
 - `data/validation-luck.csv` (5 rows, 6 columns)
 - `data/validation-market-quartiles.csv` (4 rows, 4 columns)
 - `data/validation-clock-pts.csv` (32 rows, 4 columns)
-- `data/validation-clock-trend.csv` (12 rows, 3 columns)
+- `data/validation-clock-trend.csv` (13 rows, 3 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=validation
 
@@ -170,7 +172,7 @@ Drive Charts: every drive of the regular season (team, start, end, result, plays
 
 - `data/drives-teams.csv` (32 rows, 13 columns)
 - `data/drives-best.csv` (25 rows, 19 columns)
-- `data/drives-drives.csv` (4872 rows, 19 columns)
+- `data/drives-drives.csv` (5225 rows, 19 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=drives
 
@@ -187,7 +189,7 @@ Live JSON: https://pigskinnightly.com/api/lab?part=identity
 ### player-game-epa
 One row per player per NFL game in the 2025 and 2026 seasons (regular season and playoffs): game, player and team identifiers, kickoff and end time, and Pigskin Nightly's own per-game efficiency figures built from every snap, namely expected points added in total and per play, and the share of plays with positive EPA, overall and split by role (as passer on dropbacks including sacks and scrambles, as rusher on designed runs, as receiver on targets), with the play counts we use as denominators. Every number is computed by Pigskin Nightly and released under CC BY 4.0; official box-score statistics (yards, touchdowns, attempts, receptions) are deliberately not included.
 
-- `data/player-game-epa.csv` (9989 rows, 28 columns)
+- `data/player-game-epa.csv` (10273 rows, 28 columns)
 
 Live JSON: https://pigskinnightly.com/api/lab?part=player-game-epa
 
@@ -218,23 +220,23 @@ Live JSON: https://pigskinnightly.com/api/lab?part=context
 
 ## Point-in-time and versions
 
-- Data as of: **2026-12-21T09:56:02Z** (time of this export, UTC). Each table reflects Pigskin Nightly's live data at that moment; the most recent data refresh behind these tables was 2026-12-21T09:50:32.908Z (per table: `datapackage.json`, field `data_as_of`).
-- Model version: `lab-methods:v1.0-v1.1 (last change 2026-12-21); in-season models refit on each play-by-play update; code 0f099e41` (model identifiers published by the site's open API and the short hash of the site code in production when the export ran). The same value is in `datapackage.json` (`model_version`).
+- Data as of: **2026-12-28T06:00:03Z** (time of this export, UTC). Each table reflects Pigskin Nightly's live data at that moment; the most recent data refresh behind these tables was 2026-12-28T04:31:06.589Z (per table: `datapackage.json`, field `data_as_of`).
+- Model version: `lab-methods:v1.0-v1.1 (last change 2026-12-21); in-season models refit on each play-by-play update; code 7b2357f5` (model identifiers published by the site's open API and the short hash of the site code in production when the export ran). The same value is in `datapackage.json` (`model_version`).
 - This GitHub / Hugging Face / Kaggle copy is **overwritten every week** and current-season tables are recomputed, so figures can change between weeks (late corrections, model retraining). For point-in-time research (backtests, reproducible papers) use the **monthly Zenodo versions**: each one is frozen, never edited, and has its own DOI (all versions: https://doi.org/10.5281/zenodo.24786119).
 - Game, match and fight times: `start_utc` and `end_utc` are ISO 8601 UTC. `end_utc` is filled only from a recorded time (never estimated) and is empty when unknown or when the game has not finished.
   - start_utc: Scheduled kickoff time in UTC: from the official schedule (Eastern Time kickoffs converted to UTC) for every game since 1999, and from the live scoreboard for the current season.
   - end_utc: Wall-clock time in UTC, to the second, of the final END GAME entry of the official play-by-play, recorded for every completed game since the 2025 season (games from 2026-12-21 on captured live as they end); null for earlier games and for games not yet finished.
-  - `clock-moments`: end_utc filled in 166 of 167 rows (earliest 2026-09-10)
-  - `sliding-games`: end_utc filled in 222 of 223 rows (earliest 2026-09-10)
-  - `sliding-top`: end_utc filled in 218 of 219 rows (earliest 2026-09-10)
-  - `market-games`: end_utc filled in 222 of 223 rows (earliest 2026-09-10)
+  - `clock-moments`: end_utc filled in 175 of 176 rows (earliest 2026-09-10)
+  - `sliding-games`: end_utc filled in 235 of 238 rows (earliest 2026-09-10)
+  - `sliding-top`: end_utc filled in 232 of 235 rows (earliest 2026-09-10)
+  - `market-games`: end_utc filled in 235 of 238 rows (earliest 2026-09-10)
   - `weather-coldest`: end_utc filled in 0 of 8 rows
   - `weather-windiest`: end_utc filled in 0 of 6 rows
   - `weather-snowiest`: end_utc filled in 0 of 6 rows
-  - `forecast`: end_utc filled in 0 of 10 rows
+  - `forecast`: end_utc filled in 0 of 11 rows
   - `drives-best`: end_utc filled in 24 of 25 rows (earliest 2026-10-02)
-  - `drives-drives`: end_utc filled in 4853 of 4872 rows (earliest 2026-09-10)
-  - `player-game-epa`: end_utc filled in 2430 of 9989 rows (earliest 2025-09-05)
+  - `drives-drives`: end_utc filled in 5144 of 5225 rows (earliest 2026-09-10)
+  - `player-game-epa`: end_utc filled in 10216 of 10273 rows (earliest 2025-09-05)
   - `context-records-snow`: end_utc filled in 0 of 8 rows
   - `context-records-coldest`: end_utc filled in 0 of 8 rows
   - `context-records-hottest`: end_utc filled in 0 of 5 rows

@@ -2,10 +2,8 @@ game,week,team,opp,side,start,end,q,clock,startToGoal,result,tag,kind,plays,yard
 2026-09-10-sf-at-lar,1,49ers,rams,a,99,0,3,3:41,99,Touchdown,TD,td,11,99,5:44,7.01,2026-09-11T00:35:00Z,
 2026-11-22-min-at-sf,11,49ers,vikings,h,2,100,3,5:30,98,Touchdown,TD,td,13,98,7:04,6.91,2026-11-23T01:20:00Z,2026-11-23T04:24:52Z
 2026-11-15-pit-at-cin,10,steelers,bengals,a,84,0,3,0:21,84,Touchdown,TD,td,10,84,3:05,6.71,2026-11-16T01:20:00Z,2026-11-16T04:24:26Z
-2026-12-20-dal-at-lar,15,cowboys,rams,a,99,0,1,2:35,99,Touchdown,TD,td,15,99,6:59,6.66,2026-12-20T21:25:00Z,2026-12-21T00:19:35Z
-2026-12-20-dal-at-lar,15,cowboys,rams,a,73,50,3,9:32,73,Fumble,Fumble,to,3,21,1:09,6.66,2026-12-20T21:25:00Z,2026-12-21T00:19:35Z
+2026-12-20-dal-at-lar,15,cowboys,rams,a,63,0,2,5:02,63,Touchdown,TD,td,14,63,4:39,6.66,2026-12-20T21:25:00Z,2026-12-21T00:19:35Z
 2026-12-20-dal-at-lar,15,cowboys,rams,a,77,0,3,0:32,77,Touchdown,TD,td,8,77,4:38,6.66,2026-12-20T21:25:00Z,2026-12-21T00:19:35Z
-2026-12-20-dal-at-lar,15,cowboys,rams,a,60,29,4,5:13,60,Field Goal,FG,fg,7,31,1:16,6.66,2026-12-20T21:25:00Z,2026-12-21T00:19:35Z
 2026-10-22-ne-at-chi,7,patriots,bears,a,66,0,2,0:14,66,Touchdown,TD,td,2,66,0:14,6.61,2026-10-23T00:15:00Z,2026-10-23T03:22:16Z
 2026-10-01-pit-at-cle,4,steelers,browns,a,80,0,4,3:32,80,Touchdown,TD,td,8,80,1:50,6.53,2026-10-02T00:15:00Z,2026-10-02T03:43:35Z
 2026-10-04-ne-at-buf,4,patriots,bills,a,97,0,1,13:29,97,Touchdown,TD,td,12,97,6:28,6.3,2026-10-04T17:00:00Z,2026-10-04T20:11:48Z
@@ -24,3 +22,5 @@ game,week,team,opp,side,start,end,q,clock,startToGoal,result,tag,kind,plays,yard
 2026-12-03-kc-at-lar,13,chiefs,rams,a,80,0,3,0:19,80,Touchdown,TD,td,10,80,4:24,6.3,2026-12-04T01:15:00Z,2026-12-04T04:03:50Z
 2026-12-06-hou-at-pit,13,steelers,texans,h,20,100,2,0:54,80,Touchdown,TD,td,7,80,0:49,6.3,2026-12-07T01:20:00Z,2026-12-07T04:08:59Z
 2026-10-12-buf-at-lar,5,bills,rams,a,80,0,4,14:16,80,Touchdown,TD,td,5,80,2:48,6.29,2026-10-13T00:15:00Z,2026-10-13T03:47:02Z
+2026-11-22-min-at-sf,11,vikings,49ers,a,90,0,1,6:01,90,Touchdown,TD,td,9,90,4:48,6.29,2026-11-23T01:20:00Z,2026-11-23T04:24:52Z
+2026-10-11-bal-at-atl,5,ravens,falcons,a,71,0,4,2:31,71,Touchdown,TD,td,6,71,1:51,6.17,2026-10-12T00:20:00Z,2026-10-12T03:45:36Z

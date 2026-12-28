@@ -1,0 +1,4 @@
+t.id,t.slug,t.abbr,t.nfl,t.name,t.city,t.full,t.conference,t.division,gp,w,l,ties,realPct,realSeed,realDiv,realConf,dW,dSd,dL,dPct,dSeed,dDiv,dConf,luckW,netEpp,status,robbedGames,luckyGames
+5,browns,CLE,CLE,Browns,Cleveland,Cleveland Browns,AFC,AFC North,15,8,7,0,0.533,8,3,7,8.4,1.2,6.6,0.56,5,2,5,-0.4,0.002,lockedOut,"[{""slug"":""2026-11-29-lv-at-cle"",""week"":12,""opp"":""Raiders"",""score"":""13-16""}]",[]
+20,jets,NYJ,NYJ,Jets,New York,New York Jets,AFC,AFC East,15,6,9,0,0.4,9,3,10,8.1,1,6.9,0.54,6,2,6,-2.1,0.02,lockedOut,"[{""slug"":""2026-09-20-gb-at-nyj"",""week"":2,""opp"":""Packers"",""score"":""17-20""}]",[]
+14,rams,LAR,LA,Rams,Los Angeles,Los Angeles Rams,NFC,NFC West,15,8,7,0,0.533,8,3,8,9.4,1.1,5.6,0.627,7,3,5,-1.4,0.11,lockedOut,[],[]
