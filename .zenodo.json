@@ -10,8 +10,8 @@
  ],
  "license": "cc-by-4.0",
  "access_right": "open",
- "version": "2026.12.28",
- "notes": "Data as of 2026-12-28T06:00:03Z (UTC). Model version: lab-methods:v1.0-v1.1 (last change 2026-12-21); in-season models refit on each play-by-play update; code 7b2357f5. This Zenodo version is frozen: use it for point-in-time research.",
+ "version": "2026.12.29",
+ "notes": "Data as of 2026-12-29T17:14:04Z (UTC). Model version: lab-methods:v1.0-v1.1 (last change 2026-12-21); in-season models refit on each play-by-play update; code 5ad552ce. This Zenodo version is frozen: use it for point-in-time research.",
  "keywords": [
   "football",
   "sports",

@@ -2,15 +2,15 @@
  "name": "nfl-analytics-open-data",
  "title": "NFL Analytics Open Data (Pigskin Nightly)",
  "description": "Weekly NFL team, referee, clock, weather and scheme metrics from play-by-play. Updated weekly from https://pigskinnightly.com.",
- "version": "2026.12.28",
- "created": "2026-12-28T06:00:13.641Z",
- "as_of": "2026-12-28T06:00:03Z",
- "model_version": "lab-methods:v1.0-v1.1 (last change 2026-12-21); in-season models refit on each play-by-play update; code 7b2357f5",
- "code_version": "7b2357f5",
+ "version": "2026.12.29",
+ "created": "2026-12-29T17:14:09.270Z",
+ "as_of": "2026-12-29T17:14:04Z",
+ "model_version": "lab-methods:v1.0-v1.1 (last change 2026-12-21); in-season models refit on each play-by-play update; code 5ad552ce",
+ "code_version": "5ad552ce",
  "point_in_time": {
-  "as_of_utc": "2026-12-28T06:00:03Z",
-  "data_as_of_utc": "2026-12-28T04:31:06.589Z",
-  "code_version": "7b2357f5",
+  "as_of_utc": "2026-12-29T17:14:04Z",
+  "data_as_of_utc": "2026-12-29T15:57:26.172Z",
+  "code_version": "5ad552ce",
   "model_versions": {
    "standings": "v1.1 (2026-11-10)",
    "sliding": "v1.0 (2026-11-09)",
@@ -40,23 +40,23 @@
    "start_utc_rule": "Scheduled kickoff time in UTC: from the official schedule (Eastern Time kickoffs converted to UTC) for every game since 1999, and from the live scoreboard for the current season.",
    "tables": {
     "clock-moments": {
-     "rows": 176,
-     "with_end_utc": 175,
+     "rows": 178,
+     "with_end_utc": 177,
      "earliest_end_utc": "2026-09-10T03:24:42Z"
     },
     "sliding-games": {
-     "rows": 238,
-     "with_end_utc": 235,
+     "rows": 240,
+     "with_end_utc": 239,
      "earliest_end_utc": "2026-09-10T03:24:42Z"
     },
     "sliding-top": {
-     "rows": 235,
-     "with_end_utc": 232,
+     "rows": 237,
+     "with_end_utc": 236,
      "earliest_end_utc": "2026-09-10T03:24:42Z"
     },
     "market-games": {
-     "rows": 238,
-     "with_end_utc": 235,
+     "rows": 240,
+     "with_end_utc": 239,
      "earliest_end_utc": "2026-09-10T03:24:42Z"
     },
     "weather-coldest": {
@@ -75,23 +75,23 @@
      "earliest_end_utc": null
     },
     "forecast": {
-     "rows": 11,
+     "rows": 13,
      "with_end_utc": 0,
      "earliest_end_utc": null
     },
     "drives-best": {
      "rows": 25,
      "with_end_utc": 24,
-     "earliest_end_utc": "2026-10-02T03:43:35Z"
+     "earliest_end_utc": "2026-09-27T20:01:15Z"
     },
     "drives-drives": {
-     "rows": 5225,
-     "with_end_utc": 5144,
+     "rows": 5248,
+     "with_end_utc": 5229,
      "earliest_end_utc": "2026-09-10T03:24:42Z"
     },
     "player-game-epa": {
-     "rows": 10273,
-     "with_end_utc": 10216,
+     "rows": 10314,
+     "with_end_utc": 10292,
      "earliest_end_utc": "2025-09-05T04:17:47Z"
     },
     "context-records-snow": {
@@ -163,7 +163,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -321,7 +321,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -344,7 +344,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -502,7 +502,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Deserved standings: real record vs the record the play-by-play says each team earned.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -660,7 +660,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -823,10 +823,10 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Clock IQ: end-of-half and end-of-game clock management by team, plus the key moments.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "end_utc_coverage": {
-    "rows_with_end_utc": 175,
-    "rows": 176,
+    "rows_with_end_utc": 177,
+    "rows": 178,
     "earliest_end_utc": "2026-09-10T03:24:42Z"
    },
    "schema": {
@@ -903,7 +903,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Referee crews this season: flags, yards and win-probability swing per game, home share.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -1066,7 +1066,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Referee crews this season: flags, yards and win-probability swing per game, home share.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -1089,7 +1089,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Referee careers since 1999 and league-wide flag eras.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -1207,7 +1207,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Referee careers since 1999 and league-wide flag eras.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -1240,10 +1240,10 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Sliding doors: the plays that flipped each game and the alternative outcomes.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "end_utc_coverage": {
-    "rows_with_end_utc": 235,
-    "rows": 238,
+    "rows_with_end_utc": 239,
+    "rows": 240,
     "earliest_end_utc": "2026-09-10T03:24:42Z"
    },
    "schema": {
@@ -1395,10 +1395,10 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Sliding doors: the plays that flipped each game and the alternative outcomes.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "end_utc_coverage": {
-    "rows_with_end_utc": 232,
-    "rows": 235,
+    "rows_with_end_utc": 236,
+    "rows": 237,
     "earliest_end_utc": "2026-09-10T03:24:42Z"
    },
    "schema": {
@@ -1515,10 +1515,10 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "end_utc_coverage": {
-    "rows_with_end_utc": 235,
-    "rows": 238,
+    "rows_with_end_utc": 239,
+    "rows": 240,
     "earliest_end_utc": "2026-09-10T03:24:42Z"
    },
    "schema": {
@@ -1685,7 +1685,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Market vs snaps: the betting line, the real result and what the snaps deserved, per game and team.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -1793,7 +1793,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Scheme DNA: offensive and defensive tendencies per team.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -2041,7 +2041,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Scheme DNA: offensive and defensive tendencies per team.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -2074,7 +2074,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -2582,7 +2582,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -2745,7 +2745,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -2908,7 +2908,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3071,7 +3071,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Paid vs played: salary cap on the field, idle and injured money, bargains, quarterbacks.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3234,7 +3234,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3387,7 +3387,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3540,7 +3540,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3613,7 +3613,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3646,7 +3646,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Home field: crowd noise proxy, false starts and home edge per stadium and season.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3679,7 +3679,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3742,7 +3742,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3785,7 +3785,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3843,7 +3843,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -3901,7 +3901,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Grass vs artificial turf: injury rate ratios by region, surface, season and position.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4019,7 +4019,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4082,7 +4082,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4145,7 +4145,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4208,7 +4208,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4246,7 +4246,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4304,7 +4304,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4367,7 +4367,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4455,7 +4455,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -4543,7 +4543,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 8,
@@ -4688,7 +4688,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 6,
@@ -4833,7 +4833,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather effects: scoring, unders, pass rate and EPA by temperature, wind and sky.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 6,
@@ -4978,10 +4978,10 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Forecast for this week's outdoor games: temperature, wind, precipitation.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
-    "rows": 11,
+    "rows": 13,
     "earliest_end_utc": null
    },
    "schema": {
@@ -5118,7 +5118,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Model validation: calibration of win probability, luck regression, market gaps.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -5151,7 +5151,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Model validation: calibration of win probability, luck regression, market gaps.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -5194,7 +5194,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Model validation: calibration of win probability, luck regression, market gaps.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -5227,7 +5227,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Model validation: calibration of win probability, luck regression, market gaps.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -5260,7 +5260,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Model validation: calibration of win probability, luck regression, market gaps.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -5288,7 +5288,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Coaches Lab: all 32 head coaches graded 0-100 (fourth downs, clock, challenges, one-score games), play-calling style, tenure, hot seat, and every career season since 1999.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -5671,7 +5671,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Coaches Lab: all 32 head coaches graded 0-100 (fourth downs, clock, challenges, one-score games), play-calling style, tenure, hot seat, and every career season since 1999.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -5754,7 +5754,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Drive Charts: every drive of the regular season (team, start, end, result, plays, yards, EPA), team drive profiles (EPA per drive, scoring and touchdown rate, start, three-and-outs) and the best drives.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -5832,11 +5832,11 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Drive Charts: every drive of the regular season (team, start, end, result, plays, yards, EPA), team drive profiles (EPA per drive, scoring and touchdown rate, start, three-and-outs) and the best drives.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 24,
     "rows": 25,
-    "earliest_end_utc": "2026-10-02T03:43:35Z"
+    "earliest_end_utc": "2026-09-27T20:01:15Z"
    },
    "schema": {
     "fields": [
@@ -5947,10 +5947,10 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Drive Charts: every drive of the regular season (team, start, end, result, plays, yards, EPA), team drive profiles (EPA per drive, scoring and touchdown rate, start, three-and-outs) and the best drives.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "end_utc_coverage": {
-    "rows_with_end_utc": 5144,
-    "rows": 5225,
+    "rows_with_end_utc": 5229,
+    "rows": 5248,
     "earliest_end_utc": "2026-09-10T03:24:42Z"
    },
    "schema": {
@@ -6062,7 +6062,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -6105,7 +6105,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -6148,7 +6148,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -6171,7 +6171,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Offensive Identity: all 32 offenses on ten axes (early-down pass rate, pace, depth of target, play action, shotgun, rush and pass EPA, explosive plays, red-zone TDs, fourth-down aggressiveness) with league ranks, a rule-based label and defense ranks.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "schema": {
     "fields": [
      {
@@ -6369,10 +6369,10 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "One row per player per NFL game in the 2025 and 2026 seasons (regular season and playoffs): game, player and team identifiers, kickoff and end time, and Pigskin Nightly's own per-game efficiency figures built from every snap, namely expected points added in total and per play, and the share of plays with positive EPA, overall and split by role (as passer on dropbacks including sacks and scrambles, as rusher on designed runs, as receiver on targets), with the play counts we use as denominators. Every number is computed by Pigskin Nightly and released under CC BY 4.0; official box-score statistics (yards, touchdowns, attempts, receptions) are deliberately not included.",
-   "data_as_of": "2026-12-28T04:31:06.589Z",
+   "data_as_of": "2026-12-29T15:57:26.172Z",
    "end_utc_coverage": {
-    "rows_with_end_utc": 10216,
-    "rows": 10273,
+    "rows_with_end_utc": 10292,
+    "rows": 10314,
     "earliest_end_utc": "2025-09-05T04:17:47Z"
    },
    "schema": {
@@ -6529,7 +6529,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -6717,7 +6717,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -6785,7 +6785,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -6853,7 +6853,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -6931,7 +6931,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -6999,7 +6999,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -7067,7 +7067,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -7150,7 +7150,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -7233,7 +7233,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 8,
@@ -7338,7 +7338,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 8,
@@ -7443,7 +7443,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 5,
@@ -7548,7 +7548,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 8,
@@ -7653,7 +7653,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "end_utc_coverage": {
     "rows_with_end_utc": 0,
     "rows": 8,
@@ -7773,7 +7773,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -7841,7 +7841,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -7864,7 +7864,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -7942,7 +7942,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -8020,7 +8020,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {
@@ -8068,7 +8068,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Weather and travel context for every NFL game since 1999: stadium (coordinates, altitude, roof, surface), kickoff weather (temperature, wind, precipitation, humidity), and per team the distance travelled, time zones crossed, body-clock kickoff time, rest days and international games.",
-   "data_as_of": "2026-12-27T09:42:12.608Z",
+   "data_as_of": "2026-12-29T09:46:41.498Z",
    "schema": {
     "fields": [
      {

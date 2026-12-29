@@ -2,21 +2,21 @@ type,perGame
 False Start,2.64
 Offensive Holding,2.5
 Defensive Pass Interference,1.07
-Delay of Game,0.79
+Delay of Game,0.8
 Unnecessary Roughness,0.72
 Defensive Holding,0.65
 Defensive Offside,0.65
-Neutral Zone Infraction,0.42
+Neutral Zone Infraction,0.43
 Roughing the Passer,0.4
+Face Mask,0.35
 Illegal Formation,0.35
-Face Mask,0.34
 Illegal Contact,0.31
 Offensive Pass Interference,0.27
 Illegal Shift,0.26
 Illegal Block Above the Waist,0.26
 Illegal Use of Hands,0.23
-Kickoff Short of Landing Zone,0.17
-Encroachment,0.15
+Kickoff Short of Landing Zone,0.18
+Encroachment,0.16
 Ineligible Downfield Pass,0.13
 Intentional Grounding,0.12
 Taunting,0.12
